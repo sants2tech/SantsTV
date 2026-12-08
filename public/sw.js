@@ -5,8 +5,8 @@
  * Nada de vídeo, playlist, catálogo ou API: esses sempre vêm da rede — uma
  * lista de canais velha em cache seria pior que nenhuma.
  */
-const CACHE = 'santstv-casca-v1';
-const CASCA = ['/', '/index.html', '/manifest.webmanifest', '/favicon.png', '/icons/icon-192.png'];
+const CACHE = 'santstv-casca-v2';
+const CASCA = ['/', '/index.html', '/manifest.webmanifest', '/logo-santstv-icone.svg'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CASCA)).then(() => self.skipWaiting()));
