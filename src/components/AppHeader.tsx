@@ -161,8 +161,8 @@ export const AppHeader = memo(function AppHeader({
                     <path d="M12 12L21 16L12 20V12Z" fill="white" />
                     <defs>
                       <linearGradient id="logoGrad" x1="5" y1="5" x2="27" y2="24" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="#e11d2e" />
-                        <stop offset="1" stopColor="#a31322" />
+                        <stop stopColor="#E30613" />
+                        <stop offset="1" stopColor="#A8040F" />
                       </linearGradient>
                     </defs>
                   </svg>

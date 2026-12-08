@@ -139,6 +139,8 @@ interface VodCatalogProps {
   playerOpen?: boolean;
   activeMovie?: Movie | null;
   isAdultUnlocked: boolean;
+  /** Seção inicial do On Demand (?secao= do menu superior). */
+  secaoInicial?: Secao | null;
 }
 
 interface Item {
@@ -306,12 +308,13 @@ export function VodCatalog({
   playerOpen = false,
   activeMovie = null,
   isAdultUnlocked,
-}: VodCatalogProps) {
+  secaoInicial }: VodCatalogProps) {
   const local = useLocation();
   const navegar = useNavigate();
 
   // Seção ativa: null é a página raiz On Demand, ou categoria específica
-  const [secao, setSecao] = useState<Secao | null>(null);
+  const [secao, setSecao] = useState<Secao | null>(secaoInicial ?? null);
+  useEffect(() => { setSecao(secaoInicial ?? null); }, [secaoInicial]);
   // Modo de exibição: 'fileiras' (carrosséis como no Mac) ou 'explorar' (grade A-Z)
   const [modo, setModo] = useState<'fileiras' | 'explorar'>('fileiras');
   const [generoFiltro, setGeneroFiltro] = useState<string>('');

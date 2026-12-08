@@ -14,7 +14,8 @@ export interface Destaque { id: string; nome: string; acento: string; roxo: stri
 
 /** `acento` troca o verde-água; `roxo` troca o violeta (botões, foco, degradês). */
 export const DESTAQUES: Destaque[] = [
-  { id: 'kamufla', nome: 'Kamufla', acento: '#e11d2e', roxo: '#e11d2e' },
+  { id: 'sants', nome: 'SantsTV', acento: '#E30613', roxo: '#E30613' },
+  { id: 'kamufla', nome: 'Kamufla', acento: '#E30613', roxo: '#E30613' },
   { id: 'oceano', nome: 'Oceano', acento: '#4fe3d0', roxo: '#8b5cf6' },
   { id: 'por-do-sol', nome: 'Pôr do sol', acento: '#ffb454', roxo: '#ef4444' },
   { id: 'floresta', nome: 'Floresta', acento: '#7ee787', roxo: '#22c55e' },
@@ -25,7 +26,7 @@ export const DESTAQUES: Destaque[] = [
 
 export type Fundo = 'escuro' | 'amoled' | 'grafite';
 export const FUNDOS: { id: Fundo; nome: string; cor: string }[] = [
-  { id: 'escuro', nome: 'Escuro', cor: '#080b12' },
+  { id: 'escuro', nome: 'Escuro', cor: '#050505' },
   { id: 'amoled', nome: 'Preto total', cor: '#000000' },
   { id: 'grafite', nome: 'Grafite', cor: '#14161c' },
 ];
@@ -55,7 +56,7 @@ export interface Acessibilidade {
 export interface Tema extends Acessibilidade { destaque: string; fundo: Fundo; animacoes: Animacoes }
 
 const PADRAO: Tema = {
-  destaque: 'kamufla', fundo: 'escuro', animacoes: 'suaves',
+  destaque: 'sants', fundo: 'escuro', animacoes: 'suaves',
   tamanho: 'normal', negrito: false, contraste: false, focoForte: false, espacado: false, legivel: false, destacar: false,
 };
 
@@ -113,11 +114,11 @@ export function aplicarTema(): void {
     raiz.style.setProperty('--saimo-roxo-escuro', misturar(d.roxo, [0, 0, 0], 0.25));
   }
   if (t.fundo !== 'escuro') raiz.style.setProperty('--saimo-fundo', FUNDOS.find((f) => f.id === t.fundo)!.cor);
-  else raiz.style.setProperty('--saimo-fundo', '#080b12');
+  else raiz.style.setProperty('--saimo-fundo', '#050505');
   raiz.dataset.animacoes = t.animacoes;
   marcarAcessibilidade(raiz, t);
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute('content', t.fundo === 'escuro' ? '#080b12' : FUNDOS.find((f) => f.id === t.fundo)!.cor);
+  if (meta) meta.setAttribute('content', t.fundo === 'escuro' ? '#050505' : FUNDOS.find((f) => f.id === t.fundo)!.cor);
 }
 
 export function definirTema(parcial: Partial<Tema>): void {

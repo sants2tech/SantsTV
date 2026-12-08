@@ -549,6 +549,11 @@ function TVPage() {
 // Componente de Filmes
 function MoviesPage() {
   const navigate = useNavigate();
+  const { search } = useLocation();
+  const secaoInicial = useMemo(() => {
+    const v = new URLSearchParams(search).get('secao');
+    return v === 'filmes' || v === 'series' || v === 'kids' ? v : null;
+  }, [search]);
   const { isAdultUnlocked } = useAdultMode();
   const { filmes } = useListas();
   const temAddons = useTemAddons();
@@ -599,6 +604,8 @@ function MoviesPage() {
       {podeVerVod && <Suspense fallback={<LoadingFallback />}>
         <div className={`catalog-container ${selectedMovie ? 'hidden-catalog' : ''}`}>
           <VodCatalog
+            key={secaoInicial ?? 'todos'}
+            secaoInicial={secaoInicial}
             onSelectMovie={handleSelectMovie}
             onBack={handleBackFromCatalog}
             isAdultUnlocked={isAdultUnlocked}

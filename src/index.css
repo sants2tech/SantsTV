@@ -12,8 +12,8 @@ html {
 
 body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-  background: #080b12;
-  color: #f4f7fb;
+  background: #050505;
+  color: #FFFFFF;
   line-height: 1.5;
   overflow-x: clip;
   overflow-y: auto;
@@ -51,7 +51,7 @@ body {
 
 /* Selection */
 ::selection {
-  background: rgba(225, 29, 46, 0.35);
+  background: rgba(227, 6, 19, 0.35);
   color: #fff;
 }
 
@@ -257,17 +257,35 @@ html[data-destacar] a:not(.barra-logo) { text-decoration: underline !important; 
 html[data-destacar] button:not(.barra-logo):not(.vod-card), html[data-destacar] [role='button'] { box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.55); }
 .previa-acess[data-destacar] button { box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.55); }
 
-/* ===== SantsTV — tema KamuflaTV (cores do kamuflatv/index.html :root) ===== */
+/* ===== SantsTV — visual novo inspirado em Claro TV+ (preto e vermelho) ===== */
 :root {
-  --saimo-acento: #e11d2e; --saimo-acento-rgb: 225, 29, 46;
-  --saimo-roxo: #e11d2e; --saimo-roxo-rgb: 225, 29, 46;
-  --saimo-roxo-claro: #f26d7a; --saimo-roxo-escuro: #a31322;
-  --saimo-fundo: #080b12;
-  --sants-bg: #080b12; --sants-panel: #101722; --sants-panel-hover: #192333;
-  --sants-card: #101722; --sants-soft: #1b2635; --sants-border: #273447;
-  --sants-text: #f4f7fb; --sants-muted: #9aa7b8; --sants-red: #e11d2e;
-  --sants-red-glow: rgba(225, 29, 46, 0.34); --sants-radius: 14px; --sants-focus: #ffd84d;
+  --saimo-acento: #E30613; --saimo-acento-rgb: 227, 6, 19;
+  --saimo-roxo: #E30613; --saimo-roxo-rgb: 227, 6, 19;
+  --saimo-roxo-claro: #FF4D5E; --saimo-roxo-escuro: #A8040F;
+  --saimo-fundo: #050505;
+  --sants-bg: #050505; --sants-panel: #141414; --sants-panel-hover: #1A1A1A;
+  --sants-card: #141414; --sants-soft: #1A1A1A; --sants-border: #262626;
+  --sants-text: #FFFFFF; --sants-muted: #B3B3B3; --sants-red: #E30613;
+  --sants-red-glow: rgba(227, 6, 19, 0.34); --sants-radius: 16px; --sants-focus: #ffd84d;
 }
 body {
-  background: radial-gradient(1200px 600px at 85% -10%, rgba(225, 29, 46, 0.08), transparent 60%), #080b12;
+  background: radial-gradient(1200px 600px at 85% -10%, rgba(227, 6, 19, 0.12), transparent 60%), #050505;
 }
+
+/* ===== SantsTV — visual novo inspirado em Claro TV+ (vermelho e preto) =====
+   Hero grande, trilhos horizontais, cartões 16:9 arredondados, pouco texto.
+   Marca SantsTV em todo lugar; nada da Claro é copiado (nome, logo, slogan). */
+.heroi { min-height: 62vh; }
+.heroi h1 { font-size: clamp(2.2rem, 4.6vw, 3.4rem); font-weight: 800; }
+.heroi-botao {
+  display: inline-flex; align-items: center; gap: 10px; margin-top: 1.1rem;
+  background: #E30613; color: #fff; font-weight: 800; font-size: 1rem;
+  padding: 13px 26px; border-radius: 999px; box-shadow: 0 10px 30px rgba(227, 6, 19, 0.45);
+}
+.heroi-botao:hover { background: #F21625; }
+.fileira h2 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; }
+.fileira-ver { color: #E30613 !important; }
+.fileira-ver:hover { background: rgba(227, 6, 19, 0.14) !important; }
+.cartao-capa-img, .cartao-capa-img img { border-radius: 12px; }
+.cartao-largo { border-radius: 14px; }
+.barra-topo { background: rgba(5, 5, 5, 0.72); }

@@ -1,6 +1,6 @@
 # SantsTV
 
-> Baseado no Saimo-Site (Saimo TV, MIT), com a aparência do KamuflaTV (fundo `#080b12`, vermelho `#e11d2e`) e a lista de canais padrão do KamuflaTV (`https://canais-saimo.pages.dev/`, filmes/séries em `https://filmes-saimo.pages.dev/`). Addons Stremio: zero pré-instalados — o usuário adiciona pela URL do manifesto em Ajustes > Listas e conteúdo. Veja `README-SANTSTV.md` para o resumo do projeto.
+> Baseado no Saimo-Site (Saimo TV, MIT), com visual novo inspirado em Claro TV+ (fundo preto `#050505`, vermelho `#E30613`, menu superior e trilhos) e a lista de canais padrão do KamuflaTV (`https://canais-saimo.pages.dev/`, filmes/séries em `https://filmes-saimo.pages.dev/`). Addons Stremio: zero pré-instalados — o usuário adiciona pela URL do manifesto em Ajustes > Listas e conteúdo. Veja `README-SANTSTV.md` para o resumo do projeto.
 
 # SantsTV — Web
 

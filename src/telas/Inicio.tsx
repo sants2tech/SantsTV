@@ -107,6 +107,17 @@ export function Inicio() {
     () => favoritos.map((id) => canais.find((c) => c.id === id)).filter((c): c is Channel => !!c),
     [favoritos, canais]);
 
+  const normCat = (v?: string) =>
+    (v ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const canaisPor = (termo: string) =>
+    canais.filter((c) => normCat(c.category).includes(termo)).slice(0, 30);
+  const esportes = canaisPor('esport');
+  const noticias = canaisPor('noticia');
+  const top10 = useMemo(() => filas.flatMap((f) => f.itens).slice(0, 10), [filas]);
+  const lancamentos = useMemo(
+    () => filas.find((f) => /lançament/i.test(f.titulo))?.itens ?? [],
+    [filas]);
+
   const primeiro = filas[0]?.itens[0] ?? null;
   const heroi = useHeroiVod(sob ?? primeiro);
 
@@ -116,7 +127,7 @@ export function Inicio() {
     <div className="tela tela-com-barra">
       <Abertura />
       <BarraTopo />
-      <Heroi item={heroi} />
+      <Heroi item={heroi} aoAssistir={() => { const alvo = sob ?? primeiro; if (alvo) abrirVod(alvo); }} />
 
       {!links.canais && !temMinhas && !temAddons && <SemLista tipo="canais" />}
       {!temVod && !temAddons && <SemLista tipo="filmes" />}
@@ -142,7 +153,7 @@ export function Inicio() {
       )}
 
       {noAr.length > 0 && (
-        <Fileira titulo="Ao vivo agora" aoVerTodos={() => navigate('/tv')} rotuloVerTodos="Abrir Ao vivo">
+        <Fileira titulo="Destaques no ar" aoVerTodos={() => navigate('/tv')} rotuloVerTodos="Abrir Ao vivo">
           {noAr.map(({ canal, titulo, progresso }) => (
             <CartaoLargo
               key={canal.id}
@@ -153,6 +164,44 @@ export function Inicio() {
               progresso={progresso}
               aoAbrir={() => abrirCanal(canal)}
             />
+          ))}
+        </Fileira>
+      )}
+
+      {top10.length > 0 && (
+        <Fileira titulo="Top 10" aoVerTodos={() => navigate('/movies')} rotuloVerTodos="Abrir On Demand">
+          {top10.map((i, idx) => (
+            <CartaoCapa key={`${i.tipo}${i.titulo}${i.ano}`} titulo={i.titulo} capa={i.capa}
+              rotulo={`#${idx + 1} · ${i.ano || ROTULO_TIPO[i.tipo]}`} aoAbrir={() => abrirVod(i)} aoPassar={() => setSob(i)} />
+          ))}
+        </Fileira>
+      )}
+
+      {esportes.length > 0 && (
+        <Fileira titulo="Canais de Esportes" aoVerTodos={() => navigate('/tv')} rotuloVerTodos="Abrir Ao vivo">
+          {esportes.map((c) => (
+            <CartaoLargo key={c.id} titulo={c.name} logo={c.logo}
+              linha={getCurrentProgram(c.id)?.current?.title ?? c.category}
+              selo="AO VIVO" aoAbrir={() => abrirCanal(c)} />
+          ))}
+        </Fileira>
+      )}
+
+      {noticias.length > 0 && (
+        <Fileira titulo="Canais de Notícias" aoVerTodos={() => navigate('/tv')} rotuloVerTodos="Abrir Ao vivo">
+          {noticias.map((c) => (
+            <CartaoLargo key={c.id} titulo={c.name} logo={c.logo}
+              linha={getCurrentProgram(c.id)?.current?.title ?? c.category}
+              selo="AO VIVO" aoAbrir={() => abrirCanal(c)} />
+          ))}
+        </Fileira>
+      )}
+
+      {lancamentos.length > 0 && (
+        <Fileira titulo="Lançamentos" aoVerTodos={() => navigate('/movies')} rotuloVerTodos="Abrir On Demand">
+          {lancamentos.map((i) => (
+            <CartaoCapa key={`${i.tipo}${i.titulo}${i.ano}`} titulo={i.titulo} capa={i.capa}
+              rotulo={i.ano || ROTULO_TIPO[i.tipo]} aoAbrir={() => abrirVod(i)} aoPassar={() => setSob(i)} />
           ))}
         </Fileira>
       )}

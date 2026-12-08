@@ -1,8 +1,9 @@
 /**
- * A barra do topo, a mesma do app do Mac e da TV Box: o ícone, as abas
- * (Buscar, Início, Ao vivo, Eventos, On Demand, Favoritos, Rádios), a engrenagem
- * dos ajustes e o relógio. A aba aberta é uma cápsula que desliza até a
- * escolhida; Alt+1 a Alt+8 levam a cada uma (⌘ não serve: o navegador a usa).
+ * A barra do topo, estilo Claro TV+ (menu superior): o ícone, as abas
+ * (Início, Ao vivo, Programas de TV, Filmes, Séries, Esportes, Kids, Guia de TV,
+ * Busca), a engrenagem dos ajustes e o relógio. A aba aberta é uma cápsula que
+ * desliza até a escolhida; Alt+1 a Alt+9 levam a cada uma (⌘ não serve).
+ * Favoritos e Rádios saíram do topo e seguem na Home e na navegação móvel.
  *
  * Vinte cliques no ícone abrem o PIN do modo adulto, como no site de sempre.
  */
@@ -19,6 +20,8 @@ import { ehKids } from '../perfis/kids';
 
 interface Aba {
   rota: string;
+  /** Seção do On Demand (?secao=...) que esta aba abre; sem ela, abre a rota. */
+  secao?: 'filmes' | 'series' | 'kids';
   rotulo: string;
   /** Caminhos que também deixam esta aba acesa. */
   prefixos?: string[];
@@ -29,31 +32,24 @@ interface Aba {
 const tr = { fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round' } as const;
 
 const ABAS: Aba[] = [
-  { rota: '/busca', rotulo: 'Buscar', icone: <svg viewBox="0 0 24 24" {...tr}><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg> },
   { rota: '/home', rotulo: 'Início', icone: <svg viewBox="0 0 24 24" {...tr}><path d="M3 11 12 3l9 8" /><path d="M5 10v10h14V10" /></svg> },
   { rota: '/tv', rotulo: 'Ao vivo', prefixos: ['/tv/'], icone: <svg viewBox="0 0 24 24" {...tr}><rect x="2" y="4" width="20" height="14" rx="2" /><path d="M8 21h8M12 18v3" /></svg> },
-  { rota: '/eventos', rotulo: 'Eventos', icone: <svg viewBox="0 0 24 24" {...tr}><circle cx="12" cy="12" r="9" /><path d="m12 7 4 3-1.5 5h-5L8 10z" /></svg> },
-  { rota: '/movies', rotulo: 'On Demand', icone: <svg viewBox="0 0 24 24" {...tr}><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M7 3v18M17 3v18M3 8h4M3 16h4M17 8h4M17 16h4" /></svg> },
-  { rota: '/favoritos', rotulo: 'Favoritos', icone: <svg viewBox="0 0 24 24" {...tr}><path d="M12 21s-8-4.9-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.1-8 11-8 11z" /></svg> },
-  { rota: '/radios', rotulo: 'Rádios', icone: <svg viewBox="0 0 24 24" {...tr}><rect x="3" y="8" width="18" height="12" rx="2" /><circle cx="15" cy="14" r="3" /><path d="M7 12h3M7 16h3M5 8l11-5" /></svg> },
-  {
-    rota: '/app',
-    rotulo: 'Baixar app',
-    destacada: true,
-    icone: (
-      <svg viewBox="0 0 24 24" {...tr}>
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-        <polyline points="7 10 12 15 17 10" />
-        <line x1="12" y1="15" x2="12" y2="3" />
-      </svg>
-    ),
-  },
+  { rota: '/movies', rotulo: 'Programas de TV', secao: 'series', icone: <svg viewBox="0 0 24 24" {...tr}><path d="M3 7h18M7 3l3 4M14 3l3 4M5 7h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z" /></svg> },
+  { rota: '/movies', rotulo: 'Filmes', secao: 'filmes', icone: <svg viewBox="0 0 24 24" {...tr}><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M7 3v18M17 3v18M3 8h4M3 16h4M17 8h4M17 16h4" /></svg> },
+  { rota: '/movies', rotulo: 'Séries', secao: 'series', icone: <svg viewBox="0 0 24 24" {...tr}><path d="M3 7h18M7 3l3 4M14 3l3 4M5 7h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z" /></svg> },
+  { rota: '/eventos', rotulo: 'Esportes', icone: <svg viewBox="0 0 24 24" {...tr}><circle cx="12" cy="12" r="9" /><path d="m12 7 4 3-1.5 5h-5L8 10z" /></svg> },
+  { rota: '/movies', rotulo: 'Kids', secao: 'kids', icone: <svg viewBox="0 0 24 24" {...tr}><circle cx="12" cy="12" r="9" /><path d="M8.5 14.5s1.5 1.5 3.5 1.5 3.5-1.5 3.5-1.5" /><circle cx="9" cy="9.5" r="0.5" fill="currentColor" /><circle cx="15" cy="9.5" r="0.5" fill="currentColor" /></svg> },
+  { rota: '/tv', rotulo: 'Guia de TV', icone: <svg viewBox="0 0 24 24" {...tr}><path d="M4 5h16M4 10h10M4 15h16M4 20h8M17 9l3 2-3 2V9Z" /></svg> },
+  { rota: '/busca', rotulo: 'Busca', icone: <svg viewBox="0 0 24 24" {...tr}><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg> },
 ];
 
 const relogio = () => new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
 
-const ativa = (a: Aba, caminho: string) =>
-  caminho === a.rota || (a.rota === '/home' && caminho === '/') || (a.prefixos?.some((p) => caminho.startsWith(p)) ?? false);
+const ativa = (a: Aba, caminho: string, busca = '') => {
+  if (a.secao) return caminho === '/movies' && new URLSearchParams(busca).get('secao') === a.secao;
+  if (a.rota === '/tv' && a.rotulo === 'Guia de TV') return false;
+  return caminho === a.rota || (a.rota === '/home' && caminho === '/') || (a.prefixos?.some((p) => caminho.startsWith(p)) ?? false);
+};
 
 interface BarraTopoProps {
   /** Se `false`, força a barra a ficar oculta independente do mouse. Se omitido, auto-esconde apenas se estiver em rota com player. */
@@ -68,7 +64,7 @@ export const BarraTopo = memo(function BarraTopo({ visible: visibleProp, autoHid
   const radio = useSyncExternalStore(assinar, atualRadio);
   useSyncExternalStore(assinarPerfis, versaoPerfis);
   const perfil = perfilAtivo();
-  const { pathname } = useLocation();
+  const { pathname, search } = useLocation();
   const [hora, setHora] = useState(relogio);
   const [cliques, setCliques] = useState(0);
   const [pedePin, setPedePin] = useState(false);
@@ -175,7 +171,7 @@ export const BarraTopo = memo(function BarraTopo({ visible: visibleProp, autoHid
     medir();
     window.addEventListener('resize', medir);
     return () => window.removeEventListener('resize', medir);
-  }, [pathname]);
+  }, [pathname, search]);
 
   const aoClicarLogo = (e: React.MouseEvent<HTMLButtonElement>) => {
     (e.currentTarget as HTMLElement)?.blur();
@@ -222,7 +218,7 @@ export const BarraTopo = memo(function BarraTopo({ visible: visibleProp, autoHid
           <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
             <defs>
               <linearGradient id="barraLogoGrad" x1="5" y1="5" x2="27" y2="24" gradientUnits="userSpaceOnUse">
-                <stop stopColor="#e11d2e" /><stop offset="1" stopColor="#a31322" />
+                <stop stopColor="#E30613" /><stop offset="1" stopColor="#A8040F" />
               </linearGradient>
             </defs>
             <path d="M5 8a3 3 0 0 1 3-3h16a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V8Z" fill="url(#barraLogoGrad)" />
@@ -237,10 +233,10 @@ export const BarraTopo = memo(function BarraTopo({ visible: visibleProp, autoHid
           {ABAS.map((a, i) => (
             <button
               key={a.rota}
-              className={`${ativa(a, pathname) ? 'on' : ''} ${a.destacada ? 'destacada' : ''}`}
-              data-ativa={ativa(a, pathname) ? '1' : '0'}
+              className={`${ativa(a, pathname, search) ? 'on' : ''} ${a.destacada ? 'destacada' : ''}`}
+              data-ativa={ativa(a, pathname, search) ? '1' : '0'}
               onClick={(e) => {
-                navigate(a.rota);
+                navigate(a.secao ? `${a.rota}?secao=${a.secao}` : a.rota);
                 (e.currentTarget as HTMLElement)?.blur();
               }}
               title={`${a.rotulo} (Alt+${i + 1})`}
@@ -297,7 +293,7 @@ export const BarraTopo = memo(function BarraTopo({ visible: visibleProp, autoHid
               (e.currentTarget as HTMLElement)?.blur();
               navigate('/ajustes');
             }}
-            title="Ajustes (Alt+8)"
+            title="Ajustes (Alt+9)"
             aria-label="Ajustes"
           >
             <svg viewBox="0 0 24 24" {...tr}>

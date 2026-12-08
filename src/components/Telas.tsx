@@ -17,7 +17,7 @@ export interface Destaque {
   capa?: string | null;
 }
 
-export function Heroi({ item }: { item: Destaque | null }) {
+export function Heroi({ item, aoAssistir }: { item: Destaque | null; aoAssistir?: () => void }) {
   if (!item) return <div className="heroi heroi-vazio" />;
   const imagem = item.fundo || item.capa;
   return (
@@ -30,6 +30,11 @@ export function Heroi({ item }: { item: Destaque | null }) {
         )}
         <h1>{item.titulo}</h1>
         {item.sinopse && <p>{item.sinopse}</p>}
+        {aoAssistir && (
+          <button type="button" className="heroi-botao" onClick={aoAssistir}>
+            ▶ Assistir agora
+          </button>
+        )}
       </div>
     </section>
   );
