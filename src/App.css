@@ -791,3 +791,190 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .heroi, .cartao-capa-img, .cartao-largo, .navegacao-lateral-item { transition:none !important; }
 }
+
+
+
+/* SantsTV app shell — interface de produto, não landing page */
+:root {
+  color-scheme: dark;
+  --sants-bg:#080B16;
+  --sants-panel:#11182A;
+  --sants-panel-2:#151F35;
+  --sants-blue:#286BFF;
+  --sants-cyan:#16D9C0;
+  --sants-violet:#8B5CFF;
+  --sants-text:#F4F7FF;
+  --sants-muted:#A6B6D4;
+  --sants-border:rgba(65,99,157,.34);
+}
+html,body,#root { min-height:100%; background:var(--sants-bg); color:var(--sants-text); }
+body {
+  background:
+    radial-gradient(ellipse at 78% -12%,rgba(40,107,255,.13),transparent 42rem),
+    radial-gradient(ellipse at 8% 45%,rgba(80,43,180,.08),transparent 36rem),
+    var(--sants-bg);
+}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible { outline:2px solid var(--sants-cyan); outline-offset:3px; }
+::selection { background:rgba(40,107,255,.4); color:white; }
+
+/* A Home é uma tela de streaming: remove a faixa de propaganda da marca. */
+.marca { display:none !important; }
+.tela {
+  min-height:100vh;
+  padding-bottom:clamp(80px,8vh,110px);
+  background:transparent !important;
+}
+.tela.tela-com-barra { padding-top:0 !important; }
+.tela .heroi {
+  height:clamp(270px,42vh,430px) !important;
+  margin:12px clamp(16px,2.2vw,34px) 26px !important;
+  border:1px solid rgba(40,107,255,.5) !important;
+  border-radius:15px !important;
+  box-shadow:0 18px 52px rgba(0,0,0,.46),0 0 32px rgba(40,107,255,.13),0 0 22px rgba(139,92,255,.10) !important;
+}
+.tela .heroi-vinheta {
+  background:linear-gradient(90deg,rgba(5,10,24,.94) 0%,rgba(5,10,24,.62) 44%,rgba(5,10,24,.06) 82%),linear-gradient(0deg,#080B16 0%,transparent 46%) !important;
+}
+.tela .heroi-texto { max-width:620px !important; padding:0 clamp(18px,2.5vw,38px) 28px !important; }
+.tela .heroi h1 { font-size:clamp(1.8rem,3.3vw,3.1rem) !important; letter-spacing:-.045em !important; }
+.tela .heroi p { max-width:520px; }
+.tela .heroi-selos span {
+  background:rgba(5,12,29,.72) !important;
+  border:1px solid rgba(40,107,255,.38) !important;
+  border-radius:999px !important;
+}
+.fileira { margin-bottom:26px !important; }
+.fileira > header { padding:0 clamp(16px,2.2vw,34px) !important; margin-bottom:9px !important; }
+.fileira h2 { font-size:clamp(1rem,1.3vw,1.22rem) !important; font-weight:760 !important; letter-spacing:-.025em; }
+.fileira-trilho { padding:6px clamp(16px,2.2vw,34px) 12px !important; gap:13px !important; }
+.cartao-capa-wrap,.cartao-capa { width:clamp(126px,11vw,166px) !important; }
+.cartao-capa-img {
+  border-radius:10px !important;
+  border:1px solid rgba(72,106,164,.42) !important;
+  background:linear-gradient(145deg,#172440,#0A1020) !important;
+}
+.cartao-capa:hover .cartao-capa-img,.cartao-capa:focus-visible .cartao-capa-img {
+  border-color:var(--sants-blue) !important;
+  box-shadow:0 10px 30px rgba(40,107,255,.28),0 0 0 1px rgba(139,92,255,.26) !important;
+}
+.cartao-largo {
+  background:linear-gradient(145deg,rgba(19,31,54,.96),rgba(9,15,29,.98)) !important;
+  border:1px solid var(--sants-border) !important;
+  border-radius:12px !important;
+}
+.cartao-largo:hover { border-color:rgba(40,107,255,.8) !important; }
+
+/* Sidebar: moldura persistente de aplicativo. */
+@media (min-width:1024px) {
+  .navegacao-lateral {
+    width:224px !important;
+    background:linear-gradient(180deg,#101A31 0%,#080B16 100%) !important;
+    border-right:1px solid var(--sants-border) !important;
+    box-shadow:12px 0 42px rgba(0,0,0,.26) !important;
+    padding:18px 11px 14px !important;
+  }
+  .page-container:not(.tv-page),.tela:not(.tv-page),.vod-catalog {
+    margin-left:224px !important;
+    width:calc(100% - 224px) !important;
+  }
+  .navegacao-lateral-logo img { width:174px !important; }
+  .navegacao-lateral-item {
+    min-height:42px;
+    border-radius:9px !important;
+    border-left:2px solid transparent !important;
+    color:#A6B6D4 !important;
+    font-size:.9rem !important;
+  }
+  .navegacao-lateral-item.ativo {
+    color:white !important;
+    background:linear-gradient(100deg,rgba(40,107,255,.3),rgba(40,107,255,.07)) !important;
+    border-left-color:var(--sants-blue) !important;
+    box-shadow:inset 0 0 20px rgba(40,107,255,.1),0 0 16px rgba(40,107,255,.08) !important;
+  }
+  .navegacao-lateral-item.ativo svg { color:var(--sants-cyan) !important; }
+}
+
+/* Player ao vivo e guia: moldura de central de TV, sem aparência de modal de site. */
+.eg-overlay {
+  background:rgba(3,7,17,.88) !important;
+  backdrop-filter:blur(12px) !important;
+  -webkit-backdrop-filter:blur(12px) !important;
+}
+.eg {
+  width:min(98vw,1600px) !important;
+  height:min(94vh,1040px) !important;
+  border:1px solid rgba(40,107,255,.52) !important;
+  border-radius:14px !important;
+  background:linear-gradient(180deg,#0D1528,#080B16) !important;
+  box-shadow:0 26px 100px rgba(0,0,0,.78),0 0 38px rgba(40,107,255,.14) !important;
+}
+.eg-topo {
+  min-height:64px;
+  background:rgba(13,22,42,.96) !important;
+  border-bottom:1px solid var(--sants-border) !important;
+}
+.eg-titulo > svg { stroke:var(--sants-cyan) !important; }
+.eg .eg-prog.no-ar {
+  background:linear-gradient(110deg,rgba(40,107,255,.36),rgba(40,107,255,.14)) !important;
+  border-color:rgba(40,107,255,.82) !important;
+}
+.eg .eg-prog.selecionado {
+  border-color:var(--sants-cyan) !important;
+  box-shadow:0 0 0 1px var(--sants-cyan),0 0 18px rgba(22,217,192,.16) !important;
+}
+.eg-agora-linha { background:var(--sants-cyan) !important; box-shadow:0 0 10px rgba(22,217,192,.65); }
+.eg-miniplayer {
+  order:1;
+  background:linear-gradient(90deg,rgba(16,28,52,.98),rgba(8,15,30,.98)) !important;
+  border-top:1px solid var(--sants-border) !important;
+  min-height:66px;
+}
+.eg-rolagem { order:2; }
+
+/* Catálogos: área útil e filtros com padrão de app IPTV. */
+.vod-catalog {
+  background:
+    radial-gradient(ellipse at 80% 0%,rgba(40,107,255,.10),transparent 36rem),
+    var(--sants-bg) !important;
+}
+.vod-sub-barra {
+  background:rgba(10,17,34,.96) !important;
+  border-color:var(--sants-border) !important;
+  box-shadow:0 10px 34px rgba(0,0,0,.34) !important;
+}
+.vod-sub-pill.ativa {
+  background:linear-gradient(110deg,var(--sants-blue),#604DFF) !important;
+  border-color:transparent !important;
+}
+
+/* Layouts menores: mesma identidade, navegação por toque e rolagem natural. */
+@media (max-width:1023px) {
+  .tela .heroi { margin:10px 16px 22px !important; }
+  .tela .fileira > header { padding-left:16px !important; padding-right:16px !important; }
+  .tela .fileira-trilho { padding-left:16px !important; padding-right:16px !important; }
+}
+@media (max-width:700px) {
+  .tela { padding-bottom:calc(82px + env(safe-area-inset-bottom)) !important; }
+  .tela .heroi {
+    height:230px !important;
+    margin:8px 12px 20px !important;
+    border-radius:12px !important;
+  }
+  .tela .heroi-texto { padding:0 16px 18px !important; }
+  .tela .heroi h1 { font-size:1.65rem !important; }
+  .tela .heroi p { font-size:.82rem !important; -webkit-line-clamp:2; }
+  .fileira { margin-bottom:20px !important; }
+  .fileira > header { padding:0 13px !important; }
+  .fileira-trilho { padding:5px 13px 10px !important; gap:10px !important; }
+  .cartao-capa-wrap,.cartao-capa { width:116px !important; }
+  .eg-overlay { padding:0 !important; }
+  .eg {
+    width:100vw !important;
+    height:100dvh !important;
+    max-height:100dvh !important;
+    border-radius:0 !important;
+    border:0 !important;
+  }
+  .eg-topo { padding:10px 12px !important; gap:8px !important; }
+  .eg-busca { width:min(38vw,190px) !important; }
+}
