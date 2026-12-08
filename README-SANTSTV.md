@@ -76,3 +76,13 @@ Build verificado em 2026-12-08: `npm run build` passa (exit 0). O `dist/index.ht
 - Dados externos ainda hospedados pelo Saimo: eventos (`saimo-tv.pages.dev/eventos-extra.json`) e o proxy reserva em `src/utils/streamUrl.ts`.
 - `scripts/publicar_site.sh` aponta para a conta Cloudflare do Saimo — não usar; o deploy do SantsTV precisa do próprio projeto.
 - `scripts/montar_tv.sh` (pacotes `.wgt`/`.ipk`) ainda usa nomes Saimo.
+
+## 1.4.0 — Dark Neon Experience (2026-12-08)
+
+- Paleta nova em todo o site: fundo `#080B16`, painéis `#11182A`, azul elétrico `#286BFF` (ação/seleção), turquesa `#16D9C0`, violeta `#8B5CFF`, texto `#F4F7FF`. O vermelho `#E30613` do visual anterior (inspirado em Claro TV+) não aparece mais no CSS servido.
+- Fonte única de interface: Inter (Google Fonts, com fallback do sistema).
+- Logo nova em SVG (`public/logo-santstv.svg` e `public/logo-santstv-icone.svg`): botão de play geométrico com contorno azul→violeta, "Sants" em branco e "TV" em azul. É a proposta inicial em SVG do documento; antes de uso comercial, recomenda-se finalizar os arquivos mestres SVG. A logo provisória em PNG (`logo-santstv.png`, 1,1 MB) não é mais referenciada.
+- Navegação lateral no computador e na TV (`src/components/NavegacaoLateral.tsx`): Início, Ao Vivo, Filmes, Séries, Esportes, Minha lista, Histórico, Pesquisar, Perfil e Configurações. No celular continua a barra de baixo.
+- Histórico novo (`/historico`, `src/telas/Historico.tsx`): o que foi assistido, com o ponto onde parou, a partir dos dados reais de "Continue assistindo".
+- Ao Vivo abre direto na grade de programação (EPG): o guia já abre ao entrar em `/tv`, com canais à esquerda, linha do tempo, programa atual/próximo e progresso, e mini player no rodapé do guia (canal tocando + programa no ar + botão Assistir).
+- Mantidos da 1.3.0: `/` redireciona para `/home`, proxy `/api/proxy` (DNS e http), sem telas de DNS 1.1.1.1 nem de "página separada".
