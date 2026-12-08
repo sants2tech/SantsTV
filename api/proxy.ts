@@ -12,16 +12,36 @@
  * isso que vale manter esta cópia de pé mesmo com o site hospedado na
  * Cloudflare, com `VITE_PROXY_BASE` apontando para cá.
  */
-import type { IncomingMessage, ServerResponse } from 'node:http';
 import { onRequest } from '../functions/api/proxy';
 
 export const config = {
   runtime: 'nodejs',
 };
 
+/**
+ * Pedido/resposta HTTP tipados de forma estrutural (sem importar tipos do
+ * Node): a etapa de tipos da Vercel não resolve `node:http` aqui e a função
+ * subia quebrada. Em runtime a Vercel entrega os objetos reais do Node, que
+ * satisfazem estas formas.
+ */
+interface PedidoHttp {
+  headers: Record<string, string | string[] | undefined>;
+  method?: string;
+  url?: string;
+}
+
+interface RespostaHttp {
+  statusCode: number;
+  setHeader: (chave: string, valor: string) => void;
+  end: () => void;
+  write: (parte: Uint8Array) => boolean;
+  once: (evento: string, cb: (...args: unknown[]) => void) => void;
+  on: (evento: string, cb: (...args: unknown[]) => void) => void;
+}
+
 export default async function handler(
-  req: IncomingMessage,
-  res: ServerResponse,
+  req: PedidoHttp,
+  res: RespostaHttp,
 ): Promise<void> {
   const host = req.headers.host ?? 'localhost';
   const protocolo = (req.headers['x-forwarded-proto'] as string | undefined) ?? 'https';
