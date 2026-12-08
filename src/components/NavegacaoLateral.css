@@ -1,0 +1,141 @@
+/* Navegação lateral — Dark Neon Experience.
+   Só no computador e na TV (a partir de 1024 px): a sidebar fixa à esquerda
+   vira a navegação principal e a barra do topo some. No celular e no tablet
+   valem a barra de baixo (NavegacaoMobile) e a barra do topo (BarraTopo). */
+
+.navegacao-lateral {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .navegacao-lateral {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 232px;
+    z-index: 800;
+    padding: 20px 12px 16px;
+    background: linear-gradient(180deg, #0B1122 0%, #080B16 100%);
+    border-right: 1px solid #1E2A44;
+  }
+
+  /* A barra do topo some no desktop: a sidebar é a navegação. O modal do PIN
+     do modo adulto é irmão da barra (.pin-modal-backdrop), então não some junto. */
+  .barra-topo {
+    display: none !important;
+  }
+
+  /* As telas deixam a faixa da sidebar livre. */
+  .page-container:not(.tv-page) {
+    margin-left: 232px;
+  }
+
+  /* O Ao vivo é fixo na tela inteira: encolhe em vez de ficar por baixo da sidebar. */
+  .page-container.tv-page {
+    left: 232px;
+    width: calc(100vw - 232px);
+  }
+
+  /* No modo teatro o vídeo toma a tela toda e a sidebar sai. */
+  body:has(.tv-page.theater-mode) .navegacao-lateral {
+    display: none;
+  }
+  .page-container.tv-page.theater-mode {
+    left: 0;
+    width: 100vw;
+  }
+
+  /* Sem a barra do topo, as telas não precisam do recuo de 76 px dela. */
+  .tela.tela-com-barra,
+  .modo-tv .tela.tela-com-barra {
+    padding-top: 24px;
+  }
+
+  .navegacao-lateral-logo {
+    display: flex;
+    align-items: center;
+    padding: 4px 10px 18px;
+    border-radius: 14px;
+  }
+  .navegacao-lateral-logo:hover {
+    background: rgba(255, 255, 255, 0.05);
+  }
+  .navegacao-lateral-logo img {
+    width: 172px;
+    height: auto;
+  }
+
+  .navegacao-lateral-itens {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+    overflow-y: auto;
+  }
+
+  .navegacao-lateral-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 12px;
+    border-radius: 12px;
+    border-left: 3px solid transparent;
+    color: #AAB6D3;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: left;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+  }
+  .navegacao-lateral-item svg {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+  }
+  .navegacao-lateral-item:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #F4F7FF;
+  }
+  .navegacao-lateral-item.ativo {
+    background: rgba(40, 107, 255, 0.16);
+    border-left-color: #286BFF;
+    color: #F4F7FF;
+  }
+  .navegacao-lateral-item.ativo svg {
+    color: #286BFF;
+  }
+  .navegacao-lateral-item:focus-visible {
+    outline: 2px solid #16D9C0;
+    outline-offset: 1px;
+  }
+
+  .navegacao-lateral-rodape {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding-top: 12px;
+    border-top: 1px solid #1E2A44;
+  }
+
+  .navegacao-lateral-perfil {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    color: #F4F7FF;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-align: left;
+  }
+  .navegacao-lateral-perfil:hover {
+    background: rgba(255, 255, 255, 0.06);
+  }
+  .navegacao-lateral-perfil-nome {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}

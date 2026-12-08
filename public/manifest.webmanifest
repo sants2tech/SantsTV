@@ -6,14 +6,15 @@
   "scope": "/",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#050505",
-  "theme_color": "#050505",
+  "background_color": "#080B16",
+  "theme_color": "#080B16",
   "lang": "pt-BR",
   "icons": [
     {
-      "src": "/logo-santstv.png",
-      "sizes": "1254x1254",
-      "type": "image/png"
+      "src": "/logo-santstv-icone.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     },
     {
       "src": "/icons/icon-192.png",

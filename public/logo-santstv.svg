@@ -1,0 +1,25 @@
+<!-- SantsTV — assinatura Dark Neon Experience (proposta inicial em SVG).
+     Botão de play geométrico com contorno em azul elétrico (#286BFF) e violeta
+     (#8B5CFF); "Sants" em branco e "TV" em azul, conforme o documento
+     "SantsTV Dark Neon Experience". Antes de uso comercial, recomenda-se
+     finalizar os arquivos mestres SVG. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 96" role="img" aria-label="SantsTV — Dark Neon Experience">
+  <defs>
+    <linearGradient id="borda" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#286BFF" />
+      <stop offset="0.55" stop-color="#5B6CFF" />
+      <stop offset="1" stop-color="#8B5CFF" />
+    </linearGradient>
+    <linearGradient id="fundo" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16213B" />
+      <stop offset="1" stop-color="#080B16" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(6 16)">
+    <path d="M22 7.5 53 27.5a7 7 0 0 1 0 9L22 56.5A7 7 0 0 1 11 51V13a7 7 0 0 1 11-5.5Z"
+          fill="url(#fundo)" stroke="url(#borda)" stroke-width="5" stroke-linejoin="round" />
+    <path d="M27 20.5v23l19-11.5-19-11.5Z" fill="#F4F7FF" />
+  </g>
+  <text x="82" y="56" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#F4F7FF">Sants<tspan fill="#286BFF">TV</tspan></text>
+  <text x="84" y="80" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="4.5" fill="#8FA3C8">DARK NEON EXPERIENCE</text>
+</svg>

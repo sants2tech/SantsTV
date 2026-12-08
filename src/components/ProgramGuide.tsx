@@ -515,6 +515,12 @@ function GuiaAberto({ channels, currentChannel, onSelectChannel, onClose }: Prog
   const diaNaBorda = diaRelativo(inicio + (faixa.m0 + MINUTOS_MARGEM) * MINUTO, agora);
 
   const visiveis = lista.slice(faixa.r0, faixa.r1);
+  // O mini player no rodapé do guia: o canal que está tocando e o programa no ar.
+  const programaAtual = useMemo(() => {
+    if (!currentChannel) return null;
+    const progs = getChannelEPG(currentChannel.id).programs;
+    return progs.find((p) => p.startTime.getTime() <= agora && p.endTime.getTime() > agora) ?? null;
+  }, [currentChannel, agora]);
   const estilo = {
     '--eg-canal': `${medidas.canal}px`,
     '--eg-linha': `${medidas.linha}px`,
@@ -639,6 +645,25 @@ function GuiaAberto({ channels, currentChannel, onSelectChannel, onClose }: Prog
             )}
           </div>
         </div>
+
+        {currentChannel && (
+          <div className="eg-miniplayer">
+            {programaAtual && (
+              <div className="eg-miniplayer-barra" aria-hidden="true">
+                <span style={{ width: `${Math.max(0, Math.min(100, ((agora - programaAtual.startTime.getTime()) / (programaAtual.endTime.getTime() - programaAtual.startTime.getTime())) * 100))}%` }} />
+              </div>
+            )}
+            <LogoCanal canal={currentChannel} />
+            <div className="eg-miniplayer-info">
+              <strong>{currentChannel.name}</strong>
+              <span>{programaAtual ? `${programaAtual.title} · ${hora(programaAtual.startTime.getTime())} – ${hora(programaAtual.endTime.getTime())}` : 'Ao vivo'}</span>
+            </div>
+            <button type="button" className="eg-assistir eg-miniplayer-btn" onClick={onClose} data-focusable="true" data-focus-key="guide-miniplayer-assistir">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
+              Assistir
+            </button>
+          </div>
+        )}
 
         {selecao && (
           <Detalhes

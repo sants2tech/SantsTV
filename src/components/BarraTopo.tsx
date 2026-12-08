@@ -1,9 +1,12 @@
 /**
- * A barra do topo, estilo Claro TV+ (menu superior): o ícone, as abas
+ * A barra do topo, estilo Dark Neon: o ícone, as abas
  * (Início, Ao vivo, Programas de TV, Filmes, Séries, Esportes, Kids, Guia de TV,
  * Busca), a engrenagem dos ajustes e o relógio. A aba aberta é uma cápsula que
  * desliza até a escolhida; Alt+1 a Alt+9 levam a cada uma (⌘ não serve).
  * Favoritos e Rádios saíram do topo e seguem na Home e na navegação móvel.
+ *
+ * No computador e na TV a navegação principal é a sidebar (NavegacaoLateral):
+ * esta barra fica só no celular/tablet (ver NavegacaoLateral.css).
  *
  * Vinte cliques no ícone abrem o PIN do modo adulto, como no site de sempre.
  */
@@ -215,15 +218,7 @@ export const BarraTopo = memo(function BarraTopo({ visible: visibleProp, autoHid
         }}
       >
         <button className="barra-logo" onClick={aoClicarLogo} aria-label="SantsTV — início">
-          <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
-            <defs>
-              <linearGradient id="barraLogoGrad" x1="5" y1="5" x2="27" y2="24" gradientUnits="userSpaceOnUse">
-                <stop stopColor="#E30613" /><stop offset="1" stopColor="#A8040F" />
-              </linearGradient>
-            </defs>
-            <path d="M5 8a3 3 0 0 1 3-3h16a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V8Z" fill="url(#barraLogoGrad)" />
-            <path d="M12 12l9 4-9 4V12Z" fill="#fff" />
-          </svg>
+          <img src="/logo-santstv-icone.svg" alt="" aria-hidden="true" className="barra-logo-img" />
           <span>Sants<b>TV</b></span>
           {isAdultUnlocked && <em className="adult-badge">+18</em>}
         </button>

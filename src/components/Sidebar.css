@@ -644,8 +644,8 @@
   transform: translateY(-1px);
 }
 .category-pill.active {
-  background: linear-gradient(135deg, rgba(227, 6, 19, 0.25), rgba(163, 92, 240, 0.25));
-  border-color: #E30613;
+  background: linear-gradient(135deg, rgba(40, 107, 255, 0.25), rgba(163, 92, 240, 0.25));
+  border-color: #286BFF;
   color: #fff;
-  box-shadow: 0 2px 10px rgba(227, 6, 19, 0.2);
+  box-shadow: 0 2px 10px rgba(40, 107, 255, 0.2);
 }
