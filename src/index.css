@@ -331,3 +331,27 @@ body::before {
 .cartao-capa-img, .cartao-capa-img img { border-radius: 12px; }
 .cartao-largo { border-radius: 14px; }
 .barra-topo { background: rgba(5, 5, 5, 0.72); }
+
+ 
+/* SantsTV DARK NEON EXPERIENCE — identidade global */
+:root {
+  color-scheme: dark;
+  --sants-bg: #080B16;
+  --sants-surface: #11182A;
+  --sants-surface-2: #151F35;
+  --sants-blue: #286BFF;
+  --sants-cyan: #16D9C0;
+  --sants-violet: #8B5CFF;
+  --sants-text: #F4F7FF;
+  --sants-muted: #A6B6D4;
+  --sants-border: #263653;
+  --sants-glow-blue: 0 0 28px rgba(40,107,255,.20);
+  --sants-glow-violet: 0 0 28px rgba(139,92,255,.16);
+}
+html, body, #root { background: var(--sants-bg); color: var(--sants-text); }
+body { background: radial-gradient(ellipse at 80% -15%, rgba(40,107,255,.14), transparent 42rem), var(--sants-bg); }
+:focus-visible { outline: 2px solid var(--sants-cyan); outline-offset: 3px; }
+::selection { background: rgba(40,107,255,.42); color:#fff; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg,rgba(40,107,255,.6),rgba(139,92,255,.45)); }
+.page-container, .tela, .vod-catalog { background-color: var(--sants-bg); color:var(--sants-text); }
+.tela { background: radial-gradient(circle at 82% -8%, rgba(139,92,255,.12), transparent 34rem), radial-gradient(circle at 5% 0%, rgba(40,107,255,.12), transparent 31rem), var(--sants-bg); }
