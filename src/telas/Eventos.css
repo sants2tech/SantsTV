@@ -32,6 +32,6 @@
 .ev-times img, .ev-sem-escudo { width: 52px; height: 52px; object-fit: contain; }
 .ev-sem-escudo { display: grid; place-items: center; border-radius: 50%; background: rgba(255, 255, 255, 0.1); font-weight: 800; font-size: 1.4rem; }
 .ev-times span { font-size: 0.78rem; font-weight: 600; text-align: center; line-height: 1.2; max-width: 100%; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.ev-times b { font-size: 1.3rem; font-weight: 800; color: #4ff3e0; font-variant-numeric: tabular-nums; }
+.ev-times b { font-size: 1.3rem; font-weight: 800; color: #16D9C0; font-variant-numeric: tabular-nums; }
 .ev-cartao footer { display: flex; align-items: center; gap: 8px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.08); font-size: 0.78rem; color: rgba(255, 255, 255, 0.7); }
 .ev-cartao footer img { height: 18px; max-width: 40px; object-fit: contain; }
