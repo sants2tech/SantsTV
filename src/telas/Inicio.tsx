@@ -5,7 +5,6 @@
  */
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Abertura } from '../components/Abertura';
 import { BarraTopo } from '../components/BarraTopo';
 import { CartaoCapa, CartaoLargo, Fileira, Heroi, SemLista } from '../components/Telas';
 import { useCanais } from '../hooks/useCanais';
@@ -125,9 +124,19 @@ export function Inicio() {
 
   return (
     <div className="tela tela-com-barra">
-      <Abertura />
       <BarraTopo />
-      <Heroi item={heroi} aoAssistir={() => { const alvo = sob ?? primeiro; if (alvo) abrirVod(alvo); }} />
+      {/* Faixa de marca — como o topo do pôster Dark Neon: slogan e selos. */}
+      <section className="marca" aria-label="SantsTV">
+        <h2 className="marca-slogan">Seu mundo. Sua programação.</h2>
+        <p className="marca-sub">Televisão, filmes, séries e muito mais, em uma experiência única e totalmente moderna.</p>
+        <div className="marca-selos">
+          <span className="marca-selo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" /></svg>Ultra Rápido</span>
+          <span className="marca-selo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><rect x="2" y="4" width="13" height="12" rx="2" /><rect x="17" y="9" width="5" height="9" rx="1.5" /></svg>Multiplataforma</span>
+          <span className="marca-selo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true"><path d="M12 2 20 7v6l-8 5-8-5V7l8-5Z" /></svg>Design Exclusivo</span>
+          <span className="marca-selo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17l-6.1 3.6 1.4-6.8L2.2 9.1l6.9-.8L12 2Z" /></svg>Experiência Premium</span>
+        </div>
+      </section>
+      <Heroi item={heroi} aoAssistir={() => { const alvo = sob ?? primeiro; if (alvo) abrirVod(alvo); }} aoDetalhes={() => { const alvo = sob ?? primeiro; if (alvo) abrirVod(alvo); }} />
 
       {!links.canais && !temMinhas && !temAddons && <SemLista tipo="canais" />}
       {!temVod && !temAddons && <SemLista tipo="filmes" />}

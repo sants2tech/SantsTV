@@ -1,0 +1,53 @@
+/* Perfil — Dark Neon Experience: cartão central, avatar com anel neon. */
+.perfil-tela { display: flex; justify-content: center; }
+.perfil-cartao {
+  width: min(560px, 100%);
+  margin: 0.5rem clamp(1rem, 3vw, 3rem) 2rem;
+  padding: 2rem 1.6rem 1.6rem;
+  background: linear-gradient(180deg, #11182A, #0B1122);
+  border: 1px solid #1E2A44;
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45), 0 0 60px rgba(40, 107, 255, 0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.perfil-avatar-grande {
+  border-radius: 50%;
+  padding: 4px;
+  background: linear-gradient(135deg, #286BFF, #8B5CFF);
+  box-shadow: 0 0 32px rgba(40, 107, 255, 0.5);
+}
+.perfil-avatar-grande .perfil-avatar {
+  border-radius: 50%;
+  overflow: hidden;
+  background: #11182A;
+}
+.perfil-cartao h1 { margin-top: 1rem; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; }
+.perfil-sub { color: #AAB6D3; font-size: 0.92rem; margin-top: 0.25rem; }
+.perfil-editar {
+  margin-top: 1.1rem; min-height: 48px; padding: 12px 28px; border-radius: 999px;
+  background: #286BFF; color: #fff; font-weight: 800; font-size: 0.95rem;
+  box-shadow: 0 10px 30px rgba(40, 107, 255, 0.45);
+}
+.perfil-editar:hover { background: #3B78FF; }
+.perfil-lista { width: 100%; margin-top: 1.6rem; text-align: left; }
+.perfil-lista li + li { border-top: 1px solid #1E2A44; }
+.perfil-lista button {
+  width: 100%; min-height: 56px; display: flex; align-items: center; gap: 12px;
+  padding: 10px 6px; border-radius: 12px; color: #F4F7FF; font-size: 0.95rem; font-weight: 600;
+}
+.perfil-lista button:hover { background: rgba(255, 255, 255, 0.05); }
+.perfil-linha-icone { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; background: rgba(40, 107, 255, 0.14); color: #7AA2FF; flex-shrink: 0; }
+.perfil-linha-icone svg { width: 20px; height: 20px; }
+.perfil-linha-rotulo { flex: 1; text-align: left; }
+.perfil-linha-detalhe { color: #AAB6D3; font-size: 0.85rem; font-weight: 500; }
+.perfil-linha-seta { color: #AAB6D3; font-size: 1.3rem; }
+.perfil-sair {
+  margin-top: 1.4rem; width: 100%; min-height: 52px; border-radius: 14px;
+  background: rgba(255, 255, 255, 0.06); border: 1px solid #1E2A44; color: #F4F7FF;
+  font-weight: 700; font-size: 0.95rem;
+}
+.perfil-sair:hover { background: rgba(255, 255, 255, 0.1); }
+.perfil-rodape { margin-top: 1.2rem; color: #AAB6D3; font-size: 0.82rem; }

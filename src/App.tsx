@@ -8,6 +8,7 @@ import { Eventos } from './telas/Eventos';
 import { Radios } from './telas/Radios';
 import { Favoritos } from './telas/Favoritos';
 import { Historico } from './telas/Historico';
+import { Perfil } from './telas/Perfil';
 import { Busca } from './telas/Busca';
 import { parar as pararRadio } from './services/radioPlayer';
 import { Ajustes } from './telas/Ajustes';
@@ -640,7 +641,7 @@ function MoviesPage() {
   );
 }
 
-const TELAS_DO_APP = ['/home', '/tv', '/movies', '/busca', '/eventos', '/favoritos', '/historico', '/radios', '/ajustes'];
+const TELAS_DO_APP = ['/home', '/tv', '/movies', '/busca', '/eventos', '/favoritos', '/historico', '/perfil', '/radios', '/ajustes'];
 function ehTelaDoApp(caminho: string): boolean {
   // A raiz (/) redireciona para /home: nunca é tela do app nem landing.
   return TELAS_DO_APP.some((t) => caminho === t || caminho.startsWith(`${t}/`));
@@ -658,6 +659,7 @@ const TITULOS_POR_ROTA: Record<string, string> = {
   '/busca': 'Buscar Canais, Filmes e Séries · SantsTV',
   '/favoritos': 'Favoritos · SantsTV',
   '/historico': 'Histórico · SantsTV',
+  '/perfil': 'Perfil · SantsTV',
   '/ajustes': 'Ajustes e Listas · SantsTV',
   '/formato': 'Formato de Listas e Catálogo · SantsTV',
   '/suporte': 'Suporte e Ajuda · SantsTV',
@@ -706,6 +708,7 @@ function AppLayout() {
       <Route path="/eventos" element={<Eventos />} />
       <Route path="/favoritos" element={<Favoritos key={chave} />} />
       <Route path="/historico" element={<Historico key={chave} />} />
+      <Route path="/perfil" element={<Perfil key={chave} />} />
       <Route path="/radios" element={<Radios key={chave} />} />
       <Route path="/ajustes" element={<Ajustes />} />
       <Route path="/conectar" element={<Suspense fallback={null}><Conectar /></Suspense>} />

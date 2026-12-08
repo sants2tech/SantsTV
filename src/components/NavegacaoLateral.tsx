@@ -9,7 +9,7 @@
  */
 import { memo, useSyncExternalStore } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
-import { abrirEscolha, assinar as assinarPerfis, ativo as perfilAtivo, versaoAtual as versaoPerfis } from '../perfis/perfis';
+import { assinar as assinarPerfis, ativo as perfilAtivo, versaoAtual as versaoPerfis } from '../perfis/perfis';
 import { Avatar } from '../perfis/EscolhaPerfil';
 import './NavegacaoLateral.css';
 
@@ -80,9 +80,9 @@ export const NavegacaoLateral = memo(function NavegacaoLateral() {
         <button
           type="button"
           className="navegacao-lateral-perfil"
-          onClick={() => abrirEscolha()}
-          title={`Perfil: ${perfil.nome} (trocar)`}
-          aria-label={`Perfil ${perfil.nome}. Trocar de perfil`}
+          onClick={() => navigate('/perfil')}
+          title={`Perfil: ${perfil.nome}`}
+          aria-label={`Perfil ${perfil.nome}`}
           data-focusable="true"
           data-focus-key="nav-perfil"
         >

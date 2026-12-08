@@ -1,9 +1,22 @@
+.ev-pilulas {
+  display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none;
+  padding: 2px clamp(1rem, 3vw, 3rem) 4px; margin-bottom: 1rem;
+}
+.ev-pilulas::-webkit-scrollbar { display: none; }
+.ev-pilula {
+  flex-shrink: 0; padding: 8px 16px; border-radius: 999px; font-size: 0.86rem; font-weight: 600;
+  color: rgba(255, 255, 255, 0.75); background: rgba(17, 24, 42, 0.85); border: 1px solid #1E2A44;
+  cursor: pointer; white-space: nowrap; transition: all 0.15s ease;
+}
+.ev-pilula:hover { color: #fff; background: rgba(255, 255, 255, 0.1); }
+.ev-pilula.ativa { background: #286BFF; border-color: #286BFF; color: #fff; font-weight: 700; box-shadow: 0 4px 18px rgba(40, 107, 255, 0.45); }
+
 .ev-cartao {
   flex: 0 0 auto; width: 300px; padding: 14px 16px; text-align: left; scroll-snap-align: start;
   border-radius: 18px; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.1);
-  display: flex; flex-direction: column; gap: 14px; transition: transform 0.18s, border-color 0.18s, background 0.18s;
+  display: flex; flex-direction: column; gap: 14px; transition: transform 0.18s, border-color 0.18s, background 0.18s, box-shadow 0.18s;
 }
-.ev-cartao:hover, .ev-cartao:focus-visible { transform: translateY(-3px); border-color: #4ff3e0; background: rgba(79, 243, 224, 0.08); }
+.ev-cartao:hover, .ev-cartao:focus-visible { transform: translateY(-3px); border-color: #286BFF; background: rgba(40, 107, 255, 0.08); box-shadow: 0 10px 32px rgba(40, 107, 255, 0.25); }
 .ev-cartao.vivo { border-color: rgba(229, 72, 77, 0.55); }
 .ev-cartao header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .ev-liga { display: flex; align-items: center; gap: 6px; font-size: 0.74rem; font-weight: 600; color: rgba(255, 255, 255, 0.65); min-width: 0; }

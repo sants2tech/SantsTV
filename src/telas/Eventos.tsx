@@ -81,6 +81,7 @@ export function Eventos() {
   const [falhou, setFalhou] = useState(false);
   const [agora, setAgora] = useState(Date.now);
   const [sob, setSob] = useState<Jogo | null>(null);
+  const [ligaFiltro, setLigaFiltro] = useState('');
 
   // Canal adulto não entra na agenda.
   const abertos = useMemo(
@@ -101,9 +102,20 @@ export function Eventos() {
   const grupos = useMemo(() => {
     const saida: Jogo[][] = GRUPOS.map(() => []);
     (jogos ?? []).filter((j) => !acabou(j, agora))
+      .filter((j) => !ligaFiltro || j.liga === ligaFiltro)
       .sort((a, b) => a.inicio - b.inicio)
       .forEach((j) => saida[grupoDe(j, agora)].push(j));
     return saida;
+  }, [jogos, agora, ligaFiltro]);
+
+  // Pílulas de filtro: só as ligas que realmente estão na agenda.
+  const ligas = useMemo(() => {
+    const mapa = new Map<string, number>();
+    for (const j of jogos ?? []) {
+      if (!j.liga || acabou(j, agora)) continue;
+      mapa.set(j.liga, (mapa.get(j.liga) ?? 0) + 1);
+    }
+    return [...mapa.entries()].sort((a, b) => b[1] - a[1]).map(([nome]) => nome).slice(0, 12);
   }, [jogos, agora]);
 
   const primeiro = grupos.flat()[0] ?? null;
@@ -123,6 +135,14 @@ export function Eventos() {
     <div className="tela tela-com-barra">
       <BarraTopo />
       <Heroi item={destaque} />
+      {ligas.length > 1 && (
+        <div className="ev-pilulas" role="group" aria-label="Filtrar por liga">
+          <button type="button" className={`ev-pilula${ligaFiltro === '' ? ' ativa' : ''}`} onClick={() => setLigaFiltro('')}>Todas</button>
+          {ligas.map((liga) => (
+            <button key={liga} type="button" className={`ev-pilula${ligaFiltro === liga ? ' ativa' : ''}`} onClick={() => setLigaFiltro(liga)}>{liga}</button>
+          ))}
+        </div>
+      )}
             {jogos === null && !falhou && <p className="tela-vazio">Buscando os jogos…</p>}
       {falhou && (
         <div className="tela-vazio"><h2>Não deu para carregar os jogos</h2>

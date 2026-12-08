@@ -203,11 +203,11 @@ body:has(.barra-topo.oculta) .vod-sub-barra {
 }
 
 .vod-sub-pill.ativa {
-  background: #fff;
-  color: #0b0f19;
-  border-color: #fff;
+  background: #286BFF;
+  color: #fff;
+  border-color: #286BFF;
   font-weight: 700;
-  box-shadow: 0 2px 12px rgba(255, 255, 255, 0.25);
+  box-shadow: 0 4px 18px rgba(40, 107, 255, 0.45);
 }
 
 .vod-sub-barra-acoes {

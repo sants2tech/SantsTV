@@ -271,10 +271,26 @@ html[data-destacar] button:not(.barra-logo):not(.vod-card), html[data-destacar] 
 }
 body {
   background:
-    radial-gradient(1200px 600px at 85% -10%, rgba(40, 107, 255, 0.14), transparent 60%),
-    radial-gradient(900px 500px at -10% 0%, rgba(139, 92, 255, 0.10), transparent 55%),
+    radial-gradient(1200px 600px at 85% -10%, rgba(40, 107, 255, 0.22), transparent 60%),
+    radial-gradient(900px 500px at -10% 0%, rgba(139, 92, 255, 0.18), transparent 55%),
+    radial-gradient(1000px 700px at 50% 115%, rgba(22, 217, 192, 0.07), transparent 60%),
     #080B16;
 }
+
+/* Curvas de luz neon do Dark Neon Experience: faixas azul e violeta fixas
+   atrás do conteúdo, como no pôster — só gradiente CSS, sem imagem externa. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(720px 260px at 88% -4%, rgba(40, 107, 255, 0.30), transparent 70%),
+    radial-gradient(620px 240px at 4% 6%, rgba(139, 92, 255, 0.22), transparent 70%),
+    radial-gradient(900px 300px at 50% 108%, rgba(40, 107, 255, 0.12), transparent 70%);
+}
+#root { position: relative; z-index: 1; }
 
 /* ===== SantsTV — Dark Neon Experience =====
    Hero grande, trilhos horizontais, cartões 16:9 arredondados, pouco texto. */
@@ -286,6 +302,29 @@ body {
   padding: 13px 26px; border-radius: 999px; box-shadow: 0 10px 30px rgba(40, 107, 255, 0.45);
 }
 .heroi-botao:hover { background: #3B78FF; }
+.heroi-botao-secundario {
+  display: inline-flex; align-items: center; gap: 10px; margin-top: 1.1rem; margin-left: 10px;
+  background: rgba(255, 255, 255, 0.08); color: #F4F7FF; font-weight: 700; font-size: 1rem;
+  padding: 13px 24px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(10px);
+}
+.heroi-botao-secundario:hover { background: rgba(255, 255, 255, 0.14); }
+
+/* Faixa de marca do Início — como o topo do pôster: slogan e selos. */
+.marca { padding: 0.4rem clamp(1rem, 3vw, 3rem) 1.4rem; }
+.marca-slogan {
+  font-size: clamp(1.5rem, 3.2vw, 2.3rem); font-weight: 900; letter-spacing: -0.03em; line-height: 1.1;
+  background: linear-gradient(90deg, #F4F7FF 30%, #7AA2FF 70%, #8B5CFF);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.marca-sub { margin-top: 0.35rem; color: #AAB6D3; font-size: 0.98rem; max-width: 640px; }
+.marca-selos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 0.9rem; }
+.marca-selo {
+  display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border-radius: 999px;
+  background: rgba(17, 24, 42, 0.85); border: 1px solid #1E2A44; color: #F4F7FF;
+  font-size: 0.82rem; font-weight: 700; box-shadow: 0 0 18px rgba(40, 107, 255, 0.12);
+}
+.marca-selo svg { width: 15px; height: 15px; color: #16D9C0; flex-shrink: 0; }
 .fileira h2 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; }
 .fileira-ver { color: #286BFF !important; }
 .fileira-ver:hover { background: rgba(40, 107, 255, 0.14) !important; }

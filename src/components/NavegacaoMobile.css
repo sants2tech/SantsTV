@@ -26,9 +26,9 @@
     align-items: center;
     justify-content: center;
     gap: 3px;
-    min-height: 52px;
+    min-height: 56px;
     border: 0;
-    border-radius: 12px;
+    border-radius: 14px;
     background: transparent;
     color: rgba(255, 255, 255, 0.55);
     font: inherit;
@@ -40,8 +40,8 @@
   }
 
   .navegacao-mobile-item svg {
-    width: 22px;
-    height: 22px;
+    width: 24px;
+    height: 24px;
   }
 
   .navegacao-mobile-item:active {
@@ -50,10 +50,11 @@
 
   .navegacao-mobile-item.ativa {
     color: #fff;
+    background: rgba(40, 107, 255, 0.16);
   }
 
   .navegacao-mobile-item.ativa svg {
-    color: #a78bfa;
+    color: #286BFF;
   }
 
   /* Espaço para a barra no fim de toda página que rola. */

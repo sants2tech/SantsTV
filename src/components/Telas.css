@@ -25,10 +25,13 @@
 .heroi {
   position: relative;
   height: clamp(340px, 58vh, 560px);
-  margin: -76px 0 1.2rem;
+  margin: 0 clamp(1rem, 3vw, 3rem) 1.4rem;
   overflow: hidden;
   display: flex;
   align-items: flex-end;
+  border-radius: 24px;
+  border: 1px solid rgba(139, 92, 255, 0.28);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5), 0 0 80px rgba(40, 107, 255, 0.16);
 }
 .heroi-vazio { background: linear-gradient(180deg, #11182A, transparent); }
 .heroi-fundo {
@@ -40,8 +43,8 @@
 .heroi-vinheta {
   position: absolute; inset: 0;
   background:
-    linear-gradient(90deg, rgba(5, 5, 5, 0.92) 0%, rgba(5, 5, 5, 0.55) 45%, transparent 75%),
-    linear-gradient(0deg, #0A0A0A 0%, transparent 45%);
+    linear-gradient(90deg, rgba(8, 11, 22, 0.92) 0%, rgba(8, 11, 22, 0.55) 45%, transparent 75%),
+    linear-gradient(0deg, #080B16 0%, transparent 45%);
 }
 .heroi-texto { position: relative; z-index: 1; padding: 0 clamp(1rem, 3vw, 3rem) 2rem; max-width: 760px; }
 .heroi-selos { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 0.6rem; }
@@ -91,7 +94,7 @@
 .cartao-capa-img span { font-size: 2.2rem; font-weight: 800; color: rgba(255, 255, 255, 0.25); }
 .cartao-capa-img img { width: 100%; height: 100%; object-fit: cover; }
 .cartao-capa:hover .cartao-capa-img, .cartao-capa:focus-visible .cartao-capa-img {
-  transform: translateY(-4px); border-color: #286BFF; box-shadow: 0 10px 28px rgba(40, 107, 255, 0.22);
+  transform: translateY(-4px); border-color: #286BFF; box-shadow: 0 10px 32px rgba(40, 107, 255, 0.35), 0 0 0 1px rgba(139, 92, 255, 0.45);
 }
 .cartao-capa strong { font-size: 0.84rem; font-weight: 600; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .cartao-capa small { font-size: 0.74rem; color: rgba(255, 255, 255, 0.55); }
@@ -118,7 +121,7 @@
   display: flex; flex-direction: column; gap: 4px; scroll-snap-align: start;
   transition: transform 0.18s, border-color 0.18s, background 0.18s;
 }
-.cartao-largo:hover, .cartao-largo:focus-visible { transform: translateY(-3px); border-color: #286BFF; background: rgba(40, 107, 255, 0.08); }
+.cartao-largo:hover, .cartao-largo:focus-visible { transform: translateY(-3px); border-color: #286BFF; background: rgba(40, 107, 255, 0.08); box-shadow: 0 10px 32px rgba(40, 107, 255, 0.28), 0 0 0 1px rgba(139, 92, 255, 0.35); }
 .cartao-largo-logo { height: 74px; display: grid; place-items: center; margin-bottom: 6px; border-radius: 12px; background: rgba(255, 255, 255, 0.05); }
 .cartao-largo-logo img { max-height: 58px; max-width: 70%; object-fit: contain; }
 .cartao-largo-logo span { font-size: 1.8rem; font-weight: 800; color: rgba(255, 255, 255, 0.3); }
