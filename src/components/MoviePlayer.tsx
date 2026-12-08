@@ -1,4 +1,4 @@
-import { ehAppDaTv, ehTv, setaRecente } from '../plataforma/tv';
+import { ehTv, setaRecente } from '../plataforma/tv';
 import { BotaoModoTela } from './BotaoModoTela';
 import { useDpad } from '../contexts/dpadContexto';
 import { useModoTela } from '../hooks/useModoTela';
@@ -122,8 +122,6 @@ export const MoviePlayer = memo(function MoviePlayer({ movie, onBack, seriesInfo
   const [error, setError] = useState<string | null>(null);
   const [soNosApps, setSoNosApps] = useState(false);
   const [isProxyBlocked, setIsProxyBlocked] = useState(false);
-  // Selecionar um endereço no aviso não deve reiniciar o player/fallback.
-  const [fonteAviso, setFonteAviso] = useState<string | null>(null);
   /*
    * Qual das fontes do título está em uso.
    *
@@ -233,13 +231,13 @@ export const MoviePlayer = memo(function MoviePlayer({ movie, onBack, seriesInfo
   }, []);
 
   /*
-   * Endereço http não abre no site, e insistir só atrasa o aviso.
+   * Endereço http toca dentro do site, pelo proxy do servidor (https).
    *
-   * O navegador recusa vídeo http dentro de uma página https, e o proxy, que
-   * serviria de ponte, leva 403 desses servidores: eles recusam a faixa de IPs
-   * da Cloudflare, onde o site mora. Foi medido em todas as fontes http do
-   * catálogo, nenhuma passa — então o caminho é a aba separada, e ela aparece
-   * de saída em vez de depois de um minuto de espera.
+   * O navegador recusa vídeo http dentro de uma página https, mas o proxy
+   * busca o vídeo no servidor e entrega por https — sem conteúdo misto e
+   * sem o visitante instalar nada. Medido em 2026-12-08: as fontes http do
+   * catálogo passam pelo proxy da Vercel (a recusa antiga era dos IPs da
+   * Cloudflare, onde o site morava antes).
    */
   const fontesOriginais = useMemo(() => {
     if (!movie) return [];
@@ -300,23 +298,16 @@ export const MoviePlayer = memo(function MoviePlayer({ movie, onBack, seriesInfo
   // limpeza destrói o hls.js e a trava (extensaoBloqueada) não deixa recomeçar.
   const [bloqueado, setBloqueado] = useState(() => extensaoBloqueada() !== null);
   useEffect(() => aoBloquearExtensao(() => setBloqueado(true)), []);
-  const urlExterna = error && isProxyBlocked && fontes.some(fonte => fonte.url === fonteAviso)
-    ? fonteAviso! : urlAtiva;
+  const urlExterna = urlAtiva;
   // Só endereço http pode sair do site (nova aba, player externo, copiar):
-  // o https nunca fica à mostra. Http o site não toca, então precisa abrir fora.
+  // o https nunca fica à mostra.
   const externaHttp = urlExterna.startsWith('http://');
-  const fontesHttp = fontes.filter((fonte) => fonte.url.startsWith('http://'));
-  useEffect(() => { setFonteAviso(null); }, [movie?.id, urlAtiva]);
 
   // Título novo recomeça pela fonte preferida, não pela que sobrou do anterior.
   useEffect(() => {
     // Em série, o episódio novo prefere a fonte que estava tocando (host, depois posição).
     setFonteIdx(fonteInicial(fontes, movie));
   }, [movie?.id, movie?.initialSourceUrl, fontes]); // eslint-disable-line react-hooks/exhaustive-deps
-
-  // Desktop e TV são apps instalados: não têm a barreira de conteúdo misto da página https.
-  const noDesktop = !(globalThis as { __SAIMO_DESKTOP__?: boolean }).__SAIMO_DESKTOP__ && !ehAppDaTv();
-  const soHttp = noDesktop && !!urlAtiva && urlAtiva.startsWith('http://');
 
   // Troca de fonte após 8s travado no Carregando
   useEffect(() => {
@@ -397,23 +388,10 @@ export const MoviePlayer = memo(function MoviePlayer({ movie, onBack, seriesInfo
 
     localStorage.setItem('current-movie-id', movie.id);
 
-    if (soHttp) {
-      // Se houver uma fonte HTTPS disponível nas alternativas, pula direto para ela sem travar com aviso
-      const proximaValida = fontes.findIndex((f, idx) => idx > fonteIdx && !f.url.startsWith('http://'));
-      if (proximaValida !== -1) {
-        setFonteIdx(proximaValida);
-        return;
-      }
-      setIsLoading(false);
-      setIsProxyBlocked(true);
-      setError('Este vídeo só existe em http.');
-      return () => {
-        if (atual()) loadGenerationRef.current += 1;
-        abortador.abort();
-        salvarProgresso();
-      };
-    }
-
+    // Fonte http toca aqui dentro pelo proxy (https): getProxiedUrl abaixo
+    // converte antes de entregar ao player. Sem o bloqueio de conteúdo misto,
+    // não há mais motivo para pular a fonte nem mostrar o aviso de página
+    // separada — se o proxy falhar, o erro cai no fallback normal.
     const fonteObj = fontes[fonteIdx];
     const ehExternaAddon = Boolean(fonteObj?.addonId || fonteObj?.infoHash || fonteObj?.debridResolvido);
     if (fonteObj && isDebridPendingUrl(urlAtiva) && fonteObj.infoHash) {
@@ -438,7 +416,10 @@ export const MoviePlayer = memo(function MoviePlayer({ movie, onBack, seriesInfo
         canceladoDebrid = true;
       };
     }
-    const url = ehExternaAddon ? urlAtiva : getProxiedUrl(urlAtiva);
+    // http e .txt passam pelo proxy do site (https); o resto vai direto.
+    // Vale também para fontes de addon: o endereço que chega ao player é
+    // sempre https, então não há conteúdo misto em nenhum dos dois casos.
+    const url = getProxiedUrl(urlAtiva);
     const tituloMonitor = seriesInfo?.seriesName || movie.seriesName || movie.name;
     telemetria.comecou('vod', tituloMonitor, urlAtiva, 1);
     const abertura = { titulo: tituloMonitor, url: urlAtiva, desde: performance.now(), avisado: false, falhou: false };
@@ -504,8 +485,9 @@ export const MoviePlayer = memo(function MoviePlayer({ movie, onBack, seriesInfo
       setIsLoading(false);
       avisarFalha(`código ${code ?? '?'}`);
       let message = 'Não foi possível reproduzir este vídeo nas fontes disponíveis.';
-      // Site sem proxy de vídeo (custo): fonte http ou .txt não abre aqui. Mostra o aviso de
-      // página separada e do aplicativo, em vez de um erro genérico.
+      // Sem proxy de vídeo (só no app de TV sem proxy próprio): fonte http ou
+      // .txt não abre aqui. No site o proxy existe, então este caminho não
+      // dispara — fica para o ambiente sem proxy.
       if (!ehExternaAddon && needsProxy(urlAtiva) && !proxyDeVideoLiberado()) {
         setIsProxyBlocked(true);
         setError('Este vídeo não abre dentro do site.');
@@ -661,7 +643,7 @@ export const MoviePlayer = memo(function MoviePlayer({ movie, onBack, seriesInfo
       video.removeEventListener('canplay', handleCanPlay);
       window.removeEventListener('beforeunload', salvarProgresso);
     };
-  }, [resolvendo, movie, soHttp, urlAtiva, fonteIdx, fontes, fontes.length, seriesInfo?.seriesName, bloqueado]);
+  }, [resolvendo, movie, urlAtiva, fonteIdx, fontes, fontes.length, seriesInfo?.seriesName, bloqueado]);
 
 
   const episodeIndex = useMemo(() => {
@@ -1566,13 +1548,9 @@ export const MoviePlayer = memo(function MoviePlayer({ movie, onBack, seriesInfo
                 <polyline points="15 3 21 3 21 9" />
                 <line x1="10" y1="14" x2="21" y2="3" />
               </svg>
-              <h3>Este vídeo toca numa página separada</h3>
+              <h3>Não foi possível reproduzir este vídeo</h3>
               <p className="aviso-texto">
-                {urlExterna.startsWith('http://')
-                  ? 'O endereço dele é http, e o navegador não deixa um vídeo assim tocar dentro de uma página segura. Fora daqui ele abre normalmente.'
-                  : fontesHttp.length > 0
-                    ? 'O servidor desta fonte não aceita o caminho que o site usa. Escolha abaixo uma fonte que abre numa página separada, ou use o aplicativo.'
-                    : 'O servidor deste vídeo não aceita o caminho que o site usa. No aplicativo ele abre normalmente.'}
+                O servidor desta fonte recusou a conexão pelo site. Tente outra fonte ou tente novamente.
               </p>
               {externaHttp && <button
                 className="aviso-botao"
@@ -1588,80 +1566,6 @@ export const MoviePlayer = memo(function MoviePlayer({ movie, onBack, seriesInfo
                 </svg>
                 Abrir numa página separada
               </button>}
-              <div className="aviso-app">
-                <div>
-                  <strong>No aplicativo, isso nem aparece.</strong>
-                  <span>
-                    No SantsTV para Windows, Mac, Android e TV Box o vídeo abre direto, em
-                    qualquer fonte, sem essa volta — e os filmes em 4K tocam na maior resolução.
-                  </span>
-                </div>
-                <a href={rota('/app')} className="aviso-app-botao" data-focusable="true">
-                  Baixar o aplicativo
-                </a>
-              </div>
-
-              {(fontesHttp.length > 1 || (!externaHttp && fontesHttp.length > 0)) && (
-                <div className="aviso-fontes">
-                  <p>Selecione a fonte para abrir fora do site:</p>
-                  <div className="aviso-fontes-lista">
-                    {fontesHttp.map((fonte) => (
-                      <button
-                        key={fonte.url}
-                        className={fonte.url === urlExterna ? 'atual' : undefined}
-                        aria-pressed={fonte.url === urlExterna}
-                        onClick={() => setFonteAviso(fonte.url)}
-                        data-focusable="true"
-                        data-nav-group="aviso-fontes"
-                      >
-                        <strong>{`Fonte ${fontes.indexOf(fonte) + 1}`}</strong>
-                        <span>{fonte.versao === 'leg' ? 'Legendado' : 'Dublado'}</span>
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {externaHttp && <>
-              <div className="error-actions">
-                <button
-                  onClick={() => openInExternalPlayer('copy')}
-                  data-focusable="true"
-                  data-nav-group="error-actions"
-                >
-                  <IconeMaterial nome="copiar" /> Copiar endereço
-                </button>
-              </div>
-              <div className="external-players" style={{ marginTop: 0 }}>
-                <p>Ou abrir em player externo:</p>
-                <div className="player-buttons">
-                  <button
-                    onClick={() => openInExternalPlayer('vlc')}
-                    title="VLC Media Player"
-                    data-focusable="true"
-                    data-nav-group="external-players"
-                  >
-                    VLC
-                  </button>
-                  <button
-                    onClick={() => openInExternalPlayer('iina')}
-                    title="IINA (macOS)"
-                    data-focusable="true"
-                    data-nav-group="external-players"
-                  >
-                    IINA
-                  </button>
-                  <button
-                    onClick={() => openInExternalPlayer('potplayer')}
-                    title="PotPlayer"
-                    data-focusable="true"
-                    data-nav-group="external-players"
-                  >
-                    PotPlayer
-                  </button>
-                </div>
-              </div>
-              </>}
             </>
           ) : (
             <>
@@ -1742,72 +1646,6 @@ export const MoviePlayer = memo(function MoviePlayer({ movie, onBack, seriesInfo
                 </button>
                 )}
               </div>
-              {externaHttp && (<>
-              <div className="external-players">
-                <p>Abrir em player externo:</p>
-                <div className="player-buttons">
-                  <button
-                    onClick={() => openInExternalPlayer('vlc')}
-                    title="VLC Media Player"
-                    data-focusable="true"
-                    data-nav-group="external-players"
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        openInExternalPlayer('vlc');
-                      }
-                    }}
-                  >
-                    VLC
-                  </button>
-                  <button
-                    onClick={() => openInExternalPlayer('iina')}
-                    title="IINA (macOS)"
-                    data-focusable="true"
-                    data-nav-group="external-players"
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        openInExternalPlayer('iina');
-                      }
-                    }}
-                  >
-                    IINA
-                  </button>
-                  <button
-                    onClick={() => openInExternalPlayer('potplayer')}
-                    title="PotPlayer"
-                    data-focusable="true"
-                    data-nav-group="external-players"
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        openInExternalPlayer('potplayer');
-                      }
-                    }}
-                  >
-                    PotPlayer
-                  </button>
-                  <button
-                    onClick={() => openInExternalPlayer('copy')}
-                    title="Copiar URL"
-                    data-focusable="true"
-                    data-nav-group="external-players"
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        openInExternalPlayer('copy');
-                      }
-                    }}
-                  >
-                    <IconeMaterial nome="copiar" /> Copiar URL
-                  </button>
-                </div>
-              </div>
-              <p className="error-hint">
-                <IconeMaterial nome="dica" /> Dica: Se o vídeo não carregar, abra em um player externo como VLC
-              </p>
-              </>)}
             </>
           )}
         </div>

@@ -193,8 +193,8 @@ export function buildAttempts(sources: ChannelSource[]): Attempt[] {
     if (direta && isHls(source.url) && hlsNativo()) out.push({ source, url: source.url, viaProxy: false, nativo: true });
     if (!proxyDeVideoLiberado()) {
       // Sem proxy (app da TV sem proxy próprio): só a tentativa direta.
-      // Fonte http entra na lista (o aviso de página separada depende dela)
-      // mas nunca é tentada; fonte com cabeçalho obrigatório ou CDN sem CORS
+      // Fonte http entra na lista e é tentada direto — na TV instalada não
+      // há conteúdo misto. Fonte com cabeçalho obrigatório ou CDN sem CORS
       // para origens externas (mais.uol.com.br) não abre no navegador e fica
       // de fora: o canal aparece como "só no aplicativo".
       if (!direta && !exigeCabecalho(source) && !source.url.includes('mais.uol.com.br')) {

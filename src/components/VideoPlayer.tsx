@@ -267,38 +267,21 @@ export const VideoPlayer = memo(function VideoPlayer({
   );
 
   /*
-   * A primeira fonte http do canal. Numa página https o navegador bloqueia
-   * vídeo http, e quando nem o proxy consegue buscá-la não há o que fazer aqui
-   * dentro — mas aberta numa aba própria ela toca, porque ali não há página
-   * https em volta para bloquear.
-   */
-  const fonteHttp = useMemo(() => {
-    const atual = fontes[fontePos]?.source.url;
-    if (atual?.startsWith('http://')) return atual;
-    return fontes.find((f) => f.source.url.startsWith('http://'))?.source.url ?? null;
-  }, [fontes, fontePos]);
-
-  /*
-   * Fonte http não abre no site, ponto.
+   * Tentativa que dá para abrir aqui dentro.
    *
-   * O navegador recusa vídeo http dentro de uma página https, e o proxy, que
-   * existe justamente para contornar isso, leva 403 desses CDNs: eles recusam a
-   * faixa de IPs da Cloudflare, onde o site mora. Medido em todas as fontes
-   * http do catálogo — nenhuma passa. Então não vale gastar doze segundos de
-   * relógio em cada uma antes de dizer o que já se sabe: o caminho é a aba
-   * separada, e o aviso aparece de saída.
+   * Fonte http não abre direto numa página https (conteúdo misto), mas abre
+   * pelo proxy: a tentativa via proxy é um endereço https da própria origem,
+   * então o navegador não bloqueia. O proxy da Vercel foi medido em
+   * 2026-12-08 nas 4 fontes http do catálogo (186.219.52.187) e todas
+   * tocaram — a recusa que existia era dos IPs da Cloudflare, onde o site
+   * morava antes. Na TV o app é instalado: http abre direto, sem a regra
+   * da página https.
    */
   const tentavel = useCallback(
-    // Na TV o app é instalado: http abre direto, sem a regra da página https.
-    (a: Attempt | undefined) => !!a && (ehAppDaTv() || !a.source.url.startsWith('http://')),
+    (a: Attempt | undefined) => !!a && (ehAppDaTv() || !a.source.url.startsWith('http://') || a.viaProxy),
     [],
   );
   const semCaminhoNoSite = attempts.length > 0 && !attempts.some(tentavel);
-
-  const abrirEmAbaSeparada = useCallback(() => {
-    if (!fonteHttp) return;
-    window.open(fonteHttp, '_blank', 'noopener,noreferrer');
-  }, [fonteHttp]);
 
   const escolherFonte = useCallback((pos: number) => {
     const alvo = fontes[pos];
@@ -351,7 +334,7 @@ export const VideoPlayer = memo(function VideoPlayer({
 
     if (semCaminhoNoSite) {
       encerrar();
-      setError('Canal só disponível por http.');
+      setError('Erro ao carregar o canal. Tente novamente.');
       setIsLoading(false);
       return;
     }
@@ -375,7 +358,7 @@ export const VideoPlayer = memo(function VideoPlayer({
       const seguinte = attempts.findIndex((a, i) => i > sourceIndex && tentavel(a));
       if (seguinte !== -1) { setSourceIndex(seguinte); return; }
       encerrar();
-      setError('Esta fonte é http.');
+      setError('Erro ao carregar o canal. Tente novamente.');
       setIsLoading(false);
       return;
     }
@@ -1144,53 +1127,7 @@ export const VideoPlayer = memo(function VideoPlayer({
             </div>
           )}
 
-          {error && fonteHttp && (
-            <div className="error-overlay http-overlay" role="alert">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-                <rect x="3" y="4" width="18" height="13" rx="2" />
-                <path d="M8 21h8M12 17v4M9 9l6 4M15 9l-6 4" />
-              </svg>
-              <h2>Este canal toca numa página separada</h2>
-              <p className="http-explica">
-                O endereço dele é <strong>http</strong>, e o navegador não deixa um vídeo assim tocar
-                dentro de uma página segura. <strong>Fora daqui ele abre normalmente.</strong>
-              </p>
-              <button
-                onClick={abrirEmAbaSeparada}
-                className="http-open-btn"
-                data-focusable="true"
-                data-focus-key="btn-abrir-http"
-                autoFocus
-              >
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                  <polyline points="15 3 21 3 21 9" />
-                  <line x1="10" y1="14" x2="21" y2="3" />
-                </svg>
-                Abrir {channel.name} numa página separada
-              </button>
-              <p className="http-dica">
-                Se o navegador baixar um arquivo em vez de tocar, abra esse arquivo no VLC.
-              </p>
-              <div className="aviso-app">
-                <div>
-                  <strong>No aplicativo, este canal abre normalmente.</strong>
-                  <span>
-                    O SantsTV para Windows, Mac, Android e TV Box fala direto com o servidor do
-                    canal, então não esbarra no bloqueio que existe aqui dentro do navegador.
-                  </span>
-                </div>
-                <a href={rota('/app')} className="aviso-app-botao" data-focusable="true">
-                  Baixar o aplicativo
-                </a>
-              </div>
-              <button onClick={retryLoad} className="retry-btn retry-btn-secundario">
-                Tentar de novo aqui
-              </button>
-            </div>
-          )}
-
-          {error && !fonteHttp && (
+          {error && (
             <div className="error-overlay">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <circle cx="12" cy="12" r="10" />

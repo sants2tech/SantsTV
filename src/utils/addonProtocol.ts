@@ -578,7 +578,7 @@ export function isUnsupportedWebVideoUrl(url: string): boolean {
   return /\.(mkv|avi|flv|wmv|divx|ts|m2ts)$/.test(clean);
 }
 
-/** Classifica compatibilidade Web de um `StremioStream` sem usar proxy no servidor. */
+/** Classifica compatibilidade Web de um `StremioStream`. Stream http vale pelo proxy do servidor. */
 export function inspectAddonStreamWebCompat(
   stream: StremioStream,
   hasDebrid: boolean,
@@ -634,13 +634,16 @@ export function inspectAddonStreamWebCompat(
     };
   }
 
+  // Stream http numa página https toca pelo proxy do site (https): o
+  // navegador nunca vê o endereço http, então não há conteúdo misto. O
+  // player converte para /api/proxy antes de entregar ao vídeo.
   if (pageIsHttps && /^http:\/\//i.test(stream.url)) {
     return {
-      playable: false,
+      playable: true,
       needsDebrid: false,
-      needsNativeOrCors: true,
-      badge: 'Requer app nativo / CORS',
-      reason: 'Stream HTTP bloqueado por página HTTPS (conteúdo misto).',
+      needsNativeOrCors: false,
+      badge: 'Via proxy',
+      reason: 'Stream HTTP tocado dentro do site pelo proxy do servidor (https).',
     };
   }
 

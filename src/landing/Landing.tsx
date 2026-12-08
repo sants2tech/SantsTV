@@ -986,7 +986,7 @@ const APPS: AppDetalhe[] = [
       'Funciona no computador, no celular e no navegador da TV',
       'Vira app na tela de início: no Safari, Compartilhar e Adicionar à Tela de Início',
       'Multi tela, guia de programação, jogos do dia e rádios',
-      'Endereço http abre numa página separada',
+      'Endereço http toca dentro do site, pelo proxy do servidor',
       'Canal que exige um acesso especial do servidor abre só nos apps',
     ],
     instalar: 'Toque em "Abrir no navegador", no alto da página.',
