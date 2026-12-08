@@ -1,6 +1,6 @@
 import { useState, useCallback, useEffect, useMemo, lazy, Suspense } from 'react';
 import { ConnectTv } from './connect/ConnectTv';
-import { HashRouter, BrowserRouter, Routes, Route, useNavigate, useLocation, useParams } from 'react-router-dom';
+import { HashRouter, BrowserRouter, Routes, Route, Navigate, useNavigate, useLocation, useParams } from 'react-router-dom';
 import { BarraTopo } from './components/BarraTopo';
 import { AdultModeContext, useAdultMode } from './contexts/adultoContexto';
 import { Inicio } from './telas/Inicio';
@@ -18,7 +18,6 @@ import { useListas } from './services/listas';
 import { useTemAddons } from './services/addons';
 import { useTemMinhasListas } from './hooks/useTemMinhasListas';
 import { useTemVodDeListas } from './services/minhasListas';
-import { RaizDoSite, raizAbreOApp } from './landing/RaizDoSite';
 import { EscolhaPerfil } from './perfis/EscolhaPerfil';
 import { BoasVindas } from './conta/BoasVindas';
 import { ehKids } from './perfis/kids';
@@ -641,7 +640,7 @@ function MoviesPage() {
 
 const TELAS_DO_APP = ['/home', '/tv', '/movies', '/busca', '/eventos', '/favoritos', '/radios', '/ajustes'];
 function ehTelaDoApp(caminho: string): boolean {
-  if (caminho === '/') return raizAbreOApp();
+  // A raiz (/) redireciona para /home: nunca é tela do app nem landing.
   return TELAS_DO_APP.some((t) => caminho === t || caminho.startsWith(`${t}/`));
 }
 
@@ -688,8 +687,8 @@ function AppLayout() {
   return (
     <>
     <Routes>
-      {/* Página institucional (só para quem ainda não abriu o app no navegador; TVs e PWA vão direto ao app). */}
-      <Route path="/" element={<RaizDoSite app={<Inicio key={chave} />} />} />
+      {/* A raiz não é mais landing: redireciona direto para o app em /home. */}
+      <Route path="/" element={<Navigate to="/home" replace />} />
       <Route path="/home" element={<Inicio key={chave} />} />
       <Route path="/sobre" element={<Landing />} />
       <Route path="/privacidade" element={<Privacidade />} />

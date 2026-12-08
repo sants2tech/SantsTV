@@ -3,12 +3,16 @@
  *
  * Os apps (celular, TV Box, Mac, Windows, Roku) não mandam `Origin`: passam.
  * As TVs Samsung e LG rodam de arquivo local (`Origin: null` ou `file://`):
- * passam. Pelo navegador, só o site do SantsTV (santstv.pages.dev e o teste local) e, por compatibilidade, o do Saimo. Qualquer outro site que copie o Saimo (ex.:
+ * passam. Pelo navegador, só o site do SantsTV (santstv.vercel.app,
+ * santstv.pages.dev e o teste local) e, por compatibilidade, o do Saimo. Qualquer outro site que copie o Saimo (ex.:
  * saimo-tv.com, que não é nosso) leva 403 e não usa a conta de ninguém.
  */
 const PERMITIDAS = [
   /^https:\/\/(www\.)?santstv\.com\.br$/i,
   /^https:\/\/([a-z0-9-]+\.)?santstv\.pages\.dev$/i,
+  // Produção na Vercel (santstv.vercel.app) e previews (santstv-git-main-*.vercel.app, etc.).
+  /^https:\/\/santstv\.vercel\.app$/i,
+  /^https:\/\/santstv-[a-z0-9-]+\.vercel\.app$/i,
   /^https:\/\/(www\.)?saimo-tv\.com\.br$/i,
   /^https:\/\/([a-z0-9-]+\.)?saimo-tv(2|-f2w)?\.pages\.dev$/i,
   /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i,

@@ -1,9 +1,8 @@
 const ROTAS: { path: string; changefreq: string; priority: string }[] = [
-  { path: '/', changefreq: 'daily', priority: '1.0' },
+  { path: '/home', changefreq: 'daily', priority: '1.0' },
   { path: '/app', changefreq: 'weekly', priority: '0.9' },
   { path: '/tv', changefreq: 'daily', priority: '0.9' },
   { path: '/movies', changefreq: 'daily', priority: '0.9' },
-  { path: '/home', changefreq: 'daily', priority: '0.8' },
   { path: '/radios', changefreq: 'weekly', priority: '0.7' },
   { path: '/eventos', changefreq: 'daily', priority: '0.7' },
   { path: '/formato', changefreq: 'monthly', priority: '0.6' },

@@ -65,7 +65,7 @@ export function NavegacaoMobile() {
       {ITENS.map((item) => {
         const ativa = item.caminho === '#eventos'
           ? eventos
-          : item.caminho === '/home' ? (pathname === '/home' || pathname === '/') : pathname.startsWith(item.caminho);
+          : item.caminho === '/home' ? pathname === '/home' : pathname.startsWith(item.caminho);
         return (
           <button
             key={item.caminho}

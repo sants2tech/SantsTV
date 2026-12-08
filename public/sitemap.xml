@@ -1,67 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://santstv.pages.dev/</loc>
+    <loc>https://santstv.vercel.app/home</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://santstv.pages.dev/app</loc>
+    <loc>https://santstv.vercel.app/app</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://santstv.pages.dev/tv</loc>
+    <loc>https://santstv.vercel.app/tv</loc>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://santstv.pages.dev/movies</loc>
+    <loc>https://santstv.vercel.app/movies</loc>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://santstv.pages.dev/home</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://santstv.pages.dev/radios</loc>
+    <loc>https://santstv.vercel.app/radios</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://santstv.pages.dev/eventos</loc>
+    <loc>https://santstv.vercel.app/eventos</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://santstv.pages.dev/formato</loc>
+    <loc>https://santstv.vercel.app/formato</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://santstv.pages.dev/suporte</loc>
+    <loc>https://santstv.vercel.app/suporte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://santstv.pages.dev/sobre</loc>
+    <loc>https://santstv.vercel.app/sobre</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://santstv.pages.dev/privacidade</loc>
+    <loc>https://santstv.vercel.app/privacidade</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://santstv.pages.dev/termos</loc>
+    <loc>https://santstv.vercel.app/termos</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://santstv.pages.dev/conteudo</loc>
+    <loc>https://santstv.vercel.app/conteudo</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

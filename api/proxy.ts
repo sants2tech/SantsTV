@@ -28,9 +28,12 @@ export default async function handler(
   const url = `${protocolo}://${host}${req.url ?? '/'}`;
 
   const cabecalhos = new Headers();
-  // Só o Range atravessa: o resto é do pedido do navegador para o site, e a
+  // Só estes atravessam: o resto é do pedido do navegador para o site, e a
   // função monta os seus próprios cabeçalhos para falar com a origem.
+  // Origin/Referer atravessam para a checagem de origem do proxy funcionar.
   if (req.headers.range) cabecalhos.set('range', String(req.headers.range));
+  if (req.headers.origin) cabecalhos.set('origin', String(req.headers.origin));
+  if (req.headers.referer) cabecalhos.set('referer', String(req.headers.referer));
 
   const resposta = await onRequest({
     request: new Request(url, { method: req.method ?? 'GET', headers: cabecalhos }),

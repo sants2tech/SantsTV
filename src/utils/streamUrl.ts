@@ -84,22 +84,28 @@ let proxyPrincipalCaido = false;
  * tempos: custa um pedido.
  */
 export async function sondarProxy(): Promise<void> {
-  // O proxy do site saiu (3.3): nada a sondar. Fica para quem ainda importa.
+  // O proxy do site voltou: a sondagem não é mais necessária no site, porque
+  // o player tenta direto primeiro e só cai no proxy quando o direto falha.
+  // Fica para quem ainda importa.
 }
 
 /**
  * Se o vídeo pode passar pelo proxy.
  *
- * No site, não: cada pedaço de vídeo que passa por `/api/proxy` é um pedido
- * cobrado na Cloudflare, e um canal aberto gera milhares por hora. Canal que só
- * abre pelo proxy (Referer/User-Agent obrigatório, servidor sem CORS) fica para
- * o aplicativo. Continuam usando: o app da TV (Samsung/LG), que não tem outro
- * caminho, e o app de janela, cujo proxy é local e não custa nada.
+ * No site, sim: o proxy é o caminho que contorna o bloqueio de DNS das
+ * operadoras (o servidor resolve o DNS, não o navegador do visitante).
+ * Ele entra como fallback automático — a tentativa direta vem primeiro e
+ * só quando ela falha a mesma fonte é tentada pelo proxy — então canais
+ * que já abrem direto continuam abrindo direto, sem custo extra. No app
+ * de janela, que tem proxy próprio no computador, continua valendo o
+ * endereço injetado.
  */
 export function proxyDeVideoLiberado(): boolean {
-  // Desde a 3.3 o proxy do site (/api/proxy) não existe mais: o custo era dele.
-  // Só o app de janela, que tem proxy próprio no computador, continua usando.
-  return !!(globalThis as { __SAIMO_PROXY__?: string }).__SAIMO_PROXY__;
+  // App da TV sem proxy próprio: sem caminho de proxy (como antes).
+  if (ehAppDaTv()) {
+    return !!(globalThis as { __SAIMO_PROXY__?: string }).__SAIMO_PROXY__;
+  }
+  return true;
 }
 
 /** Fonte que o servidor só entrega com Referer ou User-Agent próprios, coisa que o navegador não manda. */
@@ -151,7 +157,6 @@ function hostsSemCors(): string[] {
 /** Anota que este endereço não abre direto, só pelo proxy. */
 export function marcarSemCors(url: string): void {
   try {
-    if (url.includes('cloudfront-net.lat')) return;
     const host = new URL(url).host;
     const lista = hostsSemCors();
     if (lista.includes(host)) return;
@@ -161,7 +166,6 @@ export function marcarSemCors(url: string): void {
 
 function precisaComecarPeloProxy(source: ChannelSource): boolean {
   try {
-    if (source.url.includes('cloudfront-net.lat')) return false;
     return hostsSemCors().includes(new URL(source.url).host);
   }
   catch { return false; }
@@ -188,10 +192,11 @@ export function buildAttempts(sources: ChannelSource[]): Attempt[] {
     if (direta) out.push({ source, url: source.url, viaProxy: false });
     if (direta && isHls(source.url) && hlsNativo()) out.push({ source, url: source.url, viaProxy: false, nativo: true });
     if (!proxyDeVideoLiberado()) {
-      // Site: só a tentativa direta. Fonte http entra na lista (o aviso de página
-      // separada depende dela) mas nunca é tentada; fonte com cabeçalho obrigatório
-      // ou CDN sem CORS para origens externas (mais.uol.com.br) não abre no navegador
-      // e fica de fora: o canal aparece como "só no aplicativo".
+      // Sem proxy (app da TV sem proxy próprio): só a tentativa direta.
+      // Fonte http entra na lista (o aviso de página separada depende dela)
+      // mas nunca é tentada; fonte com cabeçalho obrigatório ou CDN sem CORS
+      // para origens externas (mais.uol.com.br) não abre no navegador e fica
+      // de fora: o canal aparece como "só no aplicativo".
       if (!direta && !exigeCabecalho(source) && !source.url.includes('mais.uol.com.br')) {
         out.push({ source, url: source.url, viaProxy: false });
       }

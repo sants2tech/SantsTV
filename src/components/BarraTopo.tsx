@@ -48,7 +48,7 @@ const relogio = () => new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', 
 const ativa = (a: Aba, caminho: string, busca = '') => {
   if (a.secao) return caminho === '/movies' && new URLSearchParams(busca).get('secao') === a.secao;
   if (a.rota === '/tv' && a.rotulo === 'Guia de TV') return false;
-  return caminho === a.rota || (a.rota === '/home' && caminho === '/') || (a.prefixos?.some((p) => caminho.startsWith(p)) ?? false);
+  return caminho === a.rota || (a.prefixos?.some((p) => caminho.startsWith(p)) ?? false);
 };
 
 interface BarraTopoProps {

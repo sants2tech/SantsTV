@@ -4,4 +4,4 @@ Disallow: /api/
 Disallow: /conectar
 Disallow: /teste
 
-Sitemap: https://santstv.pages.dev/sitemap.xml
+Sitemap: https://santstv.vercel.app/sitemap.xml
