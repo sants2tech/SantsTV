@@ -551,3 +551,243 @@ html[data-upscaling="4k"] video:fullscreen:not([data-nativo="1"]) {
   filter: url(#saimo-upscale-4k) contrast(1.04) saturate(1.05);
 }
 
+
+
+
+/* ==========================================================
+   SANTSTV — DARK NEON EXPERIENCE
+   Site web: identidade visual única baseada nas referências
+   enviadas. Não altera player, streams, listas ou serviços.
+   ========================================================== */
+:root {
+  color-scheme: dark;
+  --sants-bg: #080B16;
+  --sants-panel: #11182A;
+  --sants-panel-2: #151F35;
+  --sants-blue: #286BFF;
+  --sants-cyan: #16D9C0;
+  --sants-violet: #8B5CFF;
+  --sants-white: #F4F7FF;
+  --sants-muted: #A6B6D4;
+  --sants-line: rgba(69, 105, 163, .34);
+  --sants-glow: 0 0 28px rgba(40,107,255,.18), 0 0 54px rgba(139,92,255,.10);
+}
+html, body, #root { background: var(--sants-bg); color: var(--sants-white); }
+body {
+  background:
+    radial-gradient(ellipse at 78% -12%, rgba(40,107,255,.17), transparent 42rem),
+    radial-gradient(ellipse at 12% 55%, rgba(64,36,158,.10), transparent 38rem),
+    var(--sants-bg);
+}
+:focus-visible { outline: 2px solid var(--sants-cyan) !important; outline-offset: 3px; }
+::selection { background: rgba(40,107,255,.42); color: #fff; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg,rgba(40,107,255,.72),rgba(139,92,255,.62)); border-radius: 99px; }
+
+/* Navegação fixa e moldura principal */
+@media (min-width: 1024px) {
+  .tela:not(.tv-page), .vod-catalog {
+    margin-left: 248px !important;
+    width: calc(100% - 248px) !important;
+  }
+  .tela.tela-com-barra { padding-top: 24px !important; }
+  .navegacao-lateral {
+    background: linear-gradient(180deg, #101A31 0%, #080B16 100%) !important;
+    border-right: 1px solid var(--sants-line) !important;
+    box-shadow: 12px 0 42px rgba(0,0,0,.28), inset -1px 0 0 rgba(40,107,255,.08);
+    padding: 22px 12px 16px !important;
+  }
+  .navegacao-lateral-logo { padding: 6px 10px 22px !important; }
+  .navegacao-lateral-logo img { width: 184px !important; }
+  .navegacao-lateral-item {
+    min-height: 42px;
+    border-radius: 10px !important;
+    border-left: 2px solid transparent !important;
+    color: #A6B6D4 !important;
+    font-weight: 550 !important;
+    letter-spacing: .01em;
+  }
+  .navegacao-lateral-item:hover {
+    color: #fff !important;
+    background: rgba(40,107,255,.10) !important;
+  }
+  .navegacao-lateral-item.ativo {
+    color: #fff !important;
+    background: linear-gradient(100deg,rgba(40,107,255,.30),rgba(40,107,255,.08)) !important;
+    border-left-color: var(--sants-blue) !important;
+    box-shadow: inset 0 0 22px rgba(40,107,255,.12), 0 0 20px rgba(40,107,255,.10) !important;
+  }
+  .navegacao-lateral-item.ativo svg { color: var(--sants-cyan) !important; }
+  .navegacao-lateral-rodape { border-top-color: var(--sants-line) !important; }
+}
+
+/* Marca superior da página inicial */
+.marca {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 3vw, 38px);
+  margin: 4px clamp(16px, 2.4vw, 34px) 22px;
+  padding: clamp(18px, 2.6vw, 30px);
+  overflow: hidden;
+  border: 1px solid rgba(40,107,255,.40);
+  border-radius: 18px;
+  background:
+    radial-gradient(ellipse at 92% 20%, rgba(139,92,255,.22), transparent 42%),
+    radial-gradient(ellipse at 8% 100%, rgba(0,174,255,.17), transparent 50%),
+    linear-gradient(112deg, rgba(13,27,57,.98), rgba(8,11,22,.96) 60%, rgba(18,13,47,.96));
+  box-shadow: var(--sants-glow), inset 0 1px 0 rgba(255,255,255,.05);
+}
+.marca::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: auto -8% -70% 28%;
+  height: 150%;
+  border-radius: 50%;
+  border: 1px solid rgba(22,217,192,.20);
+  box-shadow: 0 0 34px rgba(40,107,255,.16), inset 0 0 34px rgba(139,92,255,.12);
+  transform: rotate(-9deg);
+  pointer-events: none;
+}
+.marca-logo {
+  display: block;
+  flex: 0 0 clamp(150px, 21vw, 260px);
+  width: clamp(150px, 21vw, 260px);
+  max-width: 32%;
+  height: auto;
+  filter: drop-shadow(0 0 18px rgba(40,107,255,.25));
+}
+.marca-copy { min-width: 0; flex: 1; }
+.marca-slogan {
+  color: #fff;
+  font-size: clamp(1.45rem, 2.7vw, 2.5rem);
+  font-weight: 850;
+  letter-spacing: -.045em;
+  line-height: 1.06;
+  text-shadow: 0 0 24px rgba(40,107,255,.18);
+}
+.marca-sub {
+  max-width: 720px;
+  margin-top: 9px;
+  color: #C5D2EA;
+  font-size: clamp(.88rem, 1.25vw, 1.08rem);
+  line-height: 1.5;
+}
+.marca-selos { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+.marca-selo {
+  display:inline-flex; align-items:center; gap:7px;
+  min-height:34px; padding:6px 12px;
+  color:#EAF2FF; font-size:.78rem; font-weight:650;
+  border:1px solid rgba(40,107,255,.48); border-radius:999px;
+  background:rgba(5,12,29,.66);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.04);
+}
+.marca-selo svg { width:17px; height:17px; color:var(--sants-cyan); flex:none; }
+
+/* Hero e fileiras: cartões com contorno azul/violeta e profundidade */
+.heroi {
+  height: clamp(300px, 42vw, 470px) !important;
+  margin: 0 clamp(16px, 2.4vw, 34px) 26px !important;
+  border: 1px solid rgba(40,107,255,.58) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 22px 55px rgba(0,0,0,.42), 0 0 34px rgba(40,107,255,.15), 0 0 24px rgba(139,92,255,.10) !important;
+}
+.heroi-vinheta {
+  background:
+    linear-gradient(90deg, rgba(5,10,24,.94) 0%, rgba(5,10,24,.64) 43%, rgba(5,10,24,.08) 82%),
+    linear-gradient(0deg, #080B16 0%, transparent 45%) !important;
+}
+.heroi-texto { max-width: 680px !important; padding-bottom: clamp(20px,3vw,42px) !important; }
+.heroi h1 { font-size: clamp(2rem,4vw,3.7rem) !important; letter-spacing:-.045em !important; }
+.heroi-botao {
+  background: linear-gradient(110deg,var(--sants-blue),#2454E8) !important;
+  border:1px solid rgba(105,160,255,.55) !important;
+  box-shadow:0 8px 26px rgba(40,107,255,.32) !important;
+}
+.heroi-botao-secundario {
+  background:rgba(8,15,32,.72) !important;
+  border:1px solid rgba(166,182,212,.28) !important;
+}
+.fileira { margin-bottom: 1.9rem !important; }
+.fileira > header { align-items:center !important; margin-bottom: .75rem !important; }
+.fileira h2 { font-size:clamp(1rem,1.35vw,1.25rem) !important; font-weight:750 !important; letter-spacing:-.025em; }
+.fileira-ver { color:var(--sants-cyan) !important; }
+.cartao-capa-img {
+  border-radius:11px !important;
+  border:1px solid rgba(70,105,160,.38) !important;
+  background:linear-gradient(145deg,#172440,#0A1020) !important;
+}
+.cartao-capa:hover .cartao-capa-img,
+.cartao-capa:focus-visible .cartao-capa-img {
+  border-color:var(--sants-blue) !important;
+  box-shadow:0 10px 30px rgba(40,107,255,.30),0 0 0 1px rgba(139,92,255,.32) !important;
+}
+.cartao-largo {
+  background:linear-gradient(145deg,rgba(19,31,54,.96),rgba(9,15,29,.98)) !important;
+  border:1px solid rgba(54,92,151,.38) !important;
+  border-radius:13px !important;
+}
+.cartao-largo:hover { border-color:rgba(40,107,255,.8) !important; }
+
+/* Catálogo e filtros */
+.vod-catalog {
+  background:
+    radial-gradient(ellipse at 78% 0%,rgba(40,107,255,.12),transparent 36rem),
+    var(--sants-bg) !important;
+}
+.vod-sub-barra {
+  background:rgba(12,20,39,.92) !important;
+  border-color:rgba(40,107,255,.28) !important;
+  box-shadow:0 12px 36px rgba(0,0,0,.38),0 0 20px rgba(40,107,255,.08) !important;
+}
+.vod-sub-pill.ativa {
+  background:linear-gradient(110deg,var(--sants-blue),#604DFF) !important;
+  border-color:transparent !important;
+  box-shadow:0 5px 18px rgba(40,107,255,.32) !important;
+}
+
+/* EPG: painel de programação no mesmo sistema de superfícies */
+.eg {
+  --eg-fundo:#080B16 !important;
+  --eg-fundo-2:#11182A !important;
+  --eg-borda:rgba(63,98,155,.34) !important;
+  --eg-violeta:#286BFF !important;
+  --eg-violeta-claro:#16D9C0 !important;
+  border:1px solid rgba(40,107,255,.55) !important;
+  border-radius:15px !important;
+  box-shadow:0 24px 90px rgba(0,0,0,.72),0 0 34px rgba(40,107,255,.16) !important;
+}
+.eg .eg-prog.no-ar { border-color:rgba(40,107,255,.82) !important; }
+.eg .eg-prog.selecionado { box-shadow:0 0 0 1px var(--sants-cyan),0 0 20px rgba(40,107,255,.22) !important; }
+.eg-agora-linha { background:var(--sants-cyan) !important; }
+
+/* Tablet e celular: a mesma identidade, reorganizada para toque */
+@media (max-width: 1023px) {
+  .marca { margin: 8px 16px 18px; }
+  .heroi { margin-left:16px !important; margin-right:16px !important; }
+}
+@media (max-width: 700px) {
+  .marca {
+    align-items:flex-start;
+    flex-direction:column;
+    gap:12px;
+    padding:18px;
+    margin:8px 12px 16px;
+    border-radius:14px;
+  }
+  .marca-logo { width:190px; max-width:78%; flex-basis:auto; }
+  .marca-slogan { font-size:1.55rem; }
+  .marca-selos { gap:6px; margin-top:12px; }
+  .marca-selo { min-height:30px; padding:5px 9px; font-size:.70rem; }
+  .heroi { height:250px !important; margin:0 12px 22px !important; border-radius:13px !important; }
+  .heroi-texto { padding:0 18px 20px !important; }
+  .heroi h1 { font-size:1.75rem !important; }
+  .fileira > header { padding-left:14px !important; padding-right:14px !important; }
+  .fileira-trilho { padding-left:14px !important; padding-right:14px !important; gap:10px !important; }
+  .cartao-capa-wrap, .cartao-capa { width:124px !important; }
+  .eg { width:100vw !important; height:100dvh !important; border-radius:0 !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .heroi, .cartao-capa-img, .cartao-largo, .navegacao-lateral-item { transition:none !important; }
+}
