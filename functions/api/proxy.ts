@@ -1,5 +1,10 @@
 /**
- * Proxy de vídeo do próprio site (`/api/proxy?url=...`).
+ * Proxy de vídeo do próprio site (`/api/proxy?url=...`) — Cloudflare Pages.
+ *
+ * ATENÇÃO: a cópia que roda em produção (Vercel) é `api/proxy.ts`, autocontida
+ * — a Vercel não inclui `functions/` no Lambda e o import relativo quebrava
+ * em runtime (`ERR_MODULE_NOT_FOUND`). Ao corrigir a lógica aqui, copie a
+ * correção para `api/proxy.ts` também (e vice-versa).
  *
  * Por que existe: o navegador do visitante resolve o DNS com a operadora
  * dele. Algumas operadoras bloqueiam no DNS os servidores de certos canais
