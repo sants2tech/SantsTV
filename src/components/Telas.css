@@ -4,7 +4,7 @@
   background:
     radial-gradient(circle at 80% -10%, rgba(163, 92, 240, 0.12), transparent 36rem),
     radial-gradient(circle at 10% 0%, rgba(40, 107, 255, 0.08), transparent 30rem),
-    #0A0A0A;
+    #080B16;
   color: #fff;
   padding-bottom: 4rem;
 }
@@ -30,8 +30,8 @@
   display: flex;
   align-items: flex-end;
   border-radius: 24px;
-  border: 1px solid rgba(139, 92, 255, 0.28);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5), 0 0 80px rgba(40, 107, 255, 0.16);
+  border: 1px solid rgba(139, 92, 255, 0.42);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5), 0 0 80px rgba(40, 107, 255, 0.22);
 }
 .heroi-vazio { background: linear-gradient(180deg, #11182A, transparent); }
 .heroi-fundo {
