@@ -41,7 +41,7 @@ jobs:
         env:
           SOURCE_URL: https://v1.rdembed.online/
           OUTPUT_DIR: public/rdembed
-          MAX_PAGES: "160"
+          MAX_PAGES: "450"
 
       - name: Publicar arquivos gerados
         run: |
