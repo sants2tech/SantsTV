@@ -97,31 +97,39 @@ def classify(url: str) -> str:
 
 def scrape() -> tuple[list[dict], list[str], list[str]]:
     start = clean_url(SOURCE_URL)
-    host = urlparse(start).hostname
-    if not host:
+    initial_host = urlparse(start).hostname
+    if not initial_host:
         raise RuntimeError("SOURCE_URL inválida.")
-    queue = deque([start])
+    allowed_hosts = {initial_host.lower()}
+    queue = deque([(start, "")])
+    queued = {start}
     visited: set[str] = set()
     records: dict[str, dict] = {}
     errors: list[str] = []
 
     while queue and len(visited) < MAX_PAGES:
-        url = queue.popleft()
+        url, inherited_category = queue.popleft()
         if url in visited:
             continue
         visited.add(url)
         try:
             response = session.get(url, timeout=TIMEOUT)
             response.raise_for_status()
+            final_url = clean_url(response.url)
+            final_host = (urlparse(final_url).hostname or "").lower()
+            if final_host:
+                allowed_hosts.add(final_host)
             if "html" not in response.headers.get("content-type", "").lower():
                 continue
             soup = BeautifulSoup(response.text, "html.parser")
-            category = category_for(soup)
+            page_category = category_for(soup)
+            current_category = inherited_category or page_category
 
-            # Registra iframes encontrados em páginas públicas. Não visita o domínio externo.
+            # Um iframe é guardado junto à página pública estável que o contém.
+            # O src interno pode ter token temporário e fica apenas como referência.
             for frame in soup.select("iframe[src]"):
-                target = clean_url(urljoin(response.url, frame.get("src", "").strip()))
-                if not target.startswith(("http://", "https://")):
+                embed_url = clean_url(urljoin(final_url, frame.get("src", "").strip()))
+                if not embed_url.startswith(("http://", "https://")):
                     continue
                 parent = frame
                 for _ in range(4):
@@ -135,64 +143,54 @@ def scrape() -> tuple[list[dict], list[str], list[str]]:
                         break
                 title = frame.get("title") or context_title(parent, "")
                 if title in {"Canal sem nome", "Sem categoria"}:
-                    title = context_title(frame.parent or frame, category)
-                records[target] = {
+                    title = context_title(frame.parent or frame, page_category)
+                stable_url = clean_url(final_url)
+                records[stable_url] = {
                     "name": title,
-                    "category": category,
-                    "url": target,
+                    "category": current_category,
+                    "url": stable_url,
+                    "embed_url": embed_url,
                     "type": "embed",
-                    "source_page": response.url,
+                    "source_page": stable_url,
                 }
 
-            # Links de cartões/artigos; mantém URLs originais, sem tentar extrair DRM ou tokens.
+            # Registra apenas links diretos de mídia; links de navegação não são canais.
             for a in soup.select("a[href]"):
-                target = clean_url(urljoin(response.url, a.get("href", "").strip()))
-                label = " ".join(a.get_text(" ", strip=True).split())
-                if not target.startswith(("http://", "https://")) or not label:
+                target = clean_url(urljoin(final_url, a.get("href", "").strip()))
+                if not target.startswith(("http://", "https://")):
                     continue
-                if label.lower() in SKIP_TEXT or is_pagination(target, label):
-                    continue
-                if target == clean_url(response.url) or target.lower().endswith(ASSET_EXT):
-                    continue
-                classes = " ".join(a.get("class", [])).lower()
-                parent = a
-                for _ in range(3):
-                    if getattr(parent, "parent", None) is None:
-                        break
-                    parent = parent.parent
-                    classes += " " + " ".join(getattr(parent, "get", lambda *_: [])("class", []) or [])
-                    if getattr(parent, "name", "") in {"article", "li"}:
-                        break
-                looks_like_card = any(k in classes for k in ("card", "channel", "post", "item", "video", "entry"))
-                if not looks_like_card and same_host(target, host):
-                    continue
-                if len(label) > 120:
-                    continue
-                records.setdefault(target, {
-                    "name": label[:120],
-                    "category": category,
-                    "url": target,
-                    "type": classify(target),
-                    "source_page": response.url,
-                })
+                if urlparse(target).path.lower().endswith(MEDIA_EXT):
+                    label = " ".join(a.get_text(" ", strip=True).split()) or Path(urlparse(target).path).name
+                    records[target] = {
+                        "name": label[:120],
+                        "category": current_category,
+                        "url": target,
+                        "type": "direct",
+                        "source_page": stable_url if "stable_url" in locals() else final_url,
+                    }
 
-            # Descobre páginas internas e paginação para cobrir o catálogo.
+            # Segue páginas públicas internas de ambos os hosts quando há redirecionamento
+            # (o índice pode estar em reidosembeds.lat e os players em v1.rdembed.online).
             for a in soup.select("a[href]"):
-                text = " ".join(a.get_text(" ", strip=True).split())
-                target = clean_url(urljoin(response.url, a.get("href", "").strip()))
-                if not same_host(target, host) or target in visited:
+                target = clean_url(urljoin(final_url, a.get("href", "").strip()))
+                parsed = urlparse(target)
+                target_host = (parsed.hostname or "").lower()
+                path = parsed.path.lower()
+                if target_host not in allowed_hosts or target in visited or target in queued:
                     continue
-                path = urlparse(target).path.lower()
-                if any(path.endswith(ext) for ext in ASSET_EXT):
+                if parsed.scheme not in ("http", "https") or any(path.endswith(ext) for ext in ASSET_EXT):
                     continue
-                # O índice pode rotular todos os cartões apenas como "Abrir".
-                # Por isso, enfileira todas as páginas internas do host original,
-                # mas nunca os endpoints temporários de player (/__play/).
-                if path.startswith("/__play/") or path.startswith("/embed/"):
+                if path.startswith(("/__play/", "/embed/", "/wp-json/")):
                     continue
-                if target not in queue:
-                    queue.append(target)
-            time.sleep(0.25)
+                hint = ""
+                # A categoria é herdada apenas dos índices/listagens, não das páginas de player.
+                if target_host != initial_host and (parsed.query or path in {"", "/"}):
+                    hint = page_category
+                elif "genre=" in parsed.query:
+                    hint = page_category
+                queue.append((target, hint))
+                queued.add(target)
+            time.sleep(0.2)
         except Exception as exc:
             errors.append(f"{url}: {type(exc).__name__}: {str(exc)[:180]}")
 
