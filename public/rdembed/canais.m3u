@@ -1,0 +1,135 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="rdembed-1" group-title="AG TV" type="embed",AG TV
+https://v1.rdembed.online/__play/agtv?pt=eyJqdGkiOiJydHJ6NGNybHdhYnNwZTl0NmZ3czJieWgiLCJleHAiOjE3OTY5MzE3OTUsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWd0diIsInB0aCI6Ii9hZ3R2Iiwicm5kIjoiSmVxWElCMzg4NTVvIn0.5aa7bb63d7fbe374927cc5cea28eed7e03275d96a3e95e305738a47375f41d4a&pc=eyJ0b2siOiJjNGE1NjA0YjU5NTZlMmFiNTZlYzNhMWRiODk0NjU2ZTk4NzE2NDNkMTBhYmEwMDY2NmIxNDgyOTNiYmI4ZWI5Iiwic2xnIjoiYWd0diIsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwiZXhwIjoxNzk2OTMxNzk1fQ.485f78259bb8ac0e22d5d8e0e814642e447712e290ac976144010d6c81a44e08&ib=QvXdd0ejhjfYc2xpCsbfXGY35J4la7bxFsMk0VdnjXkbZ747zp9iDgwYtkDHvssfqsbs8znTny7
+#EXTINF:-1 tvg-id="rdembed-2" group-title="Agro Canal" type="embed",Agro Canal
+https://v1.rdembed.online/__play/agrocanal?pt=eyJqdGkiOiJsbmowaGQ3aGFyYWVteGh2cHJxdWszczgiLCJleHAiOjE3OTY5MzE3OTQsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWdyb2NhbmFsIiwicHRoIjoiL2Fncm9jYW5hbCIsInJuZCI6IlJCblR4UzF0d3VYaCJ9.3abb67605bd9d623b53d26863e0bd632c1ba3633f29ae124f88f3dc8e6eadf33&pc=eyJ0b2siOiI2Y2I3NjEwNjhlNzFjY2YyYWM0MDEwYzA3MDg3N2FhMDVhODg3OTNlMDM4NDcwNDQ2OWIwZGYwNWNjNmY1MGVmIiwic2xnIjoiYWdyb2NhbmFsIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE3OTR9.3270205d6b763769bae9016901035965f4385dd935cfcc5cab6ab09149082e67&ib=Z5GySDGXHdpArlcrFSBqxKHlG3fBFsNpEF33OQbgT4xNApGIpgGmGIOdfj6CeYTql8Y6OTzHI60ndE
+#EXTINF:-1 tvg-id="rdembed-3" group-title="Apple TV" type="embed",Apple TV
+https://v1.rdembed.online/__play/appletv?pt=eyJqdGkiOiJhNDdyZmxuYWZza3B2ZGkycG55aG41dGIiLCJleHAiOjE3OTY5MzE3OTUsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0diIsInB0aCI6Ii9hcHBsZXR2Iiwicm5kIjoiUGl6YVlrZlkyMnhpIn0.6d606d01633855b9190c8a1b05e81b09eee764103dd59480a9e8c4b550774f0e&pc=eyJ0b2siOiJkNDUwNmU2YzM0Y2FjNTE4MGQ5NzZlZmY2ODMyNzI4YWRmMmZkODZkZWJmNjllMjQyMDZlZGE4OWQ3ZDA5OWJkIiwic2xnIjoiYXBwbGV0diIsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwiZXhwIjoxNzk2OTMxNzk1fQ.7fc29f12ea9bbb660bf13003f8a249c53c9a3a61c86ac12d5c2157c53ccefe5c&ib=Bjoz09shnAgvEBAsh2z2mZumkNI6bgdBiXas0KIEj1UwskhUSHb3VlFUWhUEVZ8cUNSFv3FW33
+#EXTINF:-1 tvg-id="rdembed-4" group-title="Apple TV 2" type="embed",Apple TV 2
+https://v1.rdembed.online/__play/appletv2?pt=eyJqdGkiOiJkanhmenR0YndzeDdpY2F5OGd5bnk0b3IiLCJleHAiOjE3OTY5MzE3OTUsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djIiLCJwdGgiOiIvYXBwbGV0djIiLCJybmQiOiJ5eVNoUlU1b01URk8ifQ.dad73dc7c1e61faeffad678acae8d29fbf2f352de0892c411891cba3258c757f&pc=eyJ0b2siOiJhYWRhZGFiZmI0Y2RkMzkxNmIwYmNiMzg3NDdhMjQ0YzcxZTExODU5ZjdiNzBhNzViZDM0NjkxOWQzMTQwNGE2Iiwic2xnIjoiYXBwbGV0djIiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTc5NX0.e4270a61c4169644904975c38f88832f5982057c8932bb3e59b2d1d98e3bf43d&ib=B8sEzpXal36KTmos7mdydwqEEEQQ3rUdfRXzNh5NB6LwOBqyaC7GkFAg1fRrXgmdEKVpbQANBMfmOqi1D1Tak1r
+#EXTINF:-1 tvg-id="rdembed-5" group-title="Apple TV 3" type="embed",Apple TV 3
+https://v1.rdembed.online/__play/appletv3?pt=eyJqdGkiOiJ4dHJ1ZHd4a3Z2cnd5NGNzd3NsMWpyejQiLCJleHAiOjE3OTY5MzE3OTYsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djMiLCJwdGgiOiIvYXBwbGV0djMiLCJybmQiOiJUbDFVOW9ONWU4SGwifQ.467783cb6c7e56a10877f89e0a3b528f530ca99687a581107ec07582981812c1&pc=eyJ0b2siOiI3MzMxMzg4YzE1MDg3M2IyYWQxMGM5ZTk2MmU3MWEyNzhlNTEwMTAxZWZmYzE3MWY3ZGEzNzYzNzM3ZjQ4ODNiIiwic2xnIjoiYXBwbGV0djMiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTc5Nn0.8d41f4ce783f97e3df06b6271baf529c0a38375431f62e88f77d45b9fd8c3d56&ib=T0omVEmmIv42iklpcfvlVBqhhsvVhKQH00AfFitPwbAnzNWa85D7Ll2jrP8TyygKGo3AyfjlTTSrcm6
+#EXTINF:-1 tvg-id="rdembed-6" group-title="Apple TV 4" type="embed",Apple TV 4
+https://v1.rdembed.online/__play/appletv4?pt=eyJqdGkiOiJ4d2hiaWxiY2N2c2h2czQ4bjRjem5oYXciLCJleHAiOjE3OTY5MzE3OTYsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djQiLCJwdGgiOiIvYXBwbGV0djQiLCJybmQiOiJ3OUVDR3NGOWRPOXAifQ.4ab13fd609bc535d4bad4d889a9b18f03f163e4be76f37045e7fe17e5a177bc4&pc=eyJ0b2siOiJiNzViZDQ4OGJkY2U1Y2QwMDA1MGVkM2I2NDJmODUzOWQxZjkwNWEzZGM4NDc0ZjA5MTVmNTIyY2M4ZjkyM2IxIiwic2xnIjoiYXBwbGV0djQiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTc5Nn0.d38d7ce32602551b82286a60b2e3f7df72271f5b4900b62f5d98701de3774964&ib=Rvvo9il6Il1w0hSBARoEaFn0GMnVixafYUwwQsGqdsdZzv8hSmhpKm6k6yzVQy1SykwL5FxLfdLbfjXme2cy
+#EXTINF:-1 tvg-id="rdembed-7" group-title="Apple TV 5" type="embed",Apple TV 5
+https://v1.rdembed.online/__play/appletv5?pt=eyJqdGkiOiJ3cGFlbWx5OXJpbWp6eXNkeHl2bHpidGsiLCJleHAiOjE3OTY5MzE3OTcsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djUiLCJwdGgiOiIvYXBwbGV0djUiLCJybmQiOiJsM3Y2Zk9iQW5zSkMifQ.4cc0e6e931dadc61b8417e9ff77dd7cdf98bb4563030d8f340155922c47b2128&pc=eyJ0b2siOiI3YjRhZGQ5ZWRiMTZkNjBiZDNjNzEyMzc5ZTYyMjRjZmY5OWJiYmE2NzVhNmI4MDRkNzY2YWVmOGRhN2M3ZWI3Iiwic2xnIjoiYXBwbGV0djUiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTc5N30.16bc649629e40f898cf2ba157973ae3e842fc5a8c83607752627855a568107f4&ib=DKXOgctDrkUtKsNw0ixsnHbtV9V6Z3ii6lGBhTu3X2ghJjDvN8aAqfHu4otytPWAbmzrsOm16JaAD5
+#EXTINF:-1 tvg-id="rdembed-8" group-title="Apple TV 6" type="embed",Apple TV 6
+https://v1.rdembed.online/__play/appletv6?pt=eyJqdGkiOiJyeWk1ZmxrdGJpdnp1ajhxenJna3AzMmoiLCJleHAiOjE3OTY5MzE3OTcsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djYiLCJwdGgiOiIvYXBwbGV0djYiLCJybmQiOiJpbU1VbVNQS2hmcWYifQ.b763855a040c2646c0abc3a9361c56d89528a36740fe6c34f4a817b89581c67c&pc=eyJ0b2siOiIzZWZiNzYyZTJjYzg0ZTc5OWM1MzFlNGZmNzUxNWZjZjFhOGEwOGQzZGE1MDQwNThmN2U1YzhjMjNiM2RiOTA2Iiwic2xnIjoiYXBwbGV0djYiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTc5N30.adc854a1b598826490b934c70c7f5e4951b14438fbf8273fe9902fbdafb95f04&ib=IpnaDricedQiRLDzLcAFgRAJsRziS0BEcsBmUk6tAackYd16XR0SffZf55KdVmCZcpornyshoMDlPneTWLXV
+#EXTINF:-1 tvg-id="rdembed-9" group-title="Canal 11 (PT)" type="embed",Canal 11 (PT)
+https://v1.rdembed.online/__play/canal11?pt=eyJqdGkiOiJmamxramVvYnFnd3FjbXpoaXh0a2NqZmYiLCJleHAiOjE3OTY5MzE3OTgsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiY2FuYWwxMSIsInB0aCI6Ii9jYW5hbDExIiwicm5kIjoiaFcyZW5iTUU2MXo2In0.a1127e19ee0159b327bcdc71d10b1e033d97365316854a8a4dd17fde341ac184&pc=eyJ0b2siOiI3ZDFhZjlhMjNiM2VjZTdjNGMyOTg0N2U0M2ZmZjU4OGMzYzBmNDExNDEwYjBmZjZjZWU3N2M3NTYwYjI5ZWEwIiwic2xnIjoiY2FuYWwxMSIsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwiZXhwIjoxNzk2OTMxNzk4fQ.74fa43548396e886adff6bc0f61a2390a00bfbb6623bf7a705454a6ac43cb2fa&ib=T0k7WEWcQKeVwU5yLsXCJxqVlBMslhM4f2ogLH6UQI2DMR0F0ZNYFms8FJT3TvfjC8lufXn01mRoVdtwLzPYPyxT
+#EXTINF:-1 tvg-id="rdembed-10" group-title="Rei dos Embeds" type="embed",24 Horas
+https://reidosembeds.lat?genre=24-horas
+#EXTINF:-1 tvg-id="rdembed-11" group-title="Rei dos Embeds" type="embed",A Fazenda
+https://reidosembeds.lat?genre=a-fazenda
+#EXTINF:-1 tvg-id="rdembed-12" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/ae
+#EXTINF:-1 tvg-id="rdembed-13" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/adultswim
+#EXTINF:-1 tvg-id="rdembed-14" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/afazenda
+#EXTINF:-1 tvg-id="rdembed-15" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/afazenda2
+#EXTINF:-1 tvg-id="rdembed-16" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/afazenda3
+#EXTINF:-1 tvg-id="rdembed-17" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/afazenda4
+#EXTINF:-1 tvg-id="rdembed-18" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/afazenda5
+#EXTINF:-1 tvg-id="rdembed-19" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/afazenda6
+#EXTINF:-1 tvg-id="rdembed-20" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/afazenda7
+#EXTINF:-1 tvg-id="rdembed-21" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/agrocanal
+#EXTINF:-1 tvg-id="rdembed-22" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/agromais
+#EXTINF:-1 tvg-id="rdembed-23" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/agtv
+#EXTINF:-1 tvg-id="rdembed-24" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/amazonsat
+#EXTINF:-1 tvg-id="rdembed-25" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/amc
+#EXTINF:-1 tvg-id="rdembed-26" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/animalplanet
+#EXTINF:-1 tvg-id="rdembed-27" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/appletv
+#EXTINF:-1 tvg-id="rdembed-28" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/appletv2
+#EXTINF:-1 tvg-id="rdembed-29" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/appletv3
+#EXTINF:-1 tvg-id="rdembed-30" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/appletv4
+#EXTINF:-1 tvg-id="rdembed-31" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/appletv5
+#EXTINF:-1 tvg-id="rdembed-32" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/appletv6
+#EXTINF:-1 tvg-id="rdembed-33" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/argentinanews
+#EXTINF:-1 tvg-id="rdembed-34" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/arte1
+#EXTINF:-1 tvg-id="rdembed-35" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/assimeportugal
+#EXTINF:-1 tvg-id="rdembed-36" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/axn
+#EXTINF:-1 tvg-id="rdembed-37" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/bandba
+#EXTINF:-1 tvg-id="rdembed-38" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/bandmg
+#EXTINF:-1 tvg-id="rdembed-39" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/bandnews
+#EXTINF:-1 tvg-id="rdembed-40" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/bandpa
+#EXTINF:-1 tvg-id="rdembed-41" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/bandpb
+#EXTINF:-1 tvg-id="rdembed-42" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/bandpe
+#EXTINF:-1 tvg-id="rdembed-43" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/bandsp
+#EXTINF:-1 tvg-id="rdembed-44" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/bandsports
+#EXTINF:-1 tvg-id="rdembed-45" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/bis
+#EXTINF:-1 tvg-id="rdembed-46" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/bloomberg
+#EXTINF:-1 tvg-id="rdembed-47" group-title="Rei dos Embeds" type="embed",Abrir
+https://v1.rdembed.online/canal11
+#EXTINF:-1 tvg-id="rdembed-48" group-title="Rei dos Embeds" type="embed",Adulto
+https://reidosembeds.lat?genre=adulto
+#EXTINF:-1 tvg-id="rdembed-49" group-title="Rei dos Embeds" type="embed",Agenda
+https://reidosembeds.lat/agenda
+#EXTINF:-1 tvg-id="rdembed-50" group-title="Rei dos Embeds" type="embed",Animes
+https://reidosembeds.lat?genre=animes
+#EXTINF:-1 tvg-id="rdembed-51" group-title="Rei dos Embeds" type="embed",API Docs
+https://reidosembeds.lat/doc
+#EXTINF:-1 tvg-id="rdembed-52" group-title="Rei dos Embeds" type="embed",Canais Abertos
+https://reidosembeds.lat?genre=canais-abertos
+#EXTINF:-1 tvg-id="rdembed-53" group-title="Rei dos Embeds" type="embed",Desenhos
+https://reidosembeds.lat?genre=desenhos
+#EXTINF:-1 tvg-id="rdembed-54" group-title="Rei dos Embeds" type="embed",Documentários
+https://reidosembeds.lat?genre=documentarios
+#EXTINF:-1 tvg-id="rdembed-55" group-title="Rei dos Embeds" type="embed",Esportes
+https://reidosembeds.lat?genre=esportes
+#EXTINF:-1 tvg-id="rdembed-56" group-title="Rei dos Embeds" type="embed",Filmes
+https://reidosembeds.lat?genre=filmes
+#EXTINF:-1 tvg-id="rdembed-57" group-title="Rei dos Embeds" type="embed",Globo
+https://reidosembeds.lat?genre=globo
+#EXTINF:-1 tvg-id="rdembed-58" group-title="Rei dos Embeds" type="embed",Gospel
+https://reidosembeds.lat?genre=gospel
+#EXTINF:-1 tvg-id="rdembed-59" group-title="Rei dos Embeds" type="embed",Guia de TV
+https://reidosembeds.lat/guia
+#EXTINF:-1 tvg-id="rdembed-60" group-title="Rei dos Embeds" type="embed",Infantil
+https://reidosembeds.lat?genre=infantil
+#EXTINF:-1 tvg-id="rdembed-61" group-title="Rei dos Embeds" type="embed",Inglês
+https://reidosembeds.lat?genre=ingles
+#EXTINF:-1 tvg-id="rdembed-62" group-title="Rei dos Embeds" type="embed",Internacionais
+https://reidosembeds.lat?genre=internacionais
+#EXTINF:-1 tvg-id="rdembed-63" group-title="Rei dos Embeds" type="embed",MiamiTV
+https://reidosembeds.lat?genre=miamitv
+#EXTINF:-1 tvg-id="rdembed-64" group-title="Rei dos Embeds" type="embed",Notícias
+https://reidosembeds.lat?genre=noticias
+#EXTINF:-1 tvg-id="rdembed-65" group-title="Rei dos Embeds" type="embed",Realitys
+https://reidosembeds.lat?genre=realitys
+#EXTINF:-1 tvg-id="rdembed-66" group-title="Rei dos Embeds" type="embed",Séries
+https://reidosembeds.lat?genre=series
+#EXTINF:-1 tvg-id="rdembed-67" group-title="Rei dos Embeds" type="embed",Variedades
+https://reidosembeds.lat?genre=variedades

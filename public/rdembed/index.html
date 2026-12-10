@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SantsTV — Catálogo Rei dos Embeds</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#090d16;color:#eef2ff}*{box-sizing:border-box}
+body{margin:0;padding:20px;max-width:1200px;margin:auto}header{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+h1{font-size:clamp(22px,4vw,34px);margin:8px 0}input,select{background:#151d2d;color:#fff;border:1px solid #33415b;border-radius:10px;padding:12px;min-width:180px}
+.layout{display:grid;grid-template-columns:minmax(240px,340px) 1fr;gap:18px;margin-top:18px}
+.list{max-height:70vh;overflow:auto;border:1px solid #26344a;border-radius:14px}
+.item{display:block;width:100%;text-align:left;background:transparent;color:inherit;border:0;border-bottom:1px solid #1d293b;padding:12px;cursor:pointer}
+.item:hover,.item.active{background:#1b2b45}.muted{color:#9aabc4;font-size:13px}.player{background:#111827;border:1px solid #26344a;border-radius:14px;padding:12px;min-height:280px}
+iframe,video{width:100%;aspect-ratio:16/9;border:0;background:#000;border-radius:10px}.empty{display:grid;place-items:center;min-height:250px;color:#9aabc4;text-align:center}
+a{color:#91c5ff}.warning{color:#f7ca76}.stats{margin:10px 0;color:#aab8ce}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.list{max-height:42vh}}
+</style></head><body>
+<header><div><h1>SantsTV — Rei dos Embeds</h1><div class="muted">Catálogo público extraído automaticamente</div></div></header>
+<div class="stats" id="stats">Carregando catálogo…</div>
+<header><input id="search" placeholder="Pesquisar canal…" aria-label="Pesquisar canal"><select id="category"><option value="">Todas as categorias</option></select></header>
+<div class="layout"><section class="list" id="list"></section><section class="player"><h2 id="title">Selecione um canal</h2><div id="screen" class="empty">Escolha um item na lista.</div><p id="meta" class="muted"></p></section></div>
+<script>
+let data={channels:[]}, selected=null;
+const $=id=>document.getElementById(id);
+function render(){
+ const q=$('search').value.toLowerCase(), cat=$('category').value;
+ const items=data.channels.filter(c=>(!cat||c.category===cat)&&(!q||c.name.toLowerCase().includes(q)));
+ $('list').innerHTML='';
+ items.forEach(c=>{const b=document.createElement('button');b.className='item'+(selected===c?' active':'');b.innerHTML='<strong></strong><div class="muted"></div>';b.querySelector('strong').textContent=c.name;b.querySelector('.muted').textContent=c.category+' · '+c.type;b.onclick=()=>play(c);$('list').appendChild(b)});
+ $('stats').textContent=(data.total??items.length)+' itens · '+(data.counts?.direct??0)+' links diretos · '+(data.counts?.embed??0)+' embeds';
+ if(!items.length)$('list').textContent='Nenhum canal encontrado.';
+}
+function play(c){
+ selected=c;$('title').textContent=c.name;$('meta').textContent=c.category+' · '+c.type+' · fonte: '+c.source_page;
+ $('screen').innerHTML='';
+ if(c.type==='direct'&&/\.(mp4|webm|m3u8|mpd)(\?|$)/i.test(c.url)){
+  const v=document.createElement('video');v.controls=true;v.autoplay=true;v.src=c.url;$('screen').appendChild(v);
+ }else{
+  const f=document.createElement('iframe');f.src=c.url;f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='no-referrer';$('screen').appendChild(f);
+ }
+ render();
+}
+fetch('./canais.json').then(r=>r.json()).then(d=>{data=d;[...new Set(d.channels.map(c=>c.category))].sort().forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;$('category').appendChild(o)});render()}).catch(()=>{$('stats').textContent='Não foi possível carregar canais.json. Execute o workflow no GitHub.'});
+$('search').addEventListener('input',render);$('category').addEventListener('change',render);
+</script></body></html>
