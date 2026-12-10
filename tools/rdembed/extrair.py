@@ -166,7 +166,7 @@ def scrape() -> tuple[list[dict], list[str], list[str]]:
                         "category": current_category,
                         "url": target,
                         "type": "direct",
-                        "source_page": stable_url if "stable_url" in locals() else final_url,
+                        "source_page": final_url,
                     }
 
             # Segue páginas públicas internas de ambos os hosts quando há redirecionamento
