@@ -1,493 +1,655 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="rdembed-1" group-title="24H - 5-Minute Crafts" type="embed",24H - 5-Minute Crafts
+#EXTINF:-1 tvg-id="rdembed-1" group-title="Reality e entretenimento" type="embed",24H - 5-Minute Crafts
 https://v1.rdembed.online/24h-5-minute-crafts
-#EXTINF:-1 tvg-id="rdembed-2" group-title="24H - Chapolin" type="embed",24H - Chapolin
+#EXTINF:-1 tvg-id="rdembed-2" group-title="Infantil e desenhos" type="embed",24H - Chapolin
 https://v1.rdembed.online/24h-chapolin
-#EXTINF:-1 tvg-id="rdembed-3" group-title="24H - Chaves" type="embed",24H - Chaves
+#EXTINF:-1 tvg-id="rdembed-3" group-title="Infantil e desenhos" type="embed",24H - Chaves
 https://v1.rdembed.online/24h-chaves
-#EXTINF:-1 tvg-id="rdembed-4" group-title="24H - Dragon Ball Z" type="embed",24H - Dragon Ball Z
+#EXTINF:-1 tvg-id="rdembed-4" group-title="Infantil e desenhos" type="embed",24H - Dragon Ball Z
 https://v1.rdembed.online/24h-dragon-ball-z
-#EXTINF:-1 tvg-id="rdembed-5" group-title="24H - Invencivel" type="embed",24H - Invencivel
+#EXTINF:-1 tvg-id="rdembed-5" group-title="Reality e entretenimento" type="embed",24H - Invencivel
 https://v1.rdembed.online/24h-invencivel
-#EXTINF:-1 tvg-id="rdembed-6" group-title="24H - Irmão do Jorel" type="embed",24H - Irmão do Jorel
+#EXTINF:-1 tvg-id="rdembed-6" group-title="Infantil e desenhos" type="embed",24H - Irmão do Jorel
 https://v1.rdembed.online/24h-irmao-do-jorel
-#EXTINF:-1 tvg-id="rdembed-7" group-title="24H - MasterChef Brasil" type="embed",24H - MasterChef Brasil
+#EXTINF:-1 tvg-id="rdembed-7" group-title="Reality e entretenimento" type="embed",24H - MasterChef Brasil
 https://v1.rdembed.online/24h-master-cheff-brasil
-#EXTINF:-1 tvg-id="rdembed-8" group-title="24H - Mr. Bean" type="embed",24H - Mr. Bean
+#EXTINF:-1 tvg-id="rdembed-8" group-title="Reality e entretenimento" type="embed",24H - Mr. Bean
 https://v1.rdembed.online/24h-mr-bean
-#EXTINF:-1 tvg-id="rdembed-9" group-title="24H - Naruto" type="embed",24H - Naruto
+#EXTINF:-1 tvg-id="rdembed-9" group-title="Reality e entretenimento" type="embed",24H - Naruto
 https://v1.rdembed.online/24h-naruto
-#EXTINF:-1 tvg-id="rdembed-10" group-title="24H - Os Jetsons" type="embed",24H - Os Jetsons
+#EXTINF:-1 tvg-id="rdembed-10" group-title="Reality e entretenimento" type="embed",24H - Os Jetsons
 https://v1.rdembed.online/24h-os-jetsons
-#EXTINF:-1 tvg-id="rdembed-11" group-title="24H - SpaceToday" type="embed",24H - SpaceToday
+#EXTINF:-1 tvg-id="rdembed-11" group-title="Filmes e séries" type="embed",24H - SpaceToday
 https://v1.rdembed.online/24h-spacetoday
-#EXTINF:-1 tvg-id="rdembed-12" group-title="24H -Todo Mundo Odeia o Chris" type="embed",24H -Todo Mundo Odeia o Chris
+#EXTINF:-1 tvg-id="rdembed-12" group-title="Reality e entretenimento" type="embed",24H -Todo Mundo Odeia o Chris
 https://v1.rdembed.online/24h-todo-mundo-odeia-o-chris
-#EXTINF:-1 tvg-id="rdembed-13" group-title="A Fazenda" type="embed",A Fazenda
+#EXTINF:-1 tvg-id="rdembed-13" group-title="Reality e entretenimento" type="embed",A Fazenda
 https://v1.rdembed.online/afazenda
-#EXTINF:-1 tvg-id="rdembed-14" group-title="A Fazenda 2" type="embed",A Fazenda 2
+#EXTINF:-1 tvg-id="rdembed-14" group-title="Reality e entretenimento" type="embed",A Fazenda 2
 https://v1.rdembed.online/afazenda2
-#EXTINF:-1 tvg-id="rdembed-15" group-title="A Fazenda 3" type="embed",A Fazenda 3
+#EXTINF:-1 tvg-id="rdembed-15" group-title="Reality e entretenimento" type="embed",A Fazenda 3
 https://v1.rdembed.online/afazenda3
-#EXTINF:-1 tvg-id="rdembed-16" group-title="A Fazenda 4" type="embed",A Fazenda 4
+#EXTINF:-1 tvg-id="rdembed-16" group-title="Reality e entretenimento" type="embed",A Fazenda 4
 https://v1.rdembed.online/afazenda4
-#EXTINF:-1 tvg-id="rdembed-17" group-title="A Fazenda 5" type="embed",A Fazenda 5
+#EXTINF:-1 tvg-id="rdembed-17" group-title="Reality e entretenimento" type="embed",A Fazenda 5
 https://v1.rdembed.online/afazenda5
-#EXTINF:-1 tvg-id="rdembed-18" group-title="A Fazenda 6" type="embed",A Fazenda 6
+#EXTINF:-1 tvg-id="rdembed-18" group-title="Reality e entretenimento" type="embed",A Fazenda 6
 https://v1.rdembed.online/afazenda6
-#EXTINF:-1 tvg-id="rdembed-19" group-title="A Fazenda 7" type="embed",A Fazenda 7
+#EXTINF:-1 tvg-id="rdembed-19" group-title="Reality e entretenimento" type="embed",A Fazenda 7
 https://v1.rdembed.online/afazenda7
-#EXTINF:-1 tvg-id="rdembed-20" group-title="A&E" type="embed",A&E
+#EXTINF:-1 tvg-id="rdembed-20" group-title="Outros" type="embed",A&E
 https://v1.rdembed.online/ae
-#EXTINF:-1 tvg-id="rdembed-21" group-title="Adult Swim" type="embed",Adult Swim
+#EXTINF:-1 tvg-id="rdembed-21" group-title="Adulto" type="embed",Adult Swim
 https://v1.rdembed.online/adultswim
-#EXTINF:-1 tvg-id="rdembed-22" group-title="AG TV" type="embed",AG TV
+#EXTINF:-1 tvg-id="rdembed-22" group-title="Outros" type="embed",AG TV
 https://v1.rdembed.online/agtv
-#EXTINF:-1 tvg-id="rdembed-23" group-title="Agro Canal" type="embed",Agro Canal
+#EXTINF:-1 tvg-id="rdembed-23" group-title="Outros" type="embed",Agro Canal
 https://v1.rdembed.online/agrocanal
-#EXTINF:-1 tvg-id="rdembed-24" group-title="Agro Mais" type="embed",Agro Mais
+#EXTINF:-1 tvg-id="rdembed-24" group-title="Outros" type="embed",Agro Mais
 https://v1.rdembed.online/agromais
-#EXTINF:-1 tvg-id="rdembed-25" group-title="Amazon Sat" type="embed",Amazon Sat
+#EXTINF:-1 tvg-id="rdembed-25" group-title="Outros" type="embed",Amazon Sat
 https://v1.rdembed.online/amazonsat
-#EXTINF:-1 tvg-id="rdembed-26" group-title="amc" type="embed",amc
+#EXTINF:-1 tvg-id="rdembed-26" group-title="Filmes e séries" type="embed",amc
 https://v1.rdembed.online/amc
-#EXTINF:-1 tvg-id="rdembed-27" group-title="Animal Planet" type="embed",Animal Planet
+#EXTINF:-1 tvg-id="rdembed-27" group-title="Documentários" type="embed",Animal Planet
 https://v1.rdembed.online/animalplanet
-#EXTINF:-1 tvg-id="rdembed-28" group-title="AnimeTV" type="embed",AnimeTV
+#EXTINF:-1 tvg-id="rdembed-28" group-title="Outros" type="embed",AnimeTV
 https://v1.rdembed.online/animetv
-#EXTINF:-1 tvg-id="rdembed-29" group-title="Apple TV" type="embed",Apple TV
+#EXTINF:-1 tvg-id="rdembed-29" group-title="Outros" type="embed",Apple TV
 https://v1.rdembed.online/appletv
-#EXTINF:-1 tvg-id="rdembed-30" group-title="Apple TV 2" type="embed",Apple TV 2
+#EXTINF:-1 tvg-id="rdembed-30" group-title="Outros" type="embed",Apple TV 2
 https://v1.rdembed.online/appletv2
-#EXTINF:-1 tvg-id="rdembed-31" group-title="Apple TV 3" type="embed",Apple TV 3
+#EXTINF:-1 tvg-id="rdembed-31" group-title="Outros" type="embed",Apple TV 3
 https://v1.rdembed.online/appletv3
-#EXTINF:-1 tvg-id="rdembed-32" group-title="Apple TV 4" type="embed",Apple TV 4
+#EXTINF:-1 tvg-id="rdembed-32" group-title="Outros" type="embed",Apple TV 4
 https://v1.rdembed.online/appletv4
-#EXTINF:-1 tvg-id="rdembed-33" group-title="Apple TV 5" type="embed",Apple TV 5
+#EXTINF:-1 tvg-id="rdembed-33" group-title="Outros" type="embed",Apple TV 5
 https://v1.rdembed.online/appletv5
-#EXTINF:-1 tvg-id="rdembed-34" group-title="Apple TV 6" type="embed",Apple TV 6
+#EXTINF:-1 tvg-id="rdembed-34" group-title="Outros" type="embed",Apple TV 6
 https://v1.rdembed.online/appletv6
-#EXTINF:-1 tvg-id="rdembed-35" group-title="Argentina News (ES)" type="embed",Argentina News (ES)
+#EXTINF:-1 tvg-id="rdembed-35" group-title="Notícias" type="embed",Argentina News (ES)
 https://v1.rdembed.online/argentinanews
-#EXTINF:-1 tvg-id="rdembed-36" group-title="Arte1" type="embed",Arte1
+#EXTINF:-1 tvg-id="rdembed-36" group-title="Outros" type="embed",Arte1
 https://v1.rdembed.online/arte1
-#EXTINF:-1 tvg-id="rdembed-37" group-title="Assim é Portugal (PT)" type="embed",Assim é Portugal (PT)
+#EXTINF:-1 tvg-id="rdembed-37" group-title="Internacionais" type="embed",Assim é Portugal (PT)
 https://v1.rdembed.online/assimeportugal
-#EXTINF:-1 tvg-id="rdembed-38" group-title="AXN" type="embed",AXN
+#EXTINF:-1 tvg-id="rdembed-38" group-title="Filmes e séries" type="embed",AXN
 https://v1.rdembed.online/axn
-#EXTINF:-1 tvg-id="rdembed-39" group-title="Band BA" type="embed",Band BA
+#EXTINF:-1 tvg-id="rdembed-39" group-title="Canais abertos" type="embed",Band BA
 https://v1.rdembed.online/bandba
-#EXTINF:-1 tvg-id="rdembed-40" group-title="Band MG" type="embed",Band MG
+#EXTINF:-1 tvg-id="rdembed-40" group-title="Canais abertos" type="embed",Band MG
 https://v1.rdembed.online/bandmg
-#EXTINF:-1 tvg-id="rdembed-41" group-title="Band News" type="embed",Band News
+#EXTINF:-1 tvg-id="rdembed-41" group-title="Notícias" type="embed",Band News
 https://v1.rdembed.online/bandnews
-#EXTINF:-1 tvg-id="rdembed-42" group-title="Band PA" type="embed",Band PA
+#EXTINF:-1 tvg-id="rdembed-42" group-title="Canais abertos" type="embed",Band PA
 https://v1.rdembed.online/bandpa
-#EXTINF:-1 tvg-id="rdembed-43" group-title="Band PB" type="embed",Band PB
+#EXTINF:-1 tvg-id="rdembed-43" group-title="Canais abertos" type="embed",Band PB
 https://v1.rdembed.online/bandpb
-#EXTINF:-1 tvg-id="rdembed-44" group-title="Band PE" type="embed",Band PE
+#EXTINF:-1 tvg-id="rdembed-44" group-title="Canais abertos" type="embed",Band PE
 https://v1.rdembed.online/bandpe
-#EXTINF:-1 tvg-id="rdembed-45" group-title="Band SP" type="embed",Band SP
+#EXTINF:-1 tvg-id="rdembed-45" group-title="Canais abertos" type="embed",Band SP
 https://v1.rdembed.online/bandsp
-#EXTINF:-1 tvg-id="rdembed-46" group-title="Band Sports" type="embed",Band Sports
+#EXTINF:-1 tvg-id="rdembed-46" group-title="Esportes" type="embed",Band Sports
 https://v1.rdembed.online/bandsports
-#EXTINF:-1 tvg-id="rdembed-47" group-title="Bis" type="embed",Bis
+#EXTINF:-1 tvg-id="rdembed-47" group-title="Música e variedades" type="embed",Bis
 https://v1.rdembed.online/bis
-#EXTINF:-1 tvg-id="rdembed-48" group-title="Bloomberg" type="embed",Bloomberg
+#EXTINF:-1 tvg-id="rdembed-48" group-title="Notícias" type="embed",Bloomberg
 https://v1.rdembed.online/bloomberg
-#EXTINF:-1 tvg-id="rdembed-49" group-title="Canal 11 (PT)" type="embed",Canal 11 (PT)
+#EXTINF:-1 tvg-id="rdembed-49" group-title="Internacionais" type="embed",Canal 11 (PT)
 https://v1.rdembed.online/canal11
-#EXTINF:-1 tvg-id="rdembed-50" group-title="Cartoon Network" type="embed",Cartoon Network
+#EXTINF:-1 tvg-id="rdembed-50" group-title="Outros" type="embed",Canal Brasil
+https://v1.rdembed.online/canalbrasil
+#EXTINF:-1 tvg-id="rdembed-51" group-title="Outros" type="embed",Canal E!
+https://v1.rdembed.online/canale
+#EXTINF:-1 tvg-id="rdembed-52" group-title="Outros" type="embed",Canal Goat
+https://v1.rdembed.online/canalgoat
+#EXTINF:-1 tvg-id="rdembed-53" group-title="Outros" type="embed",Canal Goat 2
+https://v1.rdembed.online/canalgoat2
+#EXTINF:-1 tvg-id="rdembed-54" group-title="Outros" type="embed",Canal Goat 3
+https://v1.rdembed.online/canalgoat3
+#EXTINF:-1 tvg-id="rdembed-55" group-title="Outros" type="embed",Canal Gov
+https://v1.rdembed.online/canalgov
+#EXTINF:-1 tvg-id="rdembed-56" group-title="Outros" type="embed",Canal Off
+https://v1.rdembed.online/canaloff
+#EXTINF:-1 tvg-id="rdembed-57" group-title="Outros" type="embed",Canal Rural
+https://v1.rdembed.online/canalrural
+#EXTINF:-1 tvg-id="rdembed-58" group-title="Outros" type="embed",Canal UOL
+https://v1.rdembed.online/canaluol
+#EXTINF:-1 tvg-id="rdembed-59" group-title="Gospel" type="embed",Cancao Nova
+https://v1.rdembed.online/cancao-nova
+#EXTINF:-1 tvg-id="rdembed-60" group-title="Infantil e desenhos" type="embed",Cartoon Network
 https://v1.rdembed.online/cartoonnetwork
-#EXTINF:-1 tvg-id="rdembed-51" group-title="Cartoonito" type="embed",Cartoonito
+#EXTINF:-1 tvg-id="rdembed-61" group-title="Infantil e desenhos" type="embed",Cartoonito
 https://v1.rdembed.online/cartoonito
-#EXTINF:-1 tvg-id="rdembed-52" group-title="Cinemax" type="embed",Cinemax
+#EXTINF:-1 tvg-id="rdembed-62" group-title="Esportes" type="embed",Cazé TV
+https://v1.rdembed.online/cazetv
+#EXTINF:-1 tvg-id="rdembed-63" group-title="Esportes" type="embed",Cazé TV 2
+https://v1.rdembed.online/cazetv2
+#EXTINF:-1 tvg-id="rdembed-64" group-title="Esportes" type="embed",Cazé TV 3
+https://v1.rdembed.online/cazetv3
+#EXTINF:-1 tvg-id="rdembed-65" group-title="Esportes" type="embed",Cazé TV 4
+https://v1.rdembed.online/cazetv4
+#EXTINF:-1 tvg-id="rdembed-66" group-title="Esportes" type="embed",Cazé TV 5
+https://v1.rdembed.online/cazetv5
+#EXTINF:-1 tvg-id="rdembed-67" group-title="Filmes e séries" type="embed",Cinemax
 https://v1.rdembed.online/cinemax
-#EXTINF:-1 tvg-id="rdembed-53" group-title="CNN Brasil" type="embed",CNN Brasil
+#EXTINF:-1 tvg-id="rdembed-68" group-title="Notícias" type="embed",CNN Brasil
 https://v1.rdembed.online/cnnbrasil
-#EXTINF:-1 tvg-id="rdembed-54" group-title="CNN Brasil Money" type="embed",CNN Brasil Money
+#EXTINF:-1 tvg-id="rdembed-69" group-title="Notícias" type="embed",CNN Brasil Money
 https://v1.rdembed.online/cnnbrasilmoney
-#EXTINF:-1 tvg-id="rdembed-55" group-title="CNN Portugal (PT)" type="embed",CNN Portugal (PT)
+#EXTINF:-1 tvg-id="rdembed-70" group-title="Notícias" type="embed",CNN Portugal (PT)
 https://v1.rdembed.online/cnnportugal
-#EXTINF:-1 tvg-id="rdembed-56" group-title="Cuaima (ES)" type="embed",Cuaima (ES)
+#EXTINF:-1 tvg-id="rdembed-71" group-title="Outros" type="embed",Com Brasil TV
+https://v1.rdembed.online/combrasiltv
+#EXTINF:-1 tvg-id="rdembed-72" group-title="Esportes" type="embed",Combate
+https://v1.rdembed.online/combate
+#EXTINF:-1 tvg-id="rdembed-73" group-title="Internacionais" type="embed",Cuaima (ES)
 https://v1.rdembed.online/cuaima
-#EXTINF:-1 tvg-id="rdembed-57" group-title="Curta!" type="embed",Curta!
+#EXTINF:-1 tvg-id="rdembed-74" group-title="Canais abertos" type="embed",Cultura Brasil
+https://v1.rdembed.online/cultura-brasil
+#EXTINF:-1 tvg-id="rdembed-75" group-title="Canais abertos" type="embed",Cultura FM
+https://v1.rdembed.online/cultura-fm
+#EXTINF:-1 tvg-id="rdembed-76" group-title="Outros" type="embed",Curta!
 https://v1.rdembed.online/curta
-#EXTINF:-1 tvg-id="rdembed-58" group-title="Dazn 10" type="embed",Dazn 10
+#EXTINF:-1 tvg-id="rdembed-77" group-title="Esportes" type="embed",Dazn
+https://v1.rdembed.online/dazn
+#EXTINF:-1 tvg-id="rdembed-78" group-title="Esportes" type="embed",Dazn 10
 https://v1.rdembed.online/dazn10
-#EXTINF:-1 tvg-id="rdembed-59" group-title="Dazn 3" type="embed",Dazn 3
+#EXTINF:-1 tvg-id="rdembed-79" group-title="Esportes" type="embed",Dazn 2
+https://v1.rdembed.online/dazn2
+#EXTINF:-1 tvg-id="rdembed-80" group-title="Esportes" type="embed",Dazn 3
 https://v1.rdembed.online/dazn3
-#EXTINF:-1 tvg-id="rdembed-60" group-title="Dazn 4" type="embed",Dazn 4
+#EXTINF:-1 tvg-id="rdembed-81" group-title="Esportes" type="embed",Dazn 4
 https://v1.rdembed.online/dazn4
-#EXTINF:-1 tvg-id="rdembed-61" group-title="Dazn 5" type="embed",Dazn 5
+#EXTINF:-1 tvg-id="rdembed-82" group-title="Esportes" type="embed",Dazn 5
 https://v1.rdembed.online/dazn5
-#EXTINF:-1 tvg-id="rdembed-62" group-title="Dazn 6" type="embed",Dazn 6
+#EXTINF:-1 tvg-id="rdembed-83" group-title="Esportes" type="embed",Dazn 6
 https://v1.rdembed.online/dazn6
-#EXTINF:-1 tvg-id="rdembed-63" group-title="Dazn 7" type="embed",Dazn 7
+#EXTINF:-1 tvg-id="rdembed-84" group-title="Esportes" type="embed",Dazn 7
 https://v1.rdembed.online/dazn7
-#EXTINF:-1 tvg-id="rdembed-64" group-title="Dazn 8" type="embed",Dazn 8
+#EXTINF:-1 tvg-id="rdembed-85" group-title="Esportes" type="embed",Dazn 8
 https://v1.rdembed.online/dazn8
-#EXTINF:-1 tvg-id="rdembed-65" group-title="Dazn 9" type="embed",Dazn 9
+#EXTINF:-1 tvg-id="rdembed-86" group-title="Esportes" type="embed",Dazn 9
 https://v1.rdembed.online/dazn9
-#EXTINF:-1 tvg-id="rdembed-66" group-title="Discovery Channel" type="embed",Discovery Channel
+#EXTINF:-1 tvg-id="rdembed-87" group-title="Documentários" type="embed",Discovery Channel
 https://v1.rdembed.online/discoverychannel
-#EXTINF:-1 tvg-id="rdembed-67" group-title="Discovery Home & Health" type="embed",Discovery Home & Health
+#EXTINF:-1 tvg-id="rdembed-88" group-title="Documentários" type="embed",Discovery Home & Health
 https://v1.rdembed.online/discoveryheh
-#EXTINF:-1 tvg-id="rdembed-68" group-title="Discovery ID" type="embed",Discovery ID
+#EXTINF:-1 tvg-id="rdembed-89" group-title="Documentários" type="embed",Discovery ID
 https://v1.rdembed.online/discoveryid
-#EXTINF:-1 tvg-id="rdembed-69" group-title="Discovery Kids" type="embed",Discovery Kids
+#EXTINF:-1 tvg-id="rdembed-90" group-title="Infantil e desenhos" type="embed",Discovery Kids
 https://v1.rdembed.online/discoverykids
-#EXTINF:-1 tvg-id="rdembed-70" group-title="Discovery Science" type="embed",Discovery Science
+#EXTINF:-1 tvg-id="rdembed-91" group-title="Documentários" type="embed",Discovery Science
 https://v1.rdembed.online/discoveryscience
-#EXTINF:-1 tvg-id="rdembed-71" group-title="Discovery Theater" type="embed",Discovery Theater
+#EXTINF:-1 tvg-id="rdembed-92" group-title="Documentários" type="embed",Discovery Theater
 https://v1.rdembed.online/discoverytheater
-#EXTINF:-1 tvg-id="rdembed-72" group-title="Discovery World" type="embed",Discovery World
+#EXTINF:-1 tvg-id="rdembed-93" group-title="Documentários" type="embed",Discovery Turbo
+https://v1.rdembed.online/discoveryturbo
+#EXTINF:-1 tvg-id="rdembed-94" group-title="Documentários" type="embed",Discovery World
 https://v1.rdembed.online/discoveryworld
-#EXTINF:-1 tvg-id="rdembed-73" group-title="Disney +" type="embed",Disney +
+#EXTINF:-1 tvg-id="rdembed-95" group-title="Infantil e desenhos" type="embed",Disney +
 https://v1.rdembed.online/disneyplus1
-#EXTINF:-1 tvg-id="rdembed-74" group-title="Disney+ 2" type="embed",Disney+ 2
+#EXTINF:-1 tvg-id="rdembed-96" group-title="Infantil e desenhos" type="embed",Disney+ 2
 https://v1.rdembed.online/disneyplus2
-#EXTINF:-1 tvg-id="rdembed-75" group-title="Disney+ 3" type="embed",Disney+ 3
+#EXTINF:-1 tvg-id="rdembed-97" group-title="Infantil e desenhos" type="embed",Disney+ 3
 https://v1.rdembed.online/disneyplus3
-#EXTINF:-1 tvg-id="rdembed-76" group-title="Disney+ 4" type="embed",Disney+ 4
+#EXTINF:-1 tvg-id="rdembed-98" group-title="Infantil e desenhos" type="embed",Disney+ 4
 https://v1.rdembed.online/disneyplus4
-#EXTINF:-1 tvg-id="rdembed-77" group-title="Disney+ 5" type="embed",Disney+ 5
+#EXTINF:-1 tvg-id="rdembed-99" group-title="Infantil e desenhos" type="embed",Disney+ 5
 https://v1.rdembed.online/disneyplus5
-#EXTINF:-1 tvg-id="rdembed-78" group-title="Disney+ 6" type="embed",Disney+ 6
+#EXTINF:-1 tvg-id="rdembed-100" group-title="Infantil e desenhos" type="embed",Disney+ 6
 https://v1.rdembed.online/disneyplus6
-#EXTINF:-1 tvg-id="rdembed-79" group-title="Disney+ 7" type="embed",Disney+ 7
+#EXTINF:-1 tvg-id="rdembed-101" group-title="Infantil e desenhos" type="embed",Disney+ 7
 https://v1.rdembed.online/disneyplus7
-#EXTINF:-1 tvg-id="rdembed-80" group-title="Disney+ 8" type="embed",Disney+ 8
+#EXTINF:-1 tvg-id="rdembed-102" group-title="Infantil e desenhos" type="embed",Disney+ 8
 https://v1.rdembed.online/disneyplus8
-#EXTINF:-1 tvg-id="rdembed-81" group-title="Dream Sex (XXX)" type="embed",Dream Sex (XXX)
+#EXTINF:-1 tvg-id="rdembed-103" group-title="Adulto" type="embed",Dream Sex (XXX)
 https://v1.rdembed.online/dreamsex
-#EXTINF:-1 tvg-id="rdembed-82" group-title="DreamWorks" type="embed",DreamWorks
+#EXTINF:-1 tvg-id="rdembed-104" group-title="Outros" type="embed",DreamWorks
 https://v1.rdembed.online/dreamworks
-#EXTINF:-1 tvg-id="rdembed-83" group-title="DSports (ES)" type="embed",DSports (ES)
+#EXTINF:-1 tvg-id="rdembed-105" group-title="Esportes" type="embed",DSports (ES)
 https://v1.rdembed.online/dsports
-#EXTINF:-1 tvg-id="rdembed-84" group-title="DSports 2 (ES)" type="embed",DSports 2 (ES)
+#EXTINF:-1 tvg-id="rdembed-106" group-title="Esportes" type="embed",DSports 2 (ES)
 https://v1.rdembed.online/dsports2
-#EXTINF:-1 tvg-id="rdembed-85" group-title="DumDum" type="embed",DumDum
+#EXTINF:-1 tvg-id="rdembed-107" group-title="Outros" type="embed",DumDum
 https://v1.rdembed.online/dumdum
-#EXTINF:-1 tvg-id="rdembed-86" group-title="ESPN" type="embed",ESPN
+#EXTINF:-1 tvg-id="rdembed-108" group-title="Esportes" type="embed",ESPN
 https://v1.rdembed.online/espn
-#EXTINF:-1 tvg-id="rdembed-87" group-title="ESPN 2" type="embed",ESPN 2
+#EXTINF:-1 tvg-id="rdembed-109" group-title="Esportes" type="embed",ESPN 2
 https://v1.rdembed.online/espn2
-#EXTINF:-1 tvg-id="rdembed-88" group-title="ESPN 3" type="embed",ESPN 3
+#EXTINF:-1 tvg-id="rdembed-110" group-title="Esportes" type="embed",ESPN 3
 https://v1.rdembed.online/espn3
-#EXTINF:-1 tvg-id="rdembed-89" group-title="ESPN 4" type="embed",ESPN 4
+#EXTINF:-1 tvg-id="rdembed-111" group-title="Esportes" type="embed",ESPN 4
 https://v1.rdembed.online/espn4
-#EXTINF:-1 tvg-id="rdembed-90" group-title="ESPN 5" type="embed",ESPN 5
+#EXTINF:-1 tvg-id="rdembed-112" group-title="Esportes" type="embed",ESPN 5
 https://v1.rdembed.online/espn5
-#EXTINF:-1 tvg-id="rdembed-91" group-title="ESPN 6" type="embed",ESPN 6
+#EXTINF:-1 tvg-id="rdembed-113" group-title="Esportes" type="embed",ESPN 6
 https://v1.rdembed.online/espn6
-#EXTINF:-1 tvg-id="rdembed-92" group-title="Eurosport" type="embed",Eurosport
+#EXTINF:-1 tvg-id="rdembed-114" group-title="Esportes" type="embed",Eurosport
 https://v1.rdembed.online/eurosport
-#EXTINF:-1 tvg-id="rdembed-93" group-title="Eurosport 2" type="embed",Eurosport 2
+#EXTINF:-1 tvg-id="rdembed-115" group-title="Esportes" type="embed",Eurosport 2
 https://v1.rdembed.online/eurosport2
-#EXTINF:-1 tvg-id="rdembed-94" group-title="Eventos" type="embed",Eventos
+#EXTINF:-1 tvg-id="rdembed-116" group-title="Outros" type="embed",Eventos
 https://v1.rdembed.online/eventos1
-#EXTINF:-1 tvg-id="rdembed-95" group-title="Eventos 2" type="embed",Eventos 2
+#EXTINF:-1 tvg-id="rdembed-117" group-title="Outros" type="embed",Eventos 2
 https://v1.rdembed.online/eventos2
-#EXTINF:-1 tvg-id="rdembed-96" group-title="Eventos 3" type="embed",Eventos 3
+#EXTINF:-1 tvg-id="rdembed-118" group-title="Outros" type="embed",Eventos 3
 https://v1.rdembed.online/eventos3
-#EXTINF:-1 tvg-id="rdembed-97" group-title="Eventos 4" type="embed",Eventos 4
+#EXTINF:-1 tvg-id="rdembed-119" group-title="Outros" type="embed",Eventos 4
 https://v1.rdembed.online/eventos4
-#EXTINF:-1 tvg-id="rdembed-98" group-title="FIFA+" type="embed",FIFA+
+#EXTINF:-1 tvg-id="rdembed-120" group-title="Música e variedades" type="embed",FashionTV
+https://v1.rdembed.online/fashiontv
+#EXTINF:-1 tvg-id="rdembed-121" group-title="Esportes" type="embed",FIFA+
 https://v1.rdembed.online/fifa
-#EXTINF:-1 tvg-id="rdembed-99" group-title="FIFA+ 2" type="embed",FIFA+ 2
+#EXTINF:-1 tvg-id="rdembed-122" group-title="Esportes" type="embed",FIFA+ 2
 https://v1.rdembed.online/fifa2
-#EXTINF:-1 tvg-id="rdembed-100" group-title="FIFA+ 3" type="embed",FIFA+ 3
+#EXTINF:-1 tvg-id="rdembed-123" group-title="Esportes" type="embed",FIFA+ 3
 https://v1.rdembed.online/fifa3
-#EXTINF:-1 tvg-id="rdembed-101" group-title="FIFA+ 4" type="embed",FIFA+ 4
+#EXTINF:-1 tvg-id="rdembed-124" group-title="Esportes" type="embed",FIFA+ 4
 https://v1.rdembed.online/fifa4
-#EXTINF:-1 tvg-id="rdembed-102" group-title="FloHockey" type="embed",FloHockey
+#EXTINF:-1 tvg-id="rdembed-125" group-title="Filmes e séries" type="embed",Film&Arts
+https://v1.rdembed.online/filmarts
+#EXTINF:-1 tvg-id="rdembed-126" group-title="Outros" type="embed",Fish TV
+https://v1.rdembed.online/fishtv
+#EXTINF:-1 tvg-id="rdembed-127" group-title="Outros" type="embed",FloHockey
 https://v1.rdembed.online/flohockey
-#EXTINF:-1 tvg-id="rdembed-103" group-title="Fox Sports 1" type="embed",Fox Sports 1
+#EXTINF:-1 tvg-id="rdembed-128" group-title="Música e variedades" type="embed",Food Network
+https://v1.rdembed.online/foodnetwork
+#EXTINF:-1 tvg-id="rdembed-129" group-title="Esportes" type="embed",Fox Sports 1
 https://v1.rdembed.online/foxsports1
-#EXTINF:-1 tvg-id="rdembed-104" group-title="Fox Sports 2" type="embed",Fox Sports 2
+#EXTINF:-1 tvg-id="rdembed-130" group-title="Esportes" type="embed",Fox Sports 2
 https://v1.rdembed.online/foxsports2
-#EXTINF:-1 tvg-id="rdembed-105" group-title="FTF Sports (EN)" type="embed",FTF Sports (EN)
+#EXTINF:-1 tvg-id="rdembed-131" group-title="Esportes" type="embed",FTF Sports (EN)
 https://v1.rdembed.online/ftfsports
-#EXTINF:-1 tvg-id="rdembed-106" group-title="GeTV" type="embed",GeTV
+#EXTINF:-1 tvg-id="rdembed-132" group-title="Outros" type="embed",Fuel TV
+https://v1.rdembed.online/fueltv
+#EXTINF:-1 tvg-id="rdembed-133" group-title="Outros" type="embed",Futura
+https://v1.rdembed.online/futura
+#EXTINF:-1 tvg-id="rdembed-134" group-title="Canais abertos" type="embed",Gazeta
+https://v1.rdembed.online/gazeta
+#EXTINF:-1 tvg-id="rdembed-135" group-title="Outros" type="embed",Geekdot
+https://v1.rdembed.online/geekdot
+#EXTINF:-1 tvg-id="rdembed-136" group-title="Outros" type="embed",GeTV
 https://v1.rdembed.online/getv
-#EXTINF:-1 tvg-id="rdembed-107" group-title="Globo BA" type="embed",Globo BA
+#EXTINF:-1 tvg-id="rdembed-137" group-title="Canais abertos" type="embed",Globo AL
+https://v1.rdembed.online/globoal
+#EXTINF:-1 tvg-id="rdembed-138" group-title="Canais abertos" type="embed",Globo AM
+https://v1.rdembed.online/globoam
+#EXTINF:-1 tvg-id="rdembed-139" group-title="Canais abertos" type="embed",Globo BA
 https://v1.rdembed.online/globoba
-#EXTINF:-1 tvg-id="rdembed-108" group-title="Globo DF" type="embed",Globo DF
+#EXTINF:-1 tvg-id="rdembed-140" group-title="Canais abertos" type="embed",Globo DF
 https://v1.rdembed.online/globodf
-#EXTINF:-1 tvg-id="rdembed-109" group-title="Globo GO" type="embed",Globo GO
+#EXTINF:-1 tvg-id="rdembed-141" group-title="Canais abertos" type="embed",Globo GO
 https://v1.rdembed.online/globogo
-#EXTINF:-1 tvg-id="rdembed-110" group-title="Globo MG" type="embed",Globo MG
+#EXTINF:-1 tvg-id="rdembed-142" group-title="Canais abertos" type="embed",Globo MG
 https://v1.rdembed.online/globomg
-#EXTINF:-1 tvg-id="rdembed-111" group-title="Globo MS" type="embed",Globo MS
+#EXTINF:-1 tvg-id="rdembed-143" group-title="Canais abertos" type="embed",Globo MS
 https://v1.rdembed.online/globoms
-#EXTINF:-1 tvg-id="rdembed-112" group-title="Globo RJ" type="embed",Globo RJ
+#EXTINF:-1 tvg-id="rdembed-144" group-title="Notícias" type="embed",Globo News
+https://v1.rdembed.online/globonews
+#EXTINF:-1 tvg-id="rdembed-145" group-title="Canais abertos" type="embed",Globo RJ
 https://v1.rdembed.online/globorj
-#EXTINF:-1 tvg-id="rdembed-113" group-title="Globo RS" type="embed",Globo RS
+#EXTINF:-1 tvg-id="rdembed-146" group-title="Canais abertos" type="embed",Globo RS
 https://v1.rdembed.online/globors
-#EXTINF:-1 tvg-id="rdembed-114" group-title="Globo SP" type="embed",Globo SP
+#EXTINF:-1 tvg-id="rdembed-147" group-title="Canais abertos" type="embed",Globo SP
 https://v1.rdembed.online/globosp
-#EXTINF:-1 tvg-id="rdembed-115" group-title="Gloob" type="embed",Gloob
+#EXTINF:-1 tvg-id="rdembed-148" group-title="Canais abertos" type="embed",Globoplay Novelas
+https://v1.rdembed.online/globoplaynovelas
+#EXTINF:-1 tvg-id="rdembed-149" group-title="Outros" type="embed",Gloob
 https://v1.rdembed.online/gloob
-#EXTINF:-1 tvg-id="rdembed-116" group-title="Gloobinho" type="embed",Gloobinho
+#EXTINF:-1 tvg-id="rdembed-150" group-title="Outros" type="embed",Gloobinho
 https://v1.rdembed.online/gloobinho
-#EXTINF:-1 tvg-id="rdembed-117" group-title="GNT" type="embed",GNT
+#EXTINF:-1 tvg-id="rdembed-151" group-title="Outros" type="embed",GNT
 https://v1.rdembed.online/gnt
-#EXTINF:-1 tvg-id="rdembed-118" group-title="Gospel Cartoon" type="embed",Gospel Cartoon
+#EXTINF:-1 tvg-id="rdembed-152" group-title="Gospel" type="embed",Gospel Cartoon
 https://v1.rdembed.online/gospelcartoon
-#EXTINF:-1 tvg-id="rdembed-119" group-title="HBO" type="embed",HBO
+#EXTINF:-1 tvg-id="rdembed-153" group-title="Filmes e séries" type="embed",HBO
 https://v1.rdembed.online/hbo
-#EXTINF:-1 tvg-id="rdembed-120" group-title="HBO 2" type="embed",HBO 2
+#EXTINF:-1 tvg-id="rdembed-154" group-title="Filmes e séries" type="embed",HBO 2
 https://v1.rdembed.online/hbo2
-#EXTINF:-1 tvg-id="rdembed-121" group-title="HBO Family" type="embed",HBO Family
+#EXTINF:-1 tvg-id="rdembed-155" group-title="Filmes e séries" type="embed",HBO Family
 https://v1.rdembed.online/hbofamily
-#EXTINF:-1 tvg-id="rdembed-122" group-title="HBO Mundi" type="embed",HBO Mundi
+#EXTINF:-1 tvg-id="rdembed-156" group-title="Filmes e séries" type="embed",HBO Mundi
 https://v1.rdembed.online/hbomundi
-#EXTINF:-1 tvg-id="rdembed-123" group-title="HBO Plus" type="embed",HBO Plus
+#EXTINF:-1 tvg-id="rdembed-157" group-title="Filmes e séries" type="embed",HBO Plus
 https://v1.rdembed.online/hboplus
-#EXTINF:-1 tvg-id="rdembed-124" group-title="HBO Pop" type="embed",HBO Pop
+#EXTINF:-1 tvg-id="rdembed-158" group-title="Filmes e séries" type="embed",HBO Pop
 https://v1.rdembed.online/hbopop
-#EXTINF:-1 tvg-id="rdembed-125" group-title="HBO Signature" type="embed",HBO Signature
+#EXTINF:-1 tvg-id="rdembed-159" group-title="Filmes e séries" type="embed",HBO Signature
 https://v1.rdembed.online/hbosignature
-#EXTINF:-1 tvg-id="rdembed-126" group-title="HBO Xtreme" type="embed",HBO Xtreme
+#EXTINF:-1 tvg-id="rdembed-160" group-title="Filmes e séries" type="embed",HBO Xtreme
 https://v1.rdembed.online/hboxtreme
-#EXTINF:-1 tvg-id="rdembed-127" group-title="Hilton Channel" type="embed",Hilton Channel
+#EXTINF:-1 tvg-id="rdembed-161" group-title="Documentários" type="embed",HGTV
+https://v1.rdembed.online/hgtv
+#EXTINF:-1 tvg-id="rdembed-162" group-title="Outros" type="embed",Hilton Channel
 https://v1.rdembed.online/hiltonchannel
-#EXTINF:-1 tvg-id="rdembed-128" group-title="Jenny Live (XXX)" type="embed",Jenny Live (XXX)
+#EXTINF:-1 tvg-id="rdembed-163" group-title="Documentários" type="embed",History
+https://v1.rdembed.online/history
+#EXTINF:-1 tvg-id="rdembed-164" group-title="Documentários" type="embed",History 2
+https://v1.rdembed.online/history2
+#EXTINF:-1 tvg-id="rdembed-165" group-title="Outros" type="embed",Jenny Live (XXX)
 https://v1.rdembed.online/jennylive
-#EXTINF:-1 tvg-id="rdembed-129" group-title="Lacrosse TV" type="embed",Lacrosse TV
+#EXTINF:-1 tvg-id="rdembed-166" group-title="Notícias" type="embed",Jovem Pan News
+https://v1.rdembed.online/jovempannews
+#EXTINF:-1 tvg-id="rdembed-167" group-title="Outros" type="embed",Lacrosse TV
 https://v1.rdembed.online/lacrossetv
-#EXTINF:-1 tvg-id="rdembed-130" group-title="Lifetime" type="embed",Lifetime
+#EXTINF:-1 tvg-id="rdembed-168" group-title="Outros" type="embed",Lifetime
 https://v1.rdembed.online/lifetime
-#EXTINF:-1 tvg-id="rdembed-131" group-title="Max" type="embed",Max
+#EXTINF:-1 tvg-id="rdembed-169" group-title="Outros" type="embed",Loading
+https://v1.rdembed.online/loading
+#EXTINF:-1 tvg-id="rdembed-170" group-title="Outros" type="embed",Max
 https://v1.rdembed.online/max1
-#EXTINF:-1 tvg-id="rdembed-132" group-title="Max 2" type="embed",Max 2
+#EXTINF:-1 tvg-id="rdembed-171" group-title="Outros" type="embed",Max 2
 https://v1.rdembed.online/max2
-#EXTINF:-1 tvg-id="rdembed-133" group-title="Max 3" type="embed",Max 3
+#EXTINF:-1 tvg-id="rdembed-172" group-title="Outros" type="embed",Max 3
 https://v1.rdembed.online/max3
-#EXTINF:-1 tvg-id="rdembed-134" group-title="Max 4" type="embed",Max 4
+#EXTINF:-1 tvg-id="rdembed-173" group-title="Outros" type="embed",Max 4
 https://v1.rdembed.online/max4
-#EXTINF:-1 tvg-id="rdembed-135" group-title="Max 5" type="embed",Max 5
+#EXTINF:-1 tvg-id="rdembed-174" group-title="Outros" type="embed",Max 5
 https://v1.rdembed.online/max5
-#EXTINF:-1 tvg-id="rdembed-136" group-title="Max 6" type="embed",Max 6
+#EXTINF:-1 tvg-id="rdembed-175" group-title="Outros" type="embed",Max 6
 https://v1.rdembed.online/max6
-#EXTINF:-1 tvg-id="rdembed-137" group-title="Max 7" type="embed",Max 7
+#EXTINF:-1 tvg-id="rdembed-176" group-title="Outros" type="embed",Max 7
 https://v1.rdembed.online/max7
-#EXTINF:-1 tvg-id="rdembed-138" group-title="Max Anime (ES)" type="embed",Max Anime (ES)
+#EXTINF:-1 tvg-id="rdembed-177" group-title="Internacionais" type="embed",Max Anime (ES)
 https://v1.rdembed.online/maxanime
-#EXTINF:-1 tvg-id="rdembed-139" group-title="Megapix" type="embed",Megapix
+#EXTINF:-1 tvg-id="rdembed-178" group-title="Filmes e séries" type="embed",Megapix
 https://v1.rdembed.online/megapix
-#EXTINF:-1 tvg-id="rdembed-140" group-title="Miami TV" type="embed",Miami TV
+#EXTINF:-1 tvg-id="rdembed-179" group-title="Outros" type="embed",Miami TV
 https://v1.rdembed.online/miamitv
-#EXTINF:-1 tvg-id="rdembed-141" group-title="MiamiTV DJ (ES)" type="embed",MiamiTV DJ (ES)
+#EXTINF:-1 tvg-id="rdembed-180" group-title="Adulto" type="embed",MiamiTV DJ (ES)
 https://v1.rdembed.online/miamitvdj
-#EXTINF:-1 tvg-id="rdembed-142" group-title="MiamiTV Events (ES)" type="embed",MiamiTV Events (ES)
+#EXTINF:-1 tvg-id="rdembed-181" group-title="Adulto" type="embed",MiamiTV Events (ES)
 https://v1.rdembed.online/miamitvevents
-#EXTINF:-1 tvg-id="rdembed-143" group-title="MiamiTV Fashion (ES)" type="embed",MiamiTV Fashion (ES)
+#EXTINF:-1 tvg-id="rdembed-182" group-title="Adulto" type="embed",MiamiTV Fashion (ES)
 https://v1.rdembed.online/miamitvfashion
-#EXTINF:-1 tvg-id="rdembed-144" group-title="MiamiTV Food (ES)" type="embed",MiamiTV Food (ES)
+#EXTINF:-1 tvg-id="rdembed-183" group-title="Adulto" type="embed",MiamiTV Food (ES)
 https://v1.rdembed.online/miamitvfood
-#EXTINF:-1 tvg-id="rdembed-145" group-title="MiamiTV Gold (ES)" type="embed",MiamiTV Gold (ES)
+#EXTINF:-1 tvg-id="rdembed-184" group-title="Adulto" type="embed",MiamiTV Gold (ES)
 https://v1.rdembed.online/miamitvgold
-#EXTINF:-1 tvg-id="rdembed-146" group-title="MiamiTV Health (ES)" type="embed",MiamiTV Health (ES)
+#EXTINF:-1 tvg-id="rdembed-185" group-title="Adulto" type="embed",MiamiTV Health (ES)
 https://v1.rdembed.online/miamitvhealth
-#EXTINF:-1 tvg-id="rdembed-147" group-title="MiamiTV Latino (ES)" type="embed",MiamiTV Latino (ES)
+#EXTINF:-1 tvg-id="rdembed-186" group-title="Adulto" type="embed",MiamiTV Kids (ES)
+https://v1.rdembed.online/miamitvkids
+#EXTINF:-1 tvg-id="rdembed-187" group-title="Adulto" type="embed",MiamiTV Latino (ES)
 https://v1.rdembed.online/miamitvlatino
-#EXTINF:-1 tvg-id="rdembed-148" group-title="MiamiTV Life (ES)" type="embed",MiamiTV Life (ES)
+#EXTINF:-1 tvg-id="rdembed-188" group-title="Adulto" type="embed",MiamiTV Life (ES)
 https://v1.rdembed.online/miamitvlife
-#EXTINF:-1 tvg-id="rdembed-149" group-title="MiamiTV Mistery (ES)" type="embed",MiamiTV Mistery (ES)
+#EXTINF:-1 tvg-id="rdembed-189" group-title="Adulto" type="embed",MiamiTV Mistery (ES)
 https://v1.rdembed.online/miamitvmistery
-#EXTINF:-1 tvg-id="rdembed-150" group-title="MiamiTV Music (ES)" type="embed",MiamiTV Music (ES)
+#EXTINF:-1 tvg-id="rdembed-190" group-title="Adulto" type="embed",MiamiTV Models (ES)
+https://v1.rdembed.online/miamitvmodels
+#EXTINF:-1 tvg-id="rdembed-191" group-title="Adulto" type="embed",MiamiTV Music (ES)
 https://v1.rdembed.online/miamitvmusic
-#EXTINF:-1 tvg-id="rdembed-151" group-title="MLB" type="embed",MLB
+#EXTINF:-1 tvg-id="rdembed-192" group-title="Outros" type="embed",MLB
 https://v1.rdembed.online/mlb
-#EXTINF:-1 tvg-id="rdembed-152" group-title="Modo Viagem" type="embed",Modo Viagem
+#EXTINF:-1 tvg-id="rdembed-193" group-title="Outros" type="embed",Modo Viagem
 https://v1.rdembed.online/modoviagem
-#EXTINF:-1 tvg-id="rdembed-153" group-title="Motorvision" type="embed",Motorvision
+#EXTINF:-1 tvg-id="rdembed-194" group-title="Outros" type="embed",Motorvision
 https://v1.rdembed.online/motorvision
-#EXTINF:-1 tvg-id="rdembed-154" group-title="MovieSphere" type="embed",MovieSphere
+#EXTINF:-1 tvg-id="rdembed-195" group-title="Outros" type="embed",MovieSphere
 https://v1.rdembed.online/moviesphere
-#EXTINF:-1 tvg-id="rdembed-155" group-title="Multishow" type="embed",Multishow
+#EXTINF:-1 tvg-id="rdembed-196" group-title="Música e variedades" type="embed",MTV
+https://v1.rdembed.online/mtv
+#EXTINF:-1 tvg-id="rdembed-197" group-title="Outros" type="embed",Multishow
 https://v1.rdembed.online/multishow
-#EXTINF:-1 tvg-id="rdembed-156" group-title="Music Box" type="embed",Music Box
+#EXTINF:-1 tvg-id="rdembed-198" group-title="Música e variedades" type="embed",Music Box
 https://v1.rdembed.online/musicbox
-#EXTINF:-1 tvg-id="rdembed-157" group-title="MyTime Movie Network" type="embed",MyTime Movie Network
+#EXTINF:-1 tvg-id="rdembed-199" group-title="Outros" type="embed",MyTime Movie Network
 https://v1.rdembed.online/mytimemovienetwork
-#EXTINF:-1 tvg-id="rdembed-158" group-title="N Sports" type="embed",N Sports
+#EXTINF:-1 tvg-id="rdembed-200" group-title="Esportes" type="embed",N Sports
 https://v1.rdembed.online/nsports
-#EXTINF:-1 tvg-id="rdembed-159" group-title="N Sports 2" type="embed",N Sports 2
+#EXTINF:-1 tvg-id="rdembed-201" group-title="Esportes" type="embed",N Sports 2
 https://v1.rdembed.online/nsports2
-#EXTINF:-1 tvg-id="rdembed-160" group-title="N Sports 3" type="embed",N Sports 3
+#EXTINF:-1 tvg-id="rdembed-202" group-title="Esportes" type="embed",N Sports 3
 https://v1.rdembed.online/nsports3
-#EXTINF:-1 tvg-id="rdembed-161" group-title="NBA League Pass 1" type="embed",NBA League Pass 1
+#EXTINF:-1 tvg-id="rdembed-203" group-title="Esportes" type="embed",NBA League Pass 1
 https://v1.rdembed.online/nbaleaguepass
-#EXTINF:-1 tvg-id="rdembed-162" group-title="NBA League Pass 2" type="embed",NBA League Pass 2
+#EXTINF:-1 tvg-id="rdembed-204" group-title="Esportes" type="embed",NBA League Pass 2
 https://v1.rdembed.online/nbaleaguepass2
-#EXTINF:-1 tvg-id="rdembed-163" group-title="NBA League Pass 3" type="embed",NBA League Pass 3
+#EXTINF:-1 tvg-id="rdembed-205" group-title="Esportes" type="embed",NBA League Pass 3
 https://v1.rdembed.online/nbaleaguepass3
-#EXTINF:-1 tvg-id="rdembed-164" group-title="NBA League Pass 4" type="embed",NBA League Pass 4
+#EXTINF:-1 tvg-id="rdembed-206" group-title="Esportes" type="embed",NBA League Pass 4
 https://v1.rdembed.online/nbaleaguepass4
-#EXTINF:-1 tvg-id="rdembed-165" group-title="NBA League Pass 5" type="embed",NBA League Pass 5
+#EXTINF:-1 tvg-id="rdembed-207" group-title="Esportes" type="embed",NBA League Pass 5
 https://v1.rdembed.online/nbaleaguepass5
-#EXTINF:-1 tvg-id="rdembed-166" group-title="NBA League Pass 6" type="embed",NBA League Pass 6
+#EXTINF:-1 tvg-id="rdembed-208" group-title="Esportes" type="embed",NBA League Pass 6
 https://v1.rdembed.online/nbaleaguepass6
-#EXTINF:-1 tvg-id="rdembed-167" group-title="NBA TV" type="embed",NBA TV
+#EXTINF:-1 tvg-id="rdembed-209" group-title="Esportes" type="embed",NBA TV
 https://v1.rdembed.online/nbatv
-#EXTINF:-1 tvg-id="rdembed-168" group-title="NHL Network" type="embed",NHL Network
+#EXTINF:-1 tvg-id="rdembed-210" group-title="Outros" type="embed",NHL Network
 https://v1.rdembed.online/nhlnetwork
-#EXTINF:-1 tvg-id="rdembed-169" group-title="Nickonline" type="embed",Nickonline
+#EXTINF:-1 tvg-id="rdembed-211" group-title="Infantil e desenhos" type="embed",Nickonline
 https://v1.rdembed.online/nickonline
-#EXTINF:-1 tvg-id="rdembed-170" group-title="Paramount+" type="embed",Paramount+
+#EXTINF:-1 tvg-id="rdembed-212" group-title="Filmes e séries" type="embed",Paramount+
 https://v1.rdembed.online/paramount
-#EXTINF:-1 tvg-id="rdembed-171" group-title="Paramount+ 2" type="embed",Paramount+ 2
+#EXTINF:-1 tvg-id="rdembed-213" group-title="Filmes e séries" type="embed",Paramount+ 2
 https://v1.rdembed.online/paramount2
-#EXTINF:-1 tvg-id="rdembed-172" group-title="Porto Canal (PT)" type="embed",Porto Canal (PT)
+#EXTINF:-1 tvg-id="rdembed-214" group-title="Filmes e séries" type="embed",Paramount+ 3
+https://v1.rdembed.online/paramount3
+#EXTINF:-1 tvg-id="rdembed-215" group-title="Filmes e séries" type="embed",Paramount+ 4
+https://v1.rdembed.online/paramount4
+#EXTINF:-1 tvg-id="rdembed-216" group-title="Adulto" type="embed",PENTHOUSE (XXX)
+https://v1.rdembed.online/penthouse
+#EXTINF:-1 tvg-id="rdembed-217" group-title="Outros" type="embed",Play TV
+https://v1.rdembed.online/playtv
+#EXTINF:-1 tvg-id="rdembed-218" group-title="Adulto" type="embed",PlayBoy TV (XXX)
+https://v1.rdembed.online/playboytv
+#EXTINF:-1 tvg-id="rdembed-219" group-title="Internacionais" type="embed",Porto Canal (PT)
 https://v1.rdembed.online/portocanal
-#EXTINF:-1 tvg-id="rdembed-173" group-title="Premiere 3" type="embed",Premiere 3
+#EXTINF:-1 tvg-id="rdembed-220" group-title="Esportes" type="embed",Premiere 1
+https://v1.rdembed.online/premiere
+#EXTINF:-1 tvg-id="rdembed-221" group-title="Esportes" type="embed",Premiere 2
+https://v1.rdembed.online/premiere-2
+#EXTINF:-1 tvg-id="rdembed-222" group-title="Esportes" type="embed",Premiere 3
 https://v1.rdembed.online/premiere-3
-#EXTINF:-1 tvg-id="rdembed-174" group-title="Premiere 4" type="embed",Premiere 4
+#EXTINF:-1 tvg-id="rdembed-223" group-title="Esportes" type="embed",Premiere 4
 https://v1.rdembed.online/premiere-4
-#EXTINF:-1 tvg-id="rdembed-175" group-title="Premiere 5" type="embed",Premiere 5
+#EXTINF:-1 tvg-id="rdembed-224" group-title="Esportes" type="embed",Premiere 5
 https://v1.rdembed.online/premiere-5
-#EXTINF:-1 tvg-id="rdembed-176" group-title="Premiere 6" type="embed",Premiere 6
+#EXTINF:-1 tvg-id="rdembed-225" group-title="Esportes" type="embed",Premiere 6
 https://v1.rdembed.online/premiere-6
-#EXTINF:-1 tvg-id="rdembed-177" group-title="Premiere 7" type="embed",Premiere 7
+#EXTINF:-1 tvg-id="rdembed-226" group-title="Esportes" type="embed",Premiere 7
 https://v1.rdembed.online/premiere-7
-#EXTINF:-1 tvg-id="rdembed-178" group-title="Premiere 8" type="embed",Premiere 8
+#EXTINF:-1 tvg-id="rdembed-227" group-title="Esportes" type="embed",Premiere 8
 https://v1.rdembed.online/premiere-8
-#EXTINF:-1 tvg-id="rdembed-179" group-title="Prime Box" type="embed",Prime Box
+#EXTINF:-1 tvg-id="rdembed-228" group-title="Outros" type="embed",Prime Box
 https://v1.rdembed.online/primebox
-#EXTINF:-1 tvg-id="rdembed-180" group-title="Prime Video" type="embed",Prime Video
+#EXTINF:-1 tvg-id="rdembed-229" group-title="Outros" type="embed",Prime Video
 https://v1.rdembed.online/primevideo
-#EXTINF:-1 tvg-id="rdembed-181" group-title="Prime Video 2" type="embed",Prime Video 2
+#EXTINF:-1 tvg-id="rdembed-230" group-title="Outros" type="embed",Prime Video 2
 https://v1.rdembed.online/primevideo2
-#EXTINF:-1 tvg-id="rdembed-182" group-title="Prime Video 3" type="embed",Prime Video 3
+#EXTINF:-1 tvg-id="rdembed-231" group-title="Outros" type="embed",Prime Video 3
 https://v1.rdembed.online/primevideo3
-#EXTINF:-1 tvg-id="rdembed-183" group-title="Prime Video 4" type="embed",Prime Video 4
+#EXTINF:-1 tvg-id="rdembed-232" group-title="Outros" type="embed",Prime Video 4
 https://v1.rdembed.online/primevideo4
-#EXTINF:-1 tvg-id="rdembed-184" group-title="Racer (EN)" type="embed",Racer (EN)
+#EXTINF:-1 tvg-id="rdembed-233" group-title="Internacionais" type="embed",Racer (EN)
 https://v1.rdembed.online/racer
-#EXTINF:-1 tvg-id="rdembed-185" group-title="Racer Select (EN)" type="embed",Racer Select (EN)
+#EXTINF:-1 tvg-id="rdembed-234" group-title="Internacionais" type="embed",Racer Select (EN)
 https://v1.rdembed.online/racerselect
-#EXTINF:-1 tvg-id="rdembed-186" group-title="Real Madrid TV" type="embed",Real Madrid TV
+#EXTINF:-1 tvg-id="rdembed-235" group-title="Outros" type="embed",Real Madrid TV
 https://v1.rdembed.online/realmadridtv
-#EXTINF:-1 tvg-id="rdembed-187" group-title="Record MT" type="embed",Record MT
+#EXTINF:-1 tvg-id="rdembed-236" group-title="Canais abertos" type="embed",Record MT
 https://v1.rdembed.online/recordmt
-#EXTINF:-1 tvg-id="rdembed-188" group-title="Record PB" type="embed",Record PB
+#EXTINF:-1 tvg-id="rdembed-237" group-title="Notícias" type="embed",Record News
+https://v1.rdembed.online/recordnews
+#EXTINF:-1 tvg-id="rdembed-238" group-title="Canais abertos" type="embed",Record PB
 https://v1.rdembed.online/recordpb
-#EXTINF:-1 tvg-id="rdembed-189" group-title="Record RN" type="embed",Record RN
+#EXTINF:-1 tvg-id="rdembed-239" group-title="Canais abertos" type="embed",Record RN
 https://v1.rdembed.online/recordrn
-#EXTINF:-1 tvg-id="rdembed-190" group-title="Record RO" type="embed",Record RO
+#EXTINF:-1 tvg-id="rdembed-240" group-title="Canais abertos" type="embed",Record RO
 https://v1.rdembed.online/recordro
-#EXTINF:-1 tvg-id="rdembed-191" group-title="Record SP" type="embed",Record SP
+#EXTINF:-1 tvg-id="rdembed-241" group-title="Canais abertos" type="embed",Record SP
 https://v1.rdembed.online/recordsp
-#EXTINF:-1 tvg-id="rdembed-192" group-title="Rede Brasil" type="embed",Rede Brasil
+#EXTINF:-1 tvg-id="rdembed-242" group-title="Outros" type="embed",Red Bull TV
+https://v1.rdembed.online/redbulltv
+#EXTINF:-1 tvg-id="rdembed-243" group-title="Outros" type="embed",Rede Brasil
 https://v1.rdembed.online/redebrasil
-#EXTINF:-1 tvg-id="rdembed-193" group-title="Rede Gospel" type="embed",Rede Gospel
+#EXTINF:-1 tvg-id="rdembed-244" group-title="Gospel" type="embed",Rede Gospel
 https://v1.rdembed.online/redegospel
-#EXTINF:-1 tvg-id="rdembed-194" group-title="Rede Minas" type="embed",Rede Minas
+#EXTINF:-1 tvg-id="rdembed-245" group-title="Outros" type="embed",Rede Minas
 https://v1.rdembed.online/redeminas
-#EXTINF:-1 tvg-id="rdembed-195" group-title="Rede Super" type="embed",Rede Super
+#EXTINF:-1 tvg-id="rdembed-246" group-title="Outros" type="embed",Rede Super
 https://v1.rdembed.online/redesuper
-#EXTINF:-1 tvg-id="rdembed-196" group-title="Rede Século 21" type="embed",Rede Século 21
+#EXTINF:-1 tvg-id="rdembed-247" group-title="Outros" type="embed",Rede Século 21
 https://v1.rdembed.online/redeseculo21
-#EXTINF:-1 tvg-id="rdembed-197" group-title="Rede Vida" type="embed",Rede Vida
+#EXTINF:-1 tvg-id="rdembed-248" group-title="Gospel" type="embed",Rede Vida
 https://v1.rdembed.online/redevida
-#EXTINF:-1 tvg-id="rdembed-198" group-title="RedeTV" type="embed",RedeTV
+#EXTINF:-1 tvg-id="rdembed-249" group-title="Outros" type="embed",RedeTV
 https://v1.rdembed.online/redetv
-#EXTINF:-1 tvg-id="rdembed-199" group-title="Retrô Cartoon" type="embed",Retrô Cartoon
+#EXTINF:-1 tvg-id="rdembed-250" group-title="Infantil e desenhos" type="embed",Retrô Cartoon
 https://v1.rdembed.online/retrocartoon
-#EXTINF:-1 tvg-id="rdembed-200" group-title="RunTime" type="embed",RunTime
+#EXTINF:-1 tvg-id="rdembed-251" group-title="Outros" type="embed",RunTime
 https://v1.rdembed.online/runtime
-#EXTINF:-1 tvg-id="rdembed-201" group-title="SBT" type="embed",SBT
+#EXTINF:-1 tvg-id="rdembed-252" group-title="Canais abertos" type="embed",SBT
 https://v1.rdembed.online/sbt
-#EXTINF:-1 tvg-id="rdembed-202" group-title="SBT Kids" type="embed",SBT Kids
+#EXTINF:-1 tvg-id="rdembed-253" group-title="Infantil e desenhos" type="embed",SBT Kids
 https://v1.rdembed.online/sbtkids
-#EXTINF:-1 tvg-id="rdembed-203" group-title="SBT Novelas" type="embed",SBT Novelas
+#EXTINF:-1 tvg-id="rdembed-254" group-title="Notícias" type="embed",SBT News
+https://v1.rdembed.online/sbtnews
+#EXTINF:-1 tvg-id="rdembed-255" group-title="Canais abertos" type="embed",SBT Novelas
 https://v1.rdembed.online/sbtnovelas
-#EXTINF:-1 tvg-id="rdembed-204" group-title="SBT PI" type="embed",SBT PI
+#EXTINF:-1 tvg-id="rdembed-256" group-title="Canais abertos" type="embed",SBT PI
 https://v1.rdembed.online/sbtpi
-#EXTINF:-1 tvg-id="rdembed-205" group-title="SBT Raiz" type="embed",SBT Raiz
+#EXTINF:-1 tvg-id="rdembed-257" group-title="Canais abertos" type="embed",SBT Raiz
 https://v1.rdembed.online/sbtraiz
-#EXTINF:-1 tvg-id="rdembed-206" group-title="Sony" type="embed",Sony
+#EXTINF:-1 tvg-id="rdembed-258" group-title="Outros" type="embed",SescTV
+https://v1.rdembed.online/sesctv
+#EXTINF:-1 tvg-id="rdembed-259" group-title="Adulto" type="embed",Sexprive (XXX)
+https://v1.rdembed.online/sexprive
+#EXTINF:-1 tvg-id="rdembed-260" group-title="Adulto" type="embed",sextreme (XXX)
+https://v1.rdembed.online/sextreme
+#EXTINF:-1 tvg-id="rdembed-261" group-title="Adulto" type="embed",Sexy Hot (XXX)
+https://v1.rdembed.online/sexyhot
+#EXTINF:-1 tvg-id="rdembed-262" group-title="Filmes e séries" type="embed",Sony
 https://v1.rdembed.online/sony
-#EXTINF:-1 tvg-id="rdembed-207" group-title="Sony Movies" type="embed",Sony Movies
+#EXTINF:-1 tvg-id="rdembed-263" group-title="Filmes e séries" type="embed",Sony Movies
 https://v1.rdembed.online/sonymovies
-#EXTINF:-1 tvg-id="rdembed-208" group-title="Sony One" type="embed",Sony One
+#EXTINF:-1 tvg-id="rdembed-264" group-title="Filmes e séries" type="embed",Sony One
 https://v1.rdembed.online/sonyone
-#EXTINF:-1 tvg-id="rdembed-209" group-title="Space" type="embed",Space
+#EXTINF:-1 tvg-id="rdembed-265" group-title="Filmes e séries" type="embed",Space
 https://v1.rdembed.online/space
-#EXTINF:-1 tvg-id="rdembed-210" group-title="Spark Tv Luz e Amor" type="embed",Spark Tv Luz e Amor
+#EXTINF:-1 tvg-id="rdembed-266" group-title="Outros" type="embed",Spark Tv Luz e Amor
 https://v1.rdembed.online/spark-tv-luz-e-amor
-#EXTINF:-1 tvg-id="rdembed-211" group-title="Sport TV +" type="embed",Sport TV +
+#EXTINF:-1 tvg-id="rdembed-267" group-title="Esportes" type="embed",Sport TV +
 https://v1.rdembed.online/sporttvplus
-#EXTINF:-1 tvg-id="rdembed-212" group-title="Sport TV 1 (PT)" type="embed",Sport TV 1 (PT)
+#EXTINF:-1 tvg-id="rdembed-268" group-title="Esportes" type="embed",Sport TV 1 (PT)
 https://v1.rdembed.online/sporttv
-#EXTINF:-1 tvg-id="rdembed-213" group-title="Sport TV 2 (PT)" type="embed",Sport TV 2 (PT)
+#EXTINF:-1 tvg-id="rdembed-269" group-title="Esportes" type="embed",Sport TV 2 (PT)
 https://v1.rdembed.online/sporttv2
-#EXTINF:-1 tvg-id="rdembed-214" group-title="Sport TV 3 (PT)" type="embed",Sport TV 3 (PT)
+#EXTINF:-1 tvg-id="rdembed-270" group-title="Esportes" type="embed",Sport TV 3 (PT)
 https://v1.rdembed.online/sporttv3
-#EXTINF:-1 tvg-id="rdembed-215" group-title="Sport TV 4 (PT)" type="embed",Sport TV 4 (PT)
+#EXTINF:-1 tvg-id="rdembed-271" group-title="Esportes" type="embed",Sport TV 4 (PT)
 https://v1.rdembed.online/sporttv4
-#EXTINF:-1 tvg-id="rdembed-216" group-title="Sport TV 5 (PT)" type="embed",Sport TV 5 (PT)
+#EXTINF:-1 tvg-id="rdembed-272" group-title="Esportes" type="embed",Sport TV 5 (PT)
 https://v1.rdembed.online/sporttv5
-#EXTINF:-1 tvg-id="rdembed-217" group-title="Sport TV 6 (PT)" type="embed",Sport TV 6 (PT)
+#EXTINF:-1 tvg-id="rdembed-273" group-title="Esportes" type="embed",Sport TV 6 (PT)
 https://v1.rdembed.online/sporttv6
-#EXTINF:-1 tvg-id="rdembed-218" group-title="Sportitalia (IT)" type="embed",Sportitalia (IT)
+#EXTINF:-1 tvg-id="rdembed-274" group-title="Esportes" type="embed",Sportitalia (IT)
 https://v1.rdembed.online/sportitalia
-#EXTINF:-1 tvg-id="rdembed-219" group-title="SporTV" type="embed",SporTV
+#EXTINF:-1 tvg-id="rdembed-275" group-title="Esportes" type="embed",SporTV
 https://v1.rdembed.online/sportv
-#EXTINF:-1 tvg-id="rdembed-220" group-title="SporTV 2" type="embed",SporTV 2
+#EXTINF:-1 tvg-id="rdembed-276" group-title="Esportes" type="embed",SporTV 2
 https://v1.rdembed.online/sportv2
-#EXTINF:-1 tvg-id="rdembed-221" group-title="SporTV 3" type="embed",SporTV 3
+#EXTINF:-1 tvg-id="rdembed-277" group-title="Esportes" type="embed",SporTV 3
 https://v1.rdembed.online/sportv3
-#EXTINF:-1 tvg-id="rdembed-222" group-title="SporTV 4" type="embed",SporTV 4
+#EXTINF:-1 tvg-id="rdembed-278" group-title="Esportes" type="embed",SporTV 4
 https://v1.rdembed.online/sportv4
-#EXTINF:-1 tvg-id="rdembed-223" group-title="SportyNet" type="embed",SportyNet
+#EXTINF:-1 tvg-id="rdembed-279" group-title="Esportes" type="embed",SportyNet
 https://v1.rdembed.online/sportynet
-#EXTINF:-1 tvg-id="rdembed-224" group-title="SportyNet 2" type="embed",SportyNet 2
+#EXTINF:-1 tvg-id="rdembed-280" group-title="Esportes" type="embed",SportyNet 2
 https://v1.rdembed.online/sportynet2
-#EXTINF:-1 tvg-id="rdembed-225" group-title="SportyNet 3" type="embed",SportyNet 3
+#EXTINF:-1 tvg-id="rdembed-281" group-title="Esportes" type="embed",SportyNet 3
 https://v1.rdembed.online/sportynet3
-#EXTINF:-1 tvg-id="rdembed-226" group-title="Studio Universal" type="embed",Studio Universal
+#EXTINF:-1 tvg-id="rdembed-282" group-title="Filmes e séries" type="embed",Studio Universal
 https://v1.rdembed.online/studiouniversal
-#EXTINF:-1 tvg-id="rdembed-227" group-title="Surf Now TV (EN)" type="embed",Surf Now TV (EN)
+#EXTINF:-1 tvg-id="rdembed-283" group-title="Internacionais" type="embed",Surf Now TV (EN)
 https://v1.rdembed.online/surftvnow
-#EXTINF:-1 tvg-id="rdembed-228" group-title="TCM" type="embed",TCM
+#EXTINF:-1 tvg-id="rdembed-284" group-title="Filmes e séries" type="embed",Séries Classic
+https://v1.rdembed.online/seriesclassic
+#EXTINF:-1 tvg-id="rdembed-285" group-title="Outros" type="embed",TCM
 https://v1.rdembed.online/tcm
-#EXTINF:-1 tvg-id="rdembed-229" group-title="Telecine Action" type="embed",Telecine Action
+#EXTINF:-1 tvg-id="rdembed-286" group-title="Filmes e séries" type="embed",Telecine Action
 https://v1.rdembed.online/telecineaction
-#EXTINF:-1 tvg-id="rdembed-230" group-title="Telecine Cult" type="embed",Telecine Cult
+#EXTINF:-1 tvg-id="rdembed-287" group-title="Filmes e séries" type="embed",Telecine Cult
 https://v1.rdembed.online/telecinecult
-#EXTINF:-1 tvg-id="rdembed-231" group-title="Telecine Fun" type="embed",Telecine Fun
+#EXTINF:-1 tvg-id="rdembed-288" group-title="Filmes e séries" type="embed",Telecine Fun
 https://v1.rdembed.online/telecinefun
-#EXTINF:-1 tvg-id="rdembed-232" group-title="Tennis Channel" type="embed",Tennis Channel
+#EXTINF:-1 tvg-id="rdembed-289" group-title="Filmes e séries" type="embed",Telecine Pipoca
+https://v1.rdembed.online/telecinepipoca
+#EXTINF:-1 tvg-id="rdembed-290" group-title="Filmes e séries" type="embed",Telecine Premium
+https://v1.rdembed.online/telecinepremium
+#EXTINF:-1 tvg-id="rdembed-291" group-title="Filmes e séries" type="embed",Telecine Touch
+https://v1.rdembed.online/telecinetouch
+#EXTINF:-1 tvg-id="rdembed-292" group-title="Outros" type="embed",Tennis Channel
 https://v1.rdembed.online/tennischannel
-#EXTINF:-1 tvg-id="rdembed-233" group-title="Terraviva" type="embed",Terraviva
+#EXTINF:-1 tvg-id="rdembed-293" group-title="Outros" type="embed",Terraviva
 https://v1.rdembed.online/terraviva
-#EXTINF:-1 tvg-id="rdembed-234" group-title="Toon Goggles" type="embed",Toon Goggles
+#EXTINF:-1 tvg-id="rdembed-294" group-title="Outros" type="embed",TLC
+https://v1.rdembed.online/tlc
+#EXTINF:-1 tvg-id="rdembed-295" group-title="Filmes e séries" type="embed",TNT
+https://v1.rdembed.online/tnt
+#EXTINF:-1 tvg-id="rdembed-296" group-title="Filmes e séries" type="embed",TNT Novelas
+https://v1.rdembed.online/tntnovelas
+#EXTINF:-1 tvg-id="rdembed-297" group-title="Filmes e séries" type="embed",TNT Series
+https://v1.rdembed.online/tntseries
+#EXTINF:-1 tvg-id="rdembed-298" group-title="Infantil e desenhos" type="embed",Toon Goggles
 https://v1.rdembed.online/toon-goggles
-#EXTINF:-1 tvg-id="rdembed-235" group-title="Tooncast" type="embed",Tooncast
+#EXTINF:-1 tvg-id="rdembed-299" group-title="Infantil e desenhos" type="embed",Tooncast
 https://v1.rdembed.online/tooncast
-#EXTINF:-1 tvg-id="rdembed-236" group-title="Travel Box" type="embed",Travel Box
+#EXTINF:-1 tvg-id="rdembed-300" group-title="Música e variedades" type="embed",Trace Brasil
+https://v1.rdembed.online/tracebrasil
+#EXTINF:-1 tvg-id="rdembed-301" group-title="Outros" type="embed",Travel Box
 https://v1.rdembed.online/travelbox
-#EXTINF:-1 tvg-id="rdembed-237" group-title="TV Alego" type="embed",TV Alego
+#EXTINF:-1 tvg-id="rdembed-302" group-title="Outros" type="embed",TV Alego
 https://v1.rdembed.online/tvalego
-#EXTINF:-1 tvg-id="rdembed-238" group-title="TV ALMG" type="embed",TV ALMG
+#EXTINF:-1 tvg-id="rdembed-303" group-title="Outros" type="embed",TV ALMG
 https://v1.rdembed.online/tvalmg
-#EXTINF:-1 tvg-id="rdembed-239" group-title="TV Brasil" type="embed",TV Brasil
+#EXTINF:-1 tvg-id="rdembed-304" group-title="Gospel" type="embed",TV Aparecida
+https://v1.rdembed.online/tvaparecida
+#EXTINF:-1 tvg-id="rdembed-305" group-title="Canais abertos" type="embed",TV Brasil
 https://v1.rdembed.online/tvbrasil
-#EXTINF:-1 tvg-id="rdembed-240" group-title="TV Clássicos" type="embed",TV Clássicos
+#EXTINF:-1 tvg-id="rdembed-306" group-title="Outros" type="embed",TV Clássicos
 https://v1.rdembed.online/tv-classicos
-#EXTINF:-1 tvg-id="rdembed-241" group-title="TV Câmara" type="embed",TV Câmara
+#EXTINF:-1 tvg-id="rdembed-307" group-title="Canais abertos" type="embed",TV Cultura
+https://v1.rdembed.online/tvcultura
+#EXTINF:-1 tvg-id="rdembed-308" group-title="Outros" type="embed",TV Câmara
 https://v1.rdembed.online/tvcamara
-#EXTINF:-1 tvg-id="rdembed-242" group-title="TV KIDMAIS" type="embed",TV KIDMAIS
+#EXTINF:-1 tvg-id="rdembed-309" group-title="Outros" type="embed",TV Escola
+https://v1.rdembed.online/tvescola
+#EXTINF:-1 tvg-id="rdembed-310" group-title="Gospel" type="embed",TV Evangelizar
+https://v1.rdembed.online/tvevangelizar
+#EXTINF:-1 tvg-id="rdembed-311" group-title="Outros" type="embed",TV KIDMAIS
 https://v1.rdembed.online/tvkidmais
-#EXTINF:-1 tvg-id="rdembed-243" group-title="TyC Sports (ES)" type="embed",TyC Sports (ES)
+#EXTINF:-1 tvg-id="rdembed-312" group-title="Gospel" type="embed",TV Maanaim
+https://v1.rdembed.online/tvmaanaim
+#EXTINF:-1 tvg-id="rdembed-313" group-title="Gospel" type="embed",TV Novo Tempo
+https://v1.rdembed.online/tvnovotempo
+#EXTINF:-1 tvg-id="rdembed-314" group-title="Gospel" type="embed",TV Pai Eterno
+https://v1.rdembed.online/tvpaieterno
+#EXTINF:-1 tvg-id="rdembed-315" group-title="Outros" type="embed",TV Rá Tim Bum
+https://v1.rdembed.online/tvratimbum
+#EXTINF:-1 tvg-id="rdembed-316" group-title="Esportes" type="embed",TyC Sports (ES)
 https://v1.rdembed.online/tycsports
-#EXTINF:-1 tvg-id="rdembed-244" group-title="UFC Fight Pass" type="embed",UFC Fight Pass
+#EXTINF:-1 tvg-id="rdembed-317" group-title="Esportes" type="embed",UFC Fight Pass
 https://v1.rdembed.online/ufcfightpass
-#EXTINF:-1 tvg-id="rdembed-245" group-title="Win Sports" type="embed",Win Sports
+#EXTINF:-1 tvg-id="rdembed-318" group-title="Esportes" type="embed",Universal Premiere
+https://v1.rdembed.online/universalpremiere
+#EXTINF:-1 tvg-id="rdembed-319" group-title="Filmes e séries" type="embed",Universal Reality
+https://v1.rdembed.online/universalreality
+#EXTINF:-1 tvg-id="rdembed-320" group-title="Filmes e séries" type="embed",Universal TV
+https://v1.rdembed.online/universaltv
+#EXTINF:-1 tvg-id="rdembed-321" group-title="Outros" type="embed",USA
+https://v1.rdembed.online/usa
+#EXTINF:-1 tvg-id="rdembed-322" group-title="Adulto" type="embed",Venus (XXX)
+https://v1.rdembed.online/venus
+#EXTINF:-1 tvg-id="rdembed-323" group-title="Filmes e séries" type="embed",Warner
+https://v1.rdembed.online/warner
+#EXTINF:-1 tvg-id="rdembed-324" group-title="Esportes" type="embed",Win Sports
 https://v1.rdembed.online/winsports
-#EXTINF:-1 tvg-id="rdembed-246" group-title="XSports" type="embed",XSports
+#EXTINF:-1 tvg-id="rdembed-325" group-title="Música e variedades" type="embed",Woohoo
+https://v1.rdembed.online/woohoo
+#EXTINF:-1 tvg-id="rdembed-326" group-title="Esportes" type="embed",XSports
 https://v1.rdembed.online/xsports
+#EXTINF:-1 tvg-id="rdembed-327" group-title="Outros" type="embed",XTREME TV
+https://v1.rdembed.online/xtremetv

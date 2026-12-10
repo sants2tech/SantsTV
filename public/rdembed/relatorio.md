@@ -1,12 +1,12 @@
 # Relatório de extração — Rei dos Embeds
 
-- Gerado em: 2026-12-10T19:38:53.756920+00:00
+- Gerado em: 2026-12-10T19:44:53.859224+00:00
 - Páginas visitadas: 371
-- Registros catalogados: 246
+- Registros catalogados: 327
 - Links diretos identificados: 0
-- Links de incorporação (embed): 246
-- Categorias: 246
-- Erros de acesso: 81
+- Links de incorporação (embed): 327
+- Categorias: 12
+- Erros de acesso: 0
 
 ## Limitações
 - O extrator coleta apenas links publicamente expostos nas páginas consultadas.
@@ -15,84 +15,4 @@
 - xtream-catalog.json é um catálogo de importação, não um servidor Xtream Codes.
 
 ## Erros
-- https://v1.rdembed.online/miamitvmodels: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/miamitvmodels
-- https://v1.rdembed.online/penthouse: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/penthouse
-- https://v1.rdembed.online/playboytv: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/playboytv
-- https://v1.rdembed.online/sexprive: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/sexprive
-- https://v1.rdembed.online/sextreme: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/sextreme
-- https://v1.rdembed.online/sexyhot: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/sexyhot
-- https://v1.rdembed.online/venus: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/venus
-- https://v1.rdembed.online/geekdot: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/geekdot
-- https://v1.rdembed.online/loading: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/loading
-- https://v1.rdembed.online/playtv: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/playtv
-- https://v1.rdembed.online/canalbrasil: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/canalbrasil
-- https://v1.rdembed.online/canalgov: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/canalgov
-- https://v1.rdembed.online/canalrural: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/canalrural
-- https://v1.rdembed.online/cancao-nova: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/cancao-nova
-- https://v1.rdembed.online/cultura-brasil: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/cultura-brasil
-- https://v1.rdembed.online/gazeta: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/gazeta
-- https://v1.rdembed.online/globoal: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/globoal
-- https://v1.rdembed.online/globoam: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/globoam
-- https://v1.rdembed.online/filmarts: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/filmarts
-- https://v1.rdembed.online/hgtv: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/hgtv
-- https://v1.rdembed.online/history: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/history
-- https://v1.rdembed.online/history2: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/history2
-- https://v1.rdembed.online/redbulltv: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/redbulltv
-- https://v1.rdembed.online/sesctv: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/sesctv
-- https://v1.rdembed.online/tracebrasil: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/tracebrasil
-- https://v1.rdembed.online/tvescola: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/tvescola
-- https://v1.rdembed.online/woohoo: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/woohoo
-- https://v1.rdembed.online/canalgoat: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/canalgoat
-- https://v1.rdembed.online/canalgoat2: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/canalgoat2
-- https://v1.rdembed.online/canalgoat3: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/canalgoat3
-- https://v1.rdembed.online/canaluol: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/canaluol
-- https://v1.rdembed.online/cazetv: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/cazetv
-- https://v1.rdembed.online/cazetv2: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/cazetv2
-- https://v1.rdembed.online/cazetv3: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/cazetv3
-- https://v1.rdembed.online/cazetv4: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/cazetv4
-- https://v1.rdembed.online/cazetv5: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/cazetv5
-- https://v1.rdembed.online/combate: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/combate
-- https://v1.rdembed.online/dazn: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/dazn
-- https://v1.rdembed.online/dazn2: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/dazn2
-- https://v1.rdembed.online/telecinepipoca: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/telecinepipoca
-- https://v1.rdembed.online/telecinepremium: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/telecinepremium
-- https://v1.rdembed.online/telecinetouch: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/telecinetouch
-- https://v1.rdembed.online/tnt: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/tnt
-- https://v1.rdembed.online/universalpremiere: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/universalpremiere
-- https://v1.rdembed.online/universaltv: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/universaltv
-- https://v1.rdembed.online/usa: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/usa
-- https://v1.rdembed.online/warner: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/warner
-- https://v1.rdembed.online/globonews: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/globonews
-- https://v1.rdembed.online/globoplaynovelas: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/globoplaynovelas
-- https://v1.rdembed.online/tvaparecida: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/tvaparecida
-- https://v1.rdembed.online/tvevangelizar: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/tvevangelizar
-- https://v1.rdembed.online/tvmaanaim: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/tvmaanaim
-- https://v1.rdembed.online/tvnovotempo: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/tvnovotempo
-- https://v1.rdembed.online/tvpaieterno: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/tvpaieterno
-- https://v1.rdembed.online/miamitvkids: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/miamitvkids
-- https://v1.rdembed.online/tvcultura: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/tvcultura
-- https://v1.rdembed.online/tvratimbum: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/tvratimbum
-- https://v1.rdembed.online/jovempannews: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/jovempannews
-- https://v1.rdembed.online/recordnews: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/recordnews
-- https://v1.rdembed.online/sbtnews: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/sbtnews
-- https://v1.rdembed.online/mtv: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/mtv
-- https://v1.rdembed.online/tlc: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/tlc
-- https://v1.rdembed.online/universalreality: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/universalreality
-- https://v1.rdembed.online/seriesclassic: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/seriesclassic
-- https://v1.rdembed.online/tntnovelas: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/tntnovelas
-- https://v1.rdembed.online/tntseries: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/tntseries
-- https://v1.rdembed.online/xtremetv: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/xtremetv
-- https://v1.rdembed.online/canale: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/canale
-- https://v1.rdembed.online/canaloff: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/canaloff
-- https://v1.rdembed.online/combrasiltv: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/combrasiltv
-- https://v1.rdembed.online/cultura-fm: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/cultura-fm
-- https://v1.rdembed.online/discoveryturbo: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/discoveryturbo
-- https://v1.rdembed.online/fashiontv: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/fashiontv
-- https://v1.rdembed.online/fishtv: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/fishtv
-- https://v1.rdembed.online/foodnetwork: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/foodnetwork
-- https://v1.rdembed.online/fueltv: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/fueltv
-- https://v1.rdembed.online/futura: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/futura
-- https://v1.rdembed.online/paramount3: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/paramount3
-- https://v1.rdembed.online/paramount4: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/paramount4
-- https://v1.rdembed.online/premiere: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/premiere
-- https://v1.rdembed.online/premiere-2: HTTPError: 429 Client Error: Too Many Requests for url: https://v1.rdembed.online/premiere-2
+- Nenhum erro registrado.
