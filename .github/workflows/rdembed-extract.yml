@@ -51,7 +51,15 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nenhuma alteração no catálogo."
           else
-            git commit -m "chore: atualizar catálogo Rei dos Embeds"
-            git pull --rebase origin main
-            git push
+            mkdir -p /tmp/rdembed-output
+            cp -a public/rdembed/. /tmp/rdembed-output/
+            git fetch origin main
+            git reset --hard origin/main
+            mkdir -p public/rdembed
+            cp -a /tmp/rdembed-output/. public/rdembed/
+            git add public/rdembed
+            if ! git diff --cached --quiet; then
+              git commit -m "chore: atualizar catálogo Rei dos Embeds"
+              git push
+            fi
           fi
