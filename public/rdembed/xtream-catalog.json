@@ -1,793 +1,829 @@
 {
-  "generated_at": "2026-12-10T19:33:18.404885+00:00",
+  "generated_at": "2026-12-10T19:35:51.491506+00:00",
   "source": "https://v1.rdembed.online/",
   "categories": [
     {
       "category_id": 1,
-      "category_name": "AG TV",
+      "category_name": "A Fazenda",
       "parent_id": 0
     },
     {
       "category_id": 2,
-      "category_name": "Agro Canal",
+      "category_name": "A Fazenda 2",
       "parent_id": 0
     },
     {
       "category_id": 3,
-      "category_name": "Apple TV",
+      "category_name": "A Fazenda 3",
       "parent_id": 0
     },
     {
       "category_id": 4,
-      "category_name": "Apple TV 2",
+      "category_name": "A Fazenda 4",
       "parent_id": 0
     },
     {
       "category_id": 5,
-      "category_name": "Apple TV 3",
+      "category_name": "A Fazenda 5",
       "parent_id": 0
     },
     {
       "category_id": 6,
-      "category_name": "Apple TV 4",
+      "category_name": "A Fazenda 6",
       "parent_id": 0
     },
     {
       "category_id": 7,
-      "category_name": "Apple TV 5",
+      "category_name": "A Fazenda 7",
       "parent_id": 0
     },
     {
       "category_id": 8,
-      "category_name": "Apple TV 6",
+      "category_name": "A&E",
       "parent_id": 0
     },
     {
       "category_id": 9,
-      "category_name": "Canal 11 (PT)",
+      "category_name": "AG TV",
       "parent_id": 0
     },
     {
       "category_id": 10,
+      "category_name": "AXN",
+      "parent_id": 0
+    },
+    {
+      "category_id": 11,
+      "category_name": "Adult Swim",
+      "parent_id": 0
+    },
+    {
+      "category_id": 12,
+      "category_name": "Agro Canal",
+      "parent_id": 0
+    },
+    {
+      "category_id": 13,
+      "category_name": "Agro Mais",
+      "parent_id": 0
+    },
+    {
+      "category_id": 14,
+      "category_name": "Amazon Sat",
+      "parent_id": 0
+    },
+    {
+      "category_id": 15,
+      "category_name": "Animal Planet",
+      "parent_id": 0
+    },
+    {
+      "category_id": 16,
+      "category_name": "Apple TV",
+      "parent_id": 0
+    },
+    {
+      "category_id": 17,
+      "category_name": "Apple TV 2",
+      "parent_id": 0
+    },
+    {
+      "category_id": 18,
+      "category_name": "Apple TV 3",
+      "parent_id": 0
+    },
+    {
+      "category_id": 19,
+      "category_name": "Apple TV 4",
+      "parent_id": 0
+    },
+    {
+      "category_id": 20,
+      "category_name": "Apple TV 5",
+      "parent_id": 0
+    },
+    {
+      "category_id": 21,
+      "category_name": "Apple TV 6",
+      "parent_id": 0
+    },
+    {
+      "category_id": 22,
+      "category_name": "Argentina News (ES)",
+      "parent_id": 0
+    },
+    {
+      "category_id": 23,
+      "category_name": "Arte1",
+      "parent_id": 0
+    },
+    {
+      "category_id": 24,
+      "category_name": "Assim é Portugal (PT)",
+      "parent_id": 0
+    },
+    {
+      "category_id": 25,
+      "category_name": "Band BA",
+      "parent_id": 0
+    },
+    {
+      "category_id": 26,
+      "category_name": "Band MG",
+      "parent_id": 0
+    },
+    {
+      "category_id": 27,
+      "category_name": "Band News",
+      "parent_id": 0
+    },
+    {
+      "category_id": 28,
+      "category_name": "Band PA",
+      "parent_id": 0
+    },
+    {
+      "category_id": 29,
+      "category_name": "Band PB",
+      "parent_id": 0
+    },
+    {
+      "category_id": 30,
+      "category_name": "Band PE",
+      "parent_id": 0
+    },
+    {
+      "category_id": 31,
+      "category_name": "Band SP",
+      "parent_id": 0
+    },
+    {
+      "category_id": 32,
+      "category_name": "Band Sports",
+      "parent_id": 0
+    },
+    {
+      "category_id": 33,
+      "category_name": "Bis",
+      "parent_id": 0
+    },
+    {
+      "category_id": 34,
+      "category_name": "Bloomberg",
+      "parent_id": 0
+    },
+    {
+      "category_id": 35,
+      "category_name": "Canal 11 (PT)",
+      "parent_id": 0
+    },
+    {
+      "category_id": 36,
       "category_name": "Rei dos Embeds",
+      "parent_id": 0
+    },
+    {
+      "category_id": 37,
+      "category_name": "amc",
       "parent_id": 0
     }
   ],
   "channels": [
     {
       "num": 1,
-      "name": "AG TV",
+      "name": "A Fazenda",
       "stream_type": "embed",
       "stream_id": 1,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
-      "direct_source": "https://v1.rdembed.online/__play/agtv?pt=eyJqdGkiOiJydHJ6NGNybHdhYnNwZTl0NmZ3czJieWgiLCJleHAiOjE3OTY5MzE3OTUsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWd0diIsInB0aCI6Ii9hZ3R2Iiwicm5kIjoiSmVxWElCMzg4NTVvIn0.5aa7bb63d7fbe374927cc5cea28eed7e03275d96a3e95e305738a47375f41d4a&pc=eyJ0b2siOiJjNGE1NjA0YjU5NTZlMmFiNTZlYzNhMWRiODk0NjU2ZTk4NzE2NDNkMTBhYmEwMDY2NmIxNDgyOTNiYmI4ZWI5Iiwic2xnIjoiYWd0diIsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwiZXhwIjoxNzk2OTMxNzk1fQ.485f78259bb8ac0e22d5d8e0e814642e447712e290ac976144010d6c81a44e08&ib=QvXdd0ejhjfYc2xpCsbfXGY35J4la7bxFsMk0VdnjXkbZ747zp9iDgwYtkDHvssfqsbs8znTny7",
-      "source_page": "https://v1.rdembed.online/agtv"
+      "direct_source": "https://v1.rdembed.online/__play/afazenda?pt=eyJqdGkiOiJudHloNTlxYmY5dHAzdWh4eWtrZXJ6aHkiLCJleHAiOjE3OTY5MzE5MzksImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWZhemVuZGEiLCJwdGgiOiIvYWZhemVuZGEiLCJybmQiOiJRMG9LclFyZEhLZlkifQ.9d9054437599302391a7e81ba32dc17797fa12bb5e5bc00360587224d20baa23&pc=eyJ0b2siOiI5OWIzNGFkYTE4MGI0YjU5NTdjNmE2YzYzYzQwMzc2ZGQ0MDM5NDA4MGY1M2YzZDk4ZjQ5YzkyZGI4N2UyZmFmIiwic2xnIjoiYWZhemVuZGEiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTkzOX0.37bbfd66365f15cfbb966af15dee3cdd63faaf607425520fc2267d53e863f920&ib=X0ZqximZkN3MTvZeV4tnEuPytjmU6hLvm13YNH2hu0mkLTPJnqFzIPvwnnz5tvlOu01jJ672B8dXik",
+      "source_page": "https://v1.rdembed.online/afazenda"
     },
     {
       "num": 2,
-      "name": "Agro Canal",
+      "name": "A Fazenda 2",
       "stream_type": "embed",
       "stream_id": 2,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://v1.rdembed.online/__play/agrocanal?pt=eyJqdGkiOiJsbmowaGQ3aGFyYWVteGh2cHJxdWszczgiLCJleHAiOjE3OTY5MzE3OTQsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWdyb2NhbmFsIiwicHRoIjoiL2Fncm9jYW5hbCIsInJuZCI6IlJCblR4UzF0d3VYaCJ9.3abb67605bd9d623b53d26863e0bd632c1ba3633f29ae124f88f3dc8e6eadf33&pc=eyJ0b2siOiI2Y2I3NjEwNjhlNzFjY2YyYWM0MDEwYzA3MDg3N2FhMDVhODg3OTNlMDM4NDcwNDQ2OWIwZGYwNWNjNmY1MGVmIiwic2xnIjoiYWdyb2NhbmFsIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE3OTR9.3270205d6b763769bae9016901035965f4385dd935cfcc5cab6ab09149082e67&ib=Z5GySDGXHdpArlcrFSBqxKHlG3fBFsNpEF33OQbgT4xNApGIpgGmGIOdfj6CeYTql8Y6OTzHI60ndE",
-      "source_page": "https://v1.rdembed.online/agrocanal"
+      "direct_source": "https://v1.rdembed.online/__play/afazenda2?pt=eyJqdGkiOiJwdndxaWpxcjNlemRzMGZicGlrZjJkbHYiLCJleHAiOjE3OTY5MzE5MzksImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWZhemVuZGEyIiwicHRoIjoiL2FmYXplbmRhMiIsInJuZCI6InZpMjBUSzE5UTN1VSJ9.f51084d453ae369e9063c45d43d83aecbe8c7ac75c6161aaed59e8bcc765be4c&pc=eyJ0b2siOiIxNWMzNGZlNzliNjM3NzhiN2RmYzFhNGI1Y2Q1MmMxZjFlZDIzM2U1MjZjYjkxN2FhOWJiZTNiYzljMWNlZjRlIiwic2xnIjoiYWZhemVuZGEyIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5Mzl9.5fb951f8147395048db5ebe4419f89c41f0ca528e95474ce320de5c34c9619fe&ib=CJ9e3PtokHx5484Pl8zgdckmCSsjBqenTIezwq3t3ovu2fPLXWzAeaRUCiVdG5aK4E09U02UteeboOMtQ9Nh2xXt",
+      "source_page": "https://v1.rdembed.online/afazenda2"
     },
     {
       "num": 3,
-      "name": "Apple TV",
+      "name": "A Fazenda 3",
       "stream_type": "embed",
       "stream_id": 3,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 3,
-      "direct_source": "https://v1.rdembed.online/__play/appletv?pt=eyJqdGkiOiJhNDdyZmxuYWZza3B2ZGkycG55aG41dGIiLCJleHAiOjE3OTY5MzE3OTUsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0diIsInB0aCI6Ii9hcHBsZXR2Iiwicm5kIjoiUGl6YVlrZlkyMnhpIn0.6d606d01633855b9190c8a1b05e81b09eee764103dd59480a9e8c4b550774f0e&pc=eyJ0b2siOiJkNDUwNmU2YzM0Y2FjNTE4MGQ5NzZlZmY2ODMyNzI4YWRmMmZkODZkZWJmNjllMjQyMDZlZGE4OWQ3ZDA5OWJkIiwic2xnIjoiYXBwbGV0diIsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwiZXhwIjoxNzk2OTMxNzk1fQ.7fc29f12ea9bbb660bf13003f8a249c53c9a3a61c86ac12d5c2157c53ccefe5c&ib=Bjoz09shnAgvEBAsh2z2mZumkNI6bgdBiXas0KIEj1UwskhUSHb3VlFUWhUEVZ8cUNSFv3FW33",
-      "source_page": "https://v1.rdembed.online/appletv"
+      "direct_source": "https://v1.rdembed.online/__play/afazenda3?pt=eyJqdGkiOiJ3bHplem1jbGMybm5uam41am5yY3Joc3UiLCJleHAiOjE3OTY5MzE5MzksImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWZhemVuZGEzIiwicHRoIjoiL2FmYXplbmRhMyIsInJuZCI6ImtNcVhrdFNXNWpXSSJ9.c9b587d56be425f027d9e8213e060eeda98d05a65a37be6679ea008423bbefe7&pc=eyJ0b2siOiJiMDRhMzM5NGVmNGM4NWM0M2E5MjRjZGEyNjcyYWMzNmRmZGVmZTEyZTFhZmVkNGY0NjgyZjdkMmYxNjEwMjVkIiwic2xnIjoiYWZhemVuZGEzIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5Mzl9.dece2b4e308194a577f750435afd536215368f479221d2c88b0549c71e749ae0&ib=ZX9GZytbGb0cdSDc76eiVRzXvYQc2hg4yoM0dHXQQ5LCC3MiRy10QRYgO4Hm5jjsF9szmXVXD4bc2ZT7iX7",
+      "source_page": "https://v1.rdembed.online/afazenda3"
     },
     {
       "num": 4,
-      "name": "Apple TV 2",
+      "name": "A Fazenda 4",
       "stream_type": "embed",
       "stream_id": 4,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 4,
-      "direct_source": "https://v1.rdembed.online/__play/appletv2?pt=eyJqdGkiOiJkanhmenR0YndzeDdpY2F5OGd5bnk0b3IiLCJleHAiOjE3OTY5MzE3OTUsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djIiLCJwdGgiOiIvYXBwbGV0djIiLCJybmQiOiJ5eVNoUlU1b01URk8ifQ.dad73dc7c1e61faeffad678acae8d29fbf2f352de0892c411891cba3258c757f&pc=eyJ0b2siOiJhYWRhZGFiZmI0Y2RkMzkxNmIwYmNiMzg3NDdhMjQ0YzcxZTExODU5ZjdiNzBhNzViZDM0NjkxOWQzMTQwNGE2Iiwic2xnIjoiYXBwbGV0djIiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTc5NX0.e4270a61c4169644904975c38f88832f5982057c8932bb3e59b2d1d98e3bf43d&ib=B8sEzpXal36KTmos7mdydwqEEEQQ3rUdfRXzNh5NB6LwOBqyaC7GkFAg1fRrXgmdEKVpbQANBMfmOqi1D1Tak1r",
-      "source_page": "https://v1.rdembed.online/appletv2"
+      "direct_source": "https://v1.rdembed.online/__play/afazenda4?pt=eyJqdGkiOiJmdDR1YjRidWFoMXN1d2R5eGU0M3NpbDMiLCJleHAiOjE3OTY5MzE5NDAsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWZhemVuZGE0IiwicHRoIjoiL2FmYXplbmRhNCIsInJuZCI6ImxJaGtLRVZCYU1aUiJ9.65e6efbbd9c7b796a1df5fb0e1ebe6c227ab5059d86163ee5f2ddb071f60a0d1&pc=eyJ0b2siOiIzM2U0ZTU3ZjIwZGNiZGEzOGE1NDhjZmU1MDA1MjE5MjE2Yjk2NWI5ZjZhY2UxOGQ5ZjRkODc4YzA5YWM3Y2JjIiwic2xnIjoiYWZhemVuZGE0IiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDB9.639b6569f3ee181557143c29952f38e439903c60419b1fb215712aa81a828bd7&ib=PyuQIer1w3Ek0lfv5TF4c4B66gRQeQhVrgtfqRYMlUXwcj004r03mgM7xXUGXU9CH4xFVdxyDvlw4srI7FzXg6",
+      "source_page": "https://v1.rdembed.online/afazenda4"
     },
     {
       "num": 5,
-      "name": "Apple TV 3",
+      "name": "A Fazenda 5",
       "stream_type": "embed",
       "stream_id": 5,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 5,
-      "direct_source": "https://v1.rdembed.online/__play/appletv3?pt=eyJqdGkiOiJ4dHJ1ZHd4a3Z2cnd5NGNzd3NsMWpyejQiLCJleHAiOjE3OTY5MzE3OTYsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djMiLCJwdGgiOiIvYXBwbGV0djMiLCJybmQiOiJUbDFVOW9ONWU4SGwifQ.467783cb6c7e56a10877f89e0a3b528f530ca99687a581107ec07582981812c1&pc=eyJ0b2siOiI3MzMxMzg4YzE1MDg3M2IyYWQxMGM5ZTk2MmU3MWEyNzhlNTEwMTAxZWZmYzE3MWY3ZGEzNzYzNzM3ZjQ4ODNiIiwic2xnIjoiYXBwbGV0djMiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTc5Nn0.8d41f4ce783f97e3df06b6271baf529c0a38375431f62e88f77d45b9fd8c3d56&ib=T0omVEmmIv42iklpcfvlVBqhhsvVhKQH00AfFitPwbAnzNWa85D7Ll2jrP8TyygKGo3AyfjlTTSrcm6",
-      "source_page": "https://v1.rdembed.online/appletv3"
+      "direct_source": "https://v1.rdembed.online/__play/afazenda5?pt=eyJqdGkiOiJvY2tscWJvOWQ1dHkxeXdva3d4Y2h0dXoiLCJleHAiOjE3OTY5MzE5NDAsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWZhemVuZGE1IiwicHRoIjoiL2FmYXplbmRhNSIsInJuZCI6IlhoZDhoS1lZVDFBdCJ9.ab2edc69f01ce04229342c8496d73ecc39fec1d43b14cafed113bc6100187ad2&pc=eyJ0b2siOiJhZTBkNjdiYTgzZTNmZWU5N2NiZWEyNjIzYWY4NjNhNjcxMWEwODdlZTI0NjAyMDAwY2Y1ZjcwMDFiMmEzZTFkIiwic2xnIjoiYWZhemVuZGE1IiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDB9.4b5998628c6d2464008f14d35af730418683783506c934d35ef9f3acecf1d03f&ib=DjdvWVj2joNpVTI7N5InsxOnFRpgutEuqEl3RaJldxGd1h59JGQpMA4ISIrbXRgbPheGZHyTQ8pnnsdF7",
+      "source_page": "https://v1.rdembed.online/afazenda5"
     },
     {
       "num": 6,
-      "name": "Apple TV 4",
+      "name": "A Fazenda 6",
       "stream_type": "embed",
       "stream_id": 6,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
-      "direct_source": "https://v1.rdembed.online/__play/appletv4?pt=eyJqdGkiOiJ4d2hiaWxiY2N2c2h2czQ4bjRjem5oYXciLCJleHAiOjE3OTY5MzE3OTYsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djQiLCJwdGgiOiIvYXBwbGV0djQiLCJybmQiOiJ3OUVDR3NGOWRPOXAifQ.4ab13fd609bc535d4bad4d889a9b18f03f163e4be76f37045e7fe17e5a177bc4&pc=eyJ0b2siOiJiNzViZDQ4OGJkY2U1Y2QwMDA1MGVkM2I2NDJmODUzOWQxZjkwNWEzZGM4NDc0ZjA5MTVmNTIyY2M4ZjkyM2IxIiwic2xnIjoiYXBwbGV0djQiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTc5Nn0.d38d7ce32602551b82286a60b2e3f7df72271f5b4900b62f5d98701de3774964&ib=Rvvo9il6Il1w0hSBARoEaFn0GMnVixafYUwwQsGqdsdZzv8hSmhpKm6k6yzVQy1SykwL5FxLfdLbfjXme2cy",
-      "source_page": "https://v1.rdembed.online/appletv4"
+      "direct_source": "https://v1.rdembed.online/__play/afazenda6?pt=eyJqdGkiOiJjN2RzZGVxbHZhaXk2ZWMyY2s0Y2ljaGgiLCJleHAiOjE3OTY5MzE5NDAsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWZhemVuZGE2IiwicHRoIjoiL2FmYXplbmRhNiIsInJuZCI6Ikhrd3JNNVFBSWRqRyJ9.bd43284aa666b5cc17846e31ffbd0e541a63b40b18d00a37cfd46dcc77723816&pc=eyJ0b2siOiIwNWM4NTg5OTMxZmMzMTljNjI5NjA0ZTFjMDYwNDZlNjRjYjkzMjdjNDcwMzQ3OTUzMWMwZDBiYWQwZGYyMmYxIiwic2xnIjoiYWZhemVuZGE2IiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDB9.87187a4e2d24bc6287bc26ce5fdc926b1f39684bac357751d02b721353df241d&ib=HKFsi4DSWklLYzfm4yiYHQboq1FoGw3qTkbZI0ZPaHM5qxpklqTwxWZV1C9ZguBWBNM93UcHjqwPOA02ldisUE",
+      "source_page": "https://v1.rdembed.online/afazenda6"
     },
     {
       "num": 7,
-      "name": "Apple TV 5",
+      "name": "A Fazenda 7",
       "stream_type": "embed",
       "stream_id": 7,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 7,
-      "direct_source": "https://v1.rdembed.online/__play/appletv5?pt=eyJqdGkiOiJ3cGFlbWx5OXJpbWp6eXNkeHl2bHpidGsiLCJleHAiOjE3OTY5MzE3OTcsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djUiLCJwdGgiOiIvYXBwbGV0djUiLCJybmQiOiJsM3Y2Zk9iQW5zSkMifQ.4cc0e6e931dadc61b8417e9ff77dd7cdf98bb4563030d8f340155922c47b2128&pc=eyJ0b2siOiI3YjRhZGQ5ZWRiMTZkNjBiZDNjNzEyMzc5ZTYyMjRjZmY5OWJiYmE2NzVhNmI4MDRkNzY2YWVmOGRhN2M3ZWI3Iiwic2xnIjoiYXBwbGV0djUiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTc5N30.16bc649629e40f898cf2ba157973ae3e842fc5a8c83607752627855a568107f4&ib=DKXOgctDrkUtKsNw0ixsnHbtV9V6Z3ii6lGBhTu3X2ghJjDvN8aAqfHu4otytPWAbmzrsOm16JaAD5",
-      "source_page": "https://v1.rdembed.online/appletv5"
+      "direct_source": "https://v1.rdembed.online/__play/afazenda7?pt=eyJqdGkiOiJvcHFxdHF3aTdlZ2VuaWV6ZmdpaWl3eHciLCJleHAiOjE3OTY5MzE5NDEsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWZhemVuZGE3IiwicHRoIjoiL2FmYXplbmRhNyIsInJuZCI6IkEwYnQ4TDREZnp0ZyJ9.3ff6415141fd53ef71b9f7cb15108713ab6d62dd87eafbdbefee1cbdc9b6c837&pc=eyJ0b2siOiI5ODc3ZGRhZTA1MjE0ZjE3MjU2YzlhMjMzMjA0MGU4Y2JjYjllM2ZjNjBiMzgwNzFjYTAwMzc3Nzk3N2VmZjllIiwic2xnIjoiYWZhemVuZGE3IiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDF9.9d06a3da978ec7ef4a36d634e714083e6916838c6d2264df73f1a78975220a41&ib=LRdJ53Uj9Yb44a7jXixoBvt4yA1ckl8q8pgweQiyDJ3Y5F5eQt6FV4KNQjyfEXZ4a1Rh6o9LEpbgV7hAFw",
+      "source_page": "https://v1.rdembed.online/afazenda7"
     },
     {
       "num": 8,
-      "name": "Apple TV 6",
+      "name": "A&E",
       "stream_type": "embed",
       "stream_id": 8,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 8,
-      "direct_source": "https://v1.rdembed.online/__play/appletv6?pt=eyJqdGkiOiJyeWk1ZmxrdGJpdnp1ajhxenJna3AzMmoiLCJleHAiOjE3OTY5MzE3OTcsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djYiLCJwdGgiOiIvYXBwbGV0djYiLCJybmQiOiJpbU1VbVNQS2hmcWYifQ.b763855a040c2646c0abc3a9361c56d89528a36740fe6c34f4a817b89581c67c&pc=eyJ0b2siOiIzZWZiNzYyZTJjYzg0ZTc5OWM1MzFlNGZmNzUxNWZjZjFhOGEwOGQzZGE1MDQwNThmN2U1YzhjMjNiM2RiOTA2Iiwic2xnIjoiYXBwbGV0djYiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTc5N30.adc854a1b598826490b934c70c7f5e4951b14438fbf8273fe9902fbdafb95f04&ib=IpnaDricedQiRLDzLcAFgRAJsRziS0BEcsBmUk6tAackYd16XR0SffZf55KdVmCZcpornyshoMDlPneTWLXV",
-      "source_page": "https://v1.rdembed.online/appletv6"
+      "direct_source": "https://v1.rdembed.online/__play/ae?pt=eyJqdGkiOiJqaGh2dmFwZG5xbWhxMGhrZ3dtbjZid2IiLCJleHAiOjE3OTY5MzE5MzgsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWUiLCJwdGgiOiIvYWUiLCJybmQiOiJ6UjM4ajkyRDVySHIifQ.daf0a93fced124f753802d11388287f98f01d73d6e6bccf431bc93c0414868ac&pc=eyJ0b2siOiJjOTkzZmFhZmUwNGM1ZmJkODgyYTgxMzE5NzMyYWNmM2RhNWM3ODExNmRhOWU5MjlmNWQ2ZjAzOWJhZGQ1MTYxIiwic2xnIjoiYWUiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTkzOH0.503beb57bbfa332ebaeb78ffef67b3d1f3d0cacb78d1e50503c4eb2cbdd7c22a&ib=Me2HGarKZ6VQjakouOb39bxyhzAWpS0ARmRbZJarjpD0qT0qLhWD0ECQbB3V3VBvI347sWgWc",
+      "source_page": "https://v1.rdembed.online/ae"
     },
     {
       "num": 9,
-      "name": "Canal 11 (PT)",
+      "name": "Adult Swim",
       "stream_type": "embed",
       "stream_id": 9,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 9,
-      "direct_source": "https://v1.rdembed.online/__play/canal11?pt=eyJqdGkiOiJmamxramVvYnFnd3FjbXpoaXh0a2NqZmYiLCJleHAiOjE3OTY5MzE3OTgsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiY2FuYWwxMSIsInB0aCI6Ii9jYW5hbDExIiwicm5kIjoiaFcyZW5iTUU2MXo2In0.a1127e19ee0159b327bcdc71d10b1e033d97365316854a8a4dd17fde341ac184&pc=eyJ0b2siOiI3ZDFhZjlhMjNiM2VjZTdjNGMyOTg0N2U0M2ZmZjU4OGMzYzBmNDExNDEwYjBmZjZjZWU3N2M3NTYwYjI5ZWEwIiwic2xnIjoiY2FuYWwxMSIsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwiZXhwIjoxNzk2OTMxNzk4fQ.74fa43548396e886adff6bc0f61a2390a00bfbb6623bf7a705454a6ac43cb2fa&ib=T0k7WEWcQKeVwU5yLsXCJxqVlBMslhM4f2ogLH6UQI2DMR0F0ZNYFms8FJT3TvfjC8lufXn01mRoVdtwLzPYPyxT",
-      "source_page": "https://v1.rdembed.online/canal11"
+      "category_id": 11,
+      "direct_source": "https://v1.rdembed.online/__play/adultswim?pt=eyJqdGkiOiIwZWN5dzZyNmx2ZG9ieHhybHZiNnViMG8iLCJleHAiOjE3OTY5MzE5MzgsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWR1bHRzd2ltIiwicHRoIjoiL2FkdWx0c3dpbSIsInJuZCI6IjhBUXhteWpTcTNtRCJ9.9937566799a7e02b6037fd5f0d01787cf0dc334d332eca18e6ecee43088e743d&pc=eyJ0b2siOiIzZjdjNjFiMjU1ZjA5Zjg3ZDY5MjA5ZTU5NzEwN2FjZWNkZjUxZDk0Yjg0Y2JlNDcxYzZjZGZlOWMwYjNiZDExIiwic2xnIjoiYWR1bHRzd2ltIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5Mzh9.32685c44051e94de5d2d0366100ec132eb6b125855b9dd92bd143dcd4eba6c1f&ib=Hqv1ud8BDJ4wGU52edA3VonxkuireLtmeETrCNYqGM96bPaFKWZsaX0TRA4nqbrwHbpl5Hi1cND6uuhzCyBhkpR",
+      "source_page": "https://v1.rdembed.online/adultswim"
     },
     {
       "num": 10,
-      "name": "24 Horas",
+      "name": "AG TV",
       "stream_type": "embed",
       "stream_id": 10,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://reidosembeds.lat?genre=24-horas",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 9,
+      "direct_source": "https://v1.rdembed.online/__play/agtv?pt=eyJqdGkiOiJqYXNqdm10dWl6MnByYzl0ZnptdmR3NG8iLCJleHAiOjE3OTY5MzE5NDIsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWd0diIsInB0aCI6Ii9hZ3R2Iiwicm5kIjoicTJVSnZMaHE4cXRoIn0.4dddcfecbd95ed06a9bc0a375558aa6454a3168005103880ad7d17933a88d671&pc=eyJ0b2siOiI5NDIwYjU4NTMxOTI5ZjI2ZGQ5ZTJkNTZkNmExN2I5MWJmNTk3N2YzY2UzM2M1NjA4YjlhZDRkYjkzYmU0Zjk2Iiwic2xnIjoiYWd0diIsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwiZXhwIjoxNzk2OTMxOTQyfQ.1c9e3b1647572e21659fab8324bc7472d7a6e18563302993a32f1baf6972ad28&ib=BzMGhTv8i5j9ViuyL2Hcdwz6HbxjZMZrLvgcYnlXo4C44NAxuO9E5zp7aPjJvdltx8Co3uW9MYGiIVOCpwuwd",
+      "source_page": "https://v1.rdembed.online/agtv"
     },
     {
       "num": 11,
-      "name": "A Fazenda",
+      "name": "Agro Canal",
       "stream_type": "embed",
       "stream_id": 11,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://reidosembeds.lat?genre=a-fazenda",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 12,
+      "direct_source": "https://v1.rdembed.online/__play/agrocanal?pt=eyJqdGkiOiJtbzV0OGV4cHNncGdmZHRseWVrbnR0bHoiLCJleHAiOjE3OTY5MzE5NDEsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWdyb2NhbmFsIiwicHRoIjoiL2Fncm9jYW5hbCIsInJuZCI6InFaUGdxdUx3U2oxZiJ9.bed5b783cdc74f5e8c8865d6de255147bd31fb18088012e160de0d0e016f9e73&pc=eyJ0b2siOiI1ZWU0OTNjZjM2NTc3YjFmYjk3MWEwODgwYzI4NTM1MTAzZmU3MGEyOWI0OGMzNzRlM2ZiMDRkM2I3ODBhY2I3Iiwic2xnIjoiYWdyb2NhbmFsIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDF9.b16a1a72297a19811664ac5538ba36a84689075fa28504cf3364fdf30d718b09&ib=Ga5Sm0xTv9a3Bnz61ckHLVc2qQ4YvwTpqJ7v3GIBXwRKNFrmNERe7qnswk1VDIJBZ50e2AnRZ0xPY",
+      "source_page": "https://v1.rdembed.online/agrocanal"
     },
     {
       "num": 12,
-      "name": "Abrir",
+      "name": "Agro Mais",
       "stream_type": "embed",
       "stream_id": 12,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/ae",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 13,
+      "direct_source": "https://v1.rdembed.online/__play/agromais?pt=eyJqdGkiOiJnZXZnamhtYTR4eWF1eWd0dmNvd2Fqb20iLCJleHAiOjE3OTY5MzE5NDIsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYWdyb21haXMiLCJwdGgiOiIvYWdyb21haXMiLCJybmQiOiJSdFg2bE5zMkJKTlcifQ.581c4d99bcbccf9775977b7c352031cabe3610e1046f7e5d15ad32fb70667791&pc=eyJ0b2siOiI0NDk5MWYxODE0ZjdkNDllYTBlZTg2ZTQ2MDY4ZDVlOGY3NDNhMDNjZjQ4YWUzMjk2MDY0ZDYwYzAyYWQ0NWVlIiwic2xnIjoiYWdyb21haXMiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTk0Mn0.4059831cec286a5aad084c7fe9d4b1839a4cb66ed36078a8d9084ce7ed356047&ib=YZ7TBvADJDFnC9l6DMwhoIT3P5FZ2h7C0ZF1YGGEq4oosw4JSJEsYtct8gzl33dHW3kBgCA6HwczhTt8Ckgd8ed",
+      "source_page": "https://v1.rdembed.online/agromais"
     },
     {
       "num": 13,
-      "name": "Abrir",
+      "name": "Amazon Sat",
       "stream_type": "embed",
       "stream_id": 13,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/adultswim",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 14,
+      "direct_source": "https://v1.rdembed.online/__play/amazonsat?pt=eyJqdGkiOiJoY2RldmVhemltYTl6ODRncG5objZscHQiLCJleHAiOjE3OTY5MzE5NDIsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYW1hem9uc2F0IiwicHRoIjoiL2FtYXpvbnNhdCIsInJuZCI6IktVcXhLYnpVVHNPUyJ9.c4e9794a6e52cda5cf49030059e8f76875843e6eb2fb4b9ae4b8e6725a274e42&pc=eyJ0b2siOiIxYTdjMDUzYzQxNWQ0NDIzNTFjYmI1MzcyMTBhODBhMTZlNmMzYjU1Y2E2OWRmNDlmNDBiNTYzZWM2N2U0NTUwIiwic2xnIjoiYW1hem9uc2F0IiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDJ9.8785207f64b53342c9a25bc45e27728ba84307a1d85ccfeb65eb6b1733e5a2af&ib=J0baF2QP0ri1CHf39IIHEcXpYqhTk761yLrUbyZ8iQzP4tlHvWpSYtVkZLf1hUDmnmrl89yPl",
+      "source_page": "https://v1.rdembed.online/amazonsat"
     },
     {
       "num": 14,
-      "name": "Abrir",
+      "name": "amc",
       "stream_type": "embed",
       "stream_id": 14,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/afazenda",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 37,
+      "direct_source": "https://v1.rdembed.online/__play/amc?pt=eyJqdGkiOiJ2enEyemttZGRnYTR3dG5xamMzdHg5YXYiLCJleHAiOjE3OTY5MzE5NDMsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYW1jIiwicHRoIjoiL2FtYyIsInJuZCI6ImRPWmFBU2tSeUtlTiJ9.710244aa0f0e7ab848a21e80406e35494cb80b1c5843b11155589d5e808602ad&pc=eyJ0b2siOiJkNWYwNWIzZjQ3YmRlYmQxYzAxYmRhODZkM2I5ZjA0M2NiMzVlNWQ2NDVkMGEyOGM0ZmIyZjczODgyMzViMDk5Iiwic2xnIjoiYW1jIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDN9.60b73d66310651134dbe40fec4e82c8bd22a03a654d262b2ca48f2702bf7fa6d&ib=NqgZfOOiNUEXhgrJQMjJGjsqRHTiXscN2KLxaTxKPBfyVbDPjzznfVY094DOyt57QNujas7BnQ",
+      "source_page": "https://v1.rdembed.online/amc"
     },
     {
       "num": 15,
-      "name": "Abrir",
+      "name": "Animal Planet",
       "stream_type": "embed",
       "stream_id": 15,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/afazenda2",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 15,
+      "direct_source": "https://v1.rdembed.online/__play/animalplanet?pt=eyJqdGkiOiJyZmJtamZ1dnhkaWhsOHhpdG5taTh0dmMiLCJleHAiOjE3OTY5MzE5NDMsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYW5pbWFscGxhbmV0IiwicHRoIjoiL2FuaW1hbHBsYW5ldCIsInJuZCI6Iml1bzdJM010amFRbSJ9.1aa11b565f381aac4b063bd045aadf59fba025c7cbfee6f1ccb2d8a17397c913&pc=eyJ0b2siOiI5MzU4YTNlZjc5NzhlZGEyZjMwNGU4ZjAwNGZjMjc2MTI0ODlhMmI0NGQ2YjZiMTExYjE3MjJhZjc3ODVlZGFiIiwic2xnIjoiYW5pbWFscGxhbmV0IiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDN9.7d422ab0a411969247dfe3d31ee115722e7ad7b917c6fd417c7e8e833b29a588&ib=CO2h6wN9KvXilbdcccbuVe7easlKU4wm8NoYTIQMWn2YEfRbLFdTSSvOqzkORLP2x9lf1GDpxja",
+      "source_page": "https://v1.rdembed.online/animalplanet"
     },
     {
       "num": 16,
-      "name": "Abrir",
+      "name": "Apple TV",
       "stream_type": "embed",
       "stream_id": 16,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/afazenda3",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 16,
+      "direct_source": "https://v1.rdembed.online/__play/appletv?pt=eyJqdGkiOiJhaWZna3hhb2V1OXJza3dydXZteHVtMnYiLCJleHAiOjE3OTY5MzE5NDMsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0diIsInB0aCI6Ii9hcHBsZXR2Iiwicm5kIjoibUh3MElmQ2xHWmRTIn0.4f1ff95cfd5b518882969f97b1a870a09c5db9887ed1eb82ced9985cbc44024a&pc=eyJ0b2siOiJjOTMwMTE5ZDZjNjZjYzVlMGEzYTc1NTk5YTQ2MTZhOTUzOTJlYjE3ZjZmYjQ4NTgzZTgwMTJkYWNjMmQ5YzUzIiwic2xnIjoiYXBwbGV0diIsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwiZXhwIjoxNzk2OTMxOTQzfQ.658dbec82bdc6eabbe97182c8d59fb30155c5a305fd9b7575cdfae8d87750e27&ib=NBxoQzgsFP3BXU9MLUXWtU5U0p85KsRCxCIKs0MJZfor8mqMWz1xz11ltuq7y5JuxArtW1sDPmYmGHfwfwJ",
+      "source_page": "https://v1.rdembed.online/appletv"
     },
     {
       "num": 17,
-      "name": "Abrir",
+      "name": "Apple TV 2",
       "stream_type": "embed",
       "stream_id": 17,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/afazenda4",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 17,
+      "direct_source": "https://v1.rdembed.online/__play/appletv2?pt=eyJqdGkiOiJxbHFha3h6bnlxdDlzNjV0amxwd3Nyb3QiLCJleHAiOjE3OTY5MzE5NDQsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djIiLCJwdGgiOiIvYXBwbGV0djIiLCJybmQiOiJ1MTlsVGFJbnBTeTgifQ.fb21ca42f192cc92dfcfc19d3c4d9face38a740ac672e6c1302d0cd067f3ffd4&pc=eyJ0b2siOiIyZDliMTU5NGQ1ZTUwN2MwZDlhYWI3ZDQ3MTYxMjRlNTZiMjY1YWMyNTM3M2Q5OTQwY2ZjOTdiZjAyZDJlYTFkIiwic2xnIjoiYXBwbGV0djIiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTk0NH0.050fc6bbf3503ef2610bf1959811f3accf7e92d2ef5fd805e2fa6158f8df319c&ib=Q7Udx45zJoY2fbA5PzJzUvnsiP7Z6IL4LlWZXuoiRVmCAaSx23mknjlmSetydOMbRb3BcXzQwkZCTfV82wVBF",
+      "source_page": "https://v1.rdembed.online/appletv2"
     },
     {
       "num": 18,
-      "name": "Abrir",
+      "name": "Apple TV 3",
       "stream_type": "embed",
       "stream_id": 18,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/afazenda5",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 18,
+      "direct_source": "https://v1.rdembed.online/__play/appletv3?pt=eyJqdGkiOiJ3d2xsbmxsMWRkaGpzeXZleWhkcjNoamkiLCJleHAiOjE3OTY5MzE5NDQsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djMiLCJwdGgiOiIvYXBwbGV0djMiLCJybmQiOiJDeTBRZlNabjc4dWkifQ.dbbd6fbbc1539df6a11940f44336b584528396e8582e29644fe665fbebac4047&pc=eyJ0b2siOiI4ZTdiOWI4ZGM4NDFhNGIxZGNkNDliNzE1MDk0OGU0NmFhMzA1MjM3OWE1ZWQxNGYwODYwYWViMjUxY2NhODA2Iiwic2xnIjoiYXBwbGV0djMiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTk0NH0.1830bffe92169f262a1c26de66041132b8376923af3f92b989c279cc09619e07&ib=KoJkm0dvm3V1y7a1tI7oXgr0stIEYmEsGiYwuYJLbXZFJmGsRN9NRsdtVzjmwJf4AqQfUB4mnY7UhJksTZJIJOh",
+      "source_page": "https://v1.rdembed.online/appletv3"
     },
     {
       "num": 19,
-      "name": "Abrir",
+      "name": "Apple TV 4",
       "stream_type": "embed",
       "stream_id": 19,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/afazenda6",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 19,
+      "direct_source": "https://v1.rdembed.online/__play/appletv4?pt=eyJqdGkiOiJyNXN0ZXB6YjhxeWo3bWR5bTk5emsxenEiLCJleHAiOjE3OTY5MzE5NDQsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djQiLCJwdGgiOiIvYXBwbGV0djQiLCJybmQiOiJpVVFLRXJIcWg3WTQifQ.aae200b1165b9d7de48e5cd9b2f5d87f444cd706cb8ffcc8d985eee1e12b7906&pc=eyJ0b2siOiJhYzliODUxMWRiZmUxMWM1NGRiYjMxM2Y5YWEzYTcxNTUzYjIwNTY0MWI0ZGFkOWNhMzBmZWM3ZWE5MGMxZTZhIiwic2xnIjoiYXBwbGV0djQiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTk0NH0.e268fddecf355bc1095a2e48b40c1b87004f62f67e217adac6a7dad123e907d7&ib=EH80aYnefIQmtAjOqbR4yZjOmw6WuHm2oHHmX5YypV5ffuncMI0jRzLorJGdYHArfp1dUkb1PHiUG",
+      "source_page": "https://v1.rdembed.online/appletv4"
     },
     {
       "num": 20,
-      "name": "Abrir",
+      "name": "Apple TV 5",
       "stream_type": "embed",
       "stream_id": 20,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/afazenda7",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 20,
+      "direct_source": "https://v1.rdembed.online/__play/appletv5?pt=eyJqdGkiOiJiem5uZnZycGlndWZoY2FyZmp6a2JhMGoiLCJleHAiOjE3OTY5MzE5NDUsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djUiLCJwdGgiOiIvYXBwbGV0djUiLCJybmQiOiJrUzdINU5DTUNVNlMifQ.db36b3658a099cf9add70db38b922e94009ebe20219b67286cdffbccfcfb9706&pc=eyJ0b2siOiI4NWJiMTc5YzUwYmJmNjA5M2Q2YWFhMzMyODNhNjZhYzMwMGIwMjhmYzEwYmQxMDkxYzc0MTk1MjVkMmNjNjhiIiwic2xnIjoiYXBwbGV0djUiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTk0NX0.279c5c3ddc523e20ceedad4c6db075639f0c1a7ce5b485984c2616fea89e0fc7&ib=Kw1ah0FIdNLHMrftdgzzZN7wPjGI2x8yac1dXuPkiQKkY4NyGX6o1Sm8kqSLLJpFg7G4LxJHKpqabhi",
+      "source_page": "https://v1.rdembed.online/appletv5"
     },
     {
       "num": 21,
-      "name": "Abrir",
+      "name": "Apple TV 6",
       "stream_type": "embed",
       "stream_id": 21,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/agrocanal",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 21,
+      "direct_source": "https://v1.rdembed.online/__play/appletv6?pt=eyJqdGkiOiI0d3BzdDBudGE2M256MWZ1d252d2hha2wiLCJleHAiOjE3OTY5MzE5NDUsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXBwbGV0djYiLCJwdGgiOiIvYXBwbGV0djYiLCJybmQiOiJLa2VOZ0ZBaTdRbFQifQ.85b67cb2f4f9052a0f4d988e002cf235f16249f2aa0026bb4c4df8420a6518ca&pc=eyJ0b2siOiJlZDliODhlMGY0ZGI3OGZlN2E0Nzk5NjEzOGRjZDYyZWQxMTMwMTk3Y2Y1MWY4N2Q0Y2I0ZGFlMTY0YTQ0MjdlIiwic2xnIjoiYXBwbGV0djYiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTk0NX0.2186d1d64f9cb3f02ea207d86c8062843f47c66548db9aad9544ade96a47321e&ib=VjGbZZqf3fYSAbujWVFx9RAHYC1khfoNetb3O3ypMFG7RA9k6JBzqQWny5u9PJfbck7bcP5c8yaunUzPmUgEdi",
+      "source_page": "https://v1.rdembed.online/appletv6"
     },
     {
       "num": 22,
-      "name": "Abrir",
+      "name": "Argentina News (ES)",
       "stream_type": "embed",
       "stream_id": 22,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/agromais",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 22,
+      "direct_source": "https://v1.rdembed.online/__play/argentinanews?pt=eyJqdGkiOiJtMGVlZG53YjVtZ3BrZWdwZHU2ejB0dWEiLCJleHAiOjE3OTY5MzE5NDYsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXJnZW50aW5hbmV3cyIsInB0aCI6Ii9hcmdlbnRpbmFuZXdzIiwicm5kIjoiMllOSWQxZmw1bEU0In0.dfacf3e44ee41dd7e84c0511ee0f706b39e471b1509b96effca62bdc15579f73&pc=eyJ0b2siOiIxMDUzNDBlNWZlYTFlMWMxMmQ2MWY3MDkxNTExMDc1YzJiMjNlNGE3YzRmOTk1NDA5MzM0MjA3ODI2OWJmOWU1Iiwic2xnIjoiYXJnZW50aW5hbmV3cyIsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwiZXhwIjoxNzk2OTMxOTQ2fQ.b4dfe4007fa5c11b4eab18968377c3516874b874fd72e4cde8cfc91a7cf05cac&ib=ZDOjtKB0rBhIGA42nBjiq94mTQb098DHB0J7YxZ8Q36AbwKr4LGoPhAjV1vz1WBNsIAxOyX0uIxH1zX0G2E7",
+      "source_page": "https://v1.rdembed.online/argentinanews"
     },
     {
       "num": 23,
-      "name": "Abrir",
+      "name": "Arte1",
       "stream_type": "embed",
       "stream_id": 23,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/agtv",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 23,
+      "direct_source": "https://v1.rdembed.online/__play/arte1?pt=eyJqdGkiOiJrZmV0enBlb3JpeHo2cnV3cng5cXZ5aGoiLCJleHAiOjE3OTY5MzE5NDYsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXJ0ZTEiLCJwdGgiOiIvYXJ0ZTEiLCJybmQiOiJ6WkxxeFdnOGF6WmIifQ.0986f7185c5e50349bcc37e0bbbf3239ae104a7ec73d5c661d8fe6bfbfe2a701&pc=eyJ0b2siOiJiNzEwYWM1YmY3MmVlZWI2MzJlYjFjNWRlM2FhZTI4OTY0MzQyNjI1ODE3ZGU1OWQ1OGVkMDRiZDcxYTVlZDNlIiwic2xnIjoiYXJ0ZTEiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTk0Nn0.b151049c77d312a3c80ee5f2f4f76101a42d0bdfe9a37c3218f0fb52af7dfb64&ib=URip5Fti8uLJsWvxY0w6HPHmkYMd1Nf8j8k2rOXeXFBxYakWVoqHFa2EyIs9AJIgyxZ0vTpUqmViT",
+      "source_page": "https://v1.rdembed.online/arte1"
     },
     {
       "num": 24,
-      "name": "Abrir",
+      "name": "Assim é Portugal (PT)",
       "stream_type": "embed",
       "stream_id": 24,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/amazonsat",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 24,
+      "direct_source": "https://v1.rdembed.online/__play/assimeportugal?pt=eyJqdGkiOiJjd2dlcWVoaHo0c2ZpcGt2bHZkM2MwdG8iLCJleHAiOjE3OTY5MzE5NDYsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXNzaW1lcG9ydHVnYWwiLCJwdGgiOiIvYXNzaW1lcG9ydHVnYWwiLCJybmQiOiJyZk5yU2tpRDR6dDAifQ.0eccdc8b22aae90627f611a3169b58738679ee37dd71c9911e5f799794c65846&pc=eyJ0b2siOiI2MWIxODU2YTRiZDA3OTdlMDc1OWE4NzBhMzkxZGViYzc2NTNmY2ZkYTQ4MmUyOTJiOTNiZWJjODYzNTY0YjU0Iiwic2xnIjoiYXNzaW1lcG9ydHVnYWwiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTk0Nn0.505c84f22507483d0e560b354089ef396b0ed219ffef3a9ea82b164b13a7773b&ib=OFJY7Uro8JFJhWuZvlQsIHM4tvTooGCL2FRn1uS1RLU3TQVncDtJMwK0kGlU0MPiKH4pRf4CXVcOwQRZp",
+      "source_page": "https://v1.rdembed.online/assimeportugal"
     },
     {
       "num": 25,
-      "name": "Abrir",
+      "name": "AXN",
       "stream_type": "embed",
       "stream_id": 25,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/amc",
-      "source_page": "https://reidosembeds.lat/"
+      "direct_source": "https://v1.rdembed.online/__play/axn?pt=eyJqdGkiOiJvaGtsYWdzZjQ4a210Z3VhYW92MGZ1ZWUiLCJleHAiOjE3OTY5MzE5NDcsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYXhuIiwicHRoIjoiL2F4biIsInJuZCI6Ilo1OGNqdjNabGozVSJ9.c28f2639d87b330b23a424d5d1f2e887aa5534f067c977ae7c8a49ad84ffecf7&pc=eyJ0b2siOiI0OGFlNDQ1NDRlMTk1YjZmNzIxZmJjNDU1YjdmODJkNzU3NzZhN2I0OTEyODdjMTAxZDA0YjZlOWFlMWQ5ZjI5Iiwic2xnIjoiYXhuIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDd9.d6aa298b8ae5cbf1edef101d753492a5488050328cacc9b83a0aa820c578333a&ib=ZLB49bYimEZV0pmpZxHSwnjY6z5X3KCxqbCCCFyNd6XNyUEL2rPFcL9g1l03VtsEuEBDySNzUt6KB3",
+      "source_page": "https://v1.rdembed.online/axn"
     },
     {
       "num": 26,
-      "name": "Abrir",
+      "name": "Band BA",
       "stream_type": "embed",
       "stream_id": 26,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/animalplanet",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 25,
+      "direct_source": "https://v1.rdembed.online/__play/bandba?pt=eyJqdGkiOiJrMm9ueDZzNDZkaTE3eGp2aW1lbWxtdWciLCJleHAiOjE3OTY5MzE5NDcsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYmFuZGJhIiwicHRoIjoiL2JhbmRiYSIsInJuZCI6IjNPSE1HYkZUOFh6WSJ9.9cb378255ce0e40adcb2520e6261322cde6d64daf67e085f0e31eca54b4c71e0&pc=eyJ0b2siOiI5YzQ1MzBhOWM3OGQzYjE2MDJlYTJmMjViM2EyMDYxZDMxYjMzNGU0OWY0MjE1ZDBhYjg2MGY1MzdmNTI3NGRlIiwic2xnIjoiYmFuZGJhIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDd9.fee3adf4cba582674ded955de0f724b25f705d65a84104d10532c05ca7f61162&ib=USG30pmhNVdb8L7WuBe36GxhYp1QjpKe5haxbBpKtMquZ0gyG7aeRPrzZs2tEY6HCV6QYMyolurXa4B34T",
+      "source_page": "https://v1.rdembed.online/bandba"
     },
     {
       "num": 27,
-      "name": "Abrir",
+      "name": "Band MG",
       "stream_type": "embed",
       "stream_id": 27,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/appletv",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 26,
+      "direct_source": "https://v1.rdembed.online/__play/bandmg?pt=eyJqdGkiOiIwNmFkc2g3N3EzaWV5MXRmejZqemJnMngiLCJleHAiOjE3OTY5MzE5NDcsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYmFuZG1nIiwicHRoIjoiL2JhbmRtZyIsInJuZCI6InRWSndhcmd2T29pSiJ9.9240d731e248c790959277c2a393bc69e14b35ba6fd6bbb9c43bff202991acd3&pc=eyJ0b2siOiJkYmZkZjk0OTFjMTEzNmUxZjllOTVmNjhhOWY5MmU4MGZkZGViN2QzN2RkOTQ1NzQzNWZiNGJmMjNiY2ExYzNiIiwic2xnIjoiYmFuZG1nIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDd9.6908277841c2016a094bccc6a1940f0ae5bcf0ee7050880a9958848db3e5bb74&ib=VJdjxcAbEAhxBXeidhXJ0EtP0aSiHWU8Vp2qLi1UMM8s0yIYeLnLd7ydC3HchWRl1YMP8MJdmkxw08CJ",
+      "source_page": "https://v1.rdembed.online/bandmg"
     },
     {
       "num": 28,
-      "name": "Abrir",
+      "name": "Band News",
       "stream_type": "embed",
       "stream_id": 28,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/appletv2",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 27,
+      "direct_source": "https://v1.rdembed.online/__play/bandnews?pt=eyJqdGkiOiJ1aGZvZWVqbjhxdndyY2NuZWN4bzl3cW8iLCJleHAiOjE3OTY5MzE5NDgsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYmFuZG5ld3MiLCJwdGgiOiIvYmFuZG5ld3MiLCJybmQiOiJCcUFVQ1dtVG9UVmcifQ.bb8dc8d84f1126d1a874d990c2fb223654543874cf983819c01d793483b3dcae&pc=eyJ0b2siOiIyN2NjOWU5OTA4MGFkOTViZDgwMWJmZTA1YTlkZWYxZDE1NDcxZTIyMDUwNDU0ZmVmMzNlNGJkZjA3NDc3ZDMzIiwic2xnIjoiYmFuZG5ld3MiLCJkb20iOiJ2MS5yZGVtYmVkLm9ubGluZSIsImV4cCI6MTc5NjkzMTk0OH0.7296e15e7d71c0035945c2c2d118a3cf0a04f4888861b05064d591d8d01957b3&ib=BPFLycW4hahi9oX0vmSOD9NxMyFMqBv1hBqbKDCUKLktN0kBLauWpxniYwIXDyk41dW3LAEhm5gUs5nqPqsn90m",
+      "source_page": "https://v1.rdembed.online/bandnews"
     },
     {
       "num": 29,
-      "name": "Abrir",
+      "name": "Band PA",
       "stream_type": "embed",
       "stream_id": 29,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/appletv3",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 28,
+      "direct_source": "https://v1.rdembed.online/__play/bandpa?pt=eyJqdGkiOiIybmxzanl6ZHB2cjhjbzF6ZWYzcXFlbWwiLCJleHAiOjE3OTY5MzE5NDgsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYmFuZHBhIiwicHRoIjoiL2JhbmRwYSIsInJuZCI6ImdKYVVaNXYzaGVjRyJ9.9f1f218d32337d7f2be50b7fd3bdd178b8464bc885cf02bec7f56a9ae6093e36&pc=eyJ0b2siOiIwMTk3ZDhhZmE5NjM3YjNhMzA4YTAyYzJjZjAyNmJkMjZiNzEyNDVhNzYwMmE0YjRjY2UzNWM5YTlhNWI5NzBkIiwic2xnIjoiYmFuZHBhIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDh9.46060c8740ba5336d9e8ffa5591832bea2ab9a7da008dbc691d923d81fbd8390&ib=HfLJLo0OwGJcuUuw4icwvXKHgFioP8iMLaYHGsm8e3skjhKz7NRHBqphkbmk6uOF8B8VuUg8o",
+      "source_page": "https://v1.rdembed.online/bandpa"
     },
     {
       "num": 30,
-      "name": "Abrir",
+      "name": "Band PB",
       "stream_type": "embed",
       "stream_id": 30,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/appletv4",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 29,
+      "direct_source": "https://v1.rdembed.online/__play/bandpb?pt=eyJqdGkiOiIyNHJlamZ1YnB2b29pa3hhenFma28zdGYiLCJleHAiOjE3OTY5MzE5NDgsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYmFuZHBiIiwicHRoIjoiL2JhbmRwYiIsInJuZCI6Imt3MXRVTXEwbDU1UiJ9.882bf80c163b1535a34e517303d8bb13db0634bf6a811f53bcc6a557961c18de&pc=eyJ0b2siOiI3YTEzM2Q3ZmMzZTlhN2Y1MmExNGI4YzVlM2ZiMjM2ZDAwMjhkODFiOGZhMDQ5NGRkNDg3MzJjY2MyODcyOWMwIiwic2xnIjoiYmFuZHBiIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDh9.ab4d06e1ba8557c8761552349d9824aa9aaccf3b6d536eefeb8079c16ae2ebba&ib=Rv3nl91n3fSqQVuJlq3qOukMrP2knvoyGgnoUHUqCqNkWFSMoSK3kmQwT2M9ASQDlndpdXEyCR2tZqvX7Ve8Jh",
+      "source_page": "https://v1.rdembed.online/bandpb"
     },
     {
       "num": 31,
-      "name": "Abrir",
+      "name": "Band PE",
       "stream_type": "embed",
       "stream_id": 31,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/appletv5",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 30,
+      "direct_source": "https://v1.rdembed.online/__play/bandpe?pt=eyJqdGkiOiI0NWFtcm81anpxc3NmZWVvcW96aXdrczAiLCJleHAiOjE3OTY5MzE5NDksImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYmFuZHBlIiwicHRoIjoiL2JhbmRwZSIsInJuZCI6ImxwOU5uZ2RGa2FLMSJ9.591682be2b88da097d484a47dd333b09309a09b65bfecc176a1e69be930a0763&pc=eyJ0b2siOiJiNWRjZGM3MDZhOTk5NGIzOGI4NzlkOGY5MmVhNDg5ZTcwM2E1ZWU2Njg4MTFkNWZjMDFmZTYyYzVlOWFiYzVmIiwic2xnIjoiYmFuZHBlIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDl9.a91e70d142b6d0768d410d7d8aeec59240ff16d9ed5a98ff4e4c2388deaf8f97&ib=Dww7YWbU76KphjHQNEMqYeZtse8ITW8KcQivMXxQeJtdrNMVqZJHP9PhZuaVddN0FXQR9myjrXgFihIXarpRak9",
+      "source_page": "https://v1.rdembed.online/bandpe"
     },
     {
       "num": 32,
-      "name": "Abrir",
+      "name": "Band SP",
       "stream_type": "embed",
       "stream_id": 32,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/appletv6",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 31,
+      "direct_source": "https://v1.rdembed.online/__play/bandsp?pt=eyJqdGkiOiI3Y21sdWxxN2h1ajk4NnhjZ3prdWdndzMiLCJleHAiOjE3OTY5MzE5NDksImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYmFuZHNwIiwicHRoIjoiL2JhbmRzcCIsInJuZCI6IkJTb3ZrYjZ5OHEzbiJ9.7ad397abe26494d42390b1e0d01d1d60a49726968b127e238483ea4ae5d16373&pc=eyJ0b2siOiJkNGIzNGM4MDA2YzY3MTgwZDUxNzg4NzcxZGNhN2MyZTg0YTUxOWEwN2NiZTJlMWMxZDliN2I5NjVhMmM3MWNmIiwic2xnIjoiYmFuZHNwIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NDl9.aabfbcf48aab52bb8c70f927899fd1c0204a1a1e50852c0181caca480767b820&ib=QP3QxhpqrLZRELJx7HwOm07tGfmBB9sMY180WAZzOvEshOefQQ6B1WOsURIwJB4lgro6gIp4nx075EdrXHq3dU",
+      "source_page": "https://v1.rdembed.online/bandsp"
     },
     {
       "num": 33,
-      "name": "Abrir",
+      "name": "Band Sports",
       "stream_type": "embed",
       "stream_id": 33,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/argentinanews",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 32,
+      "direct_source": "https://v1.rdembed.online/__play/bandsports?pt=eyJqdGkiOiIxZXlseGh3cXk0bW5ycXNxYWZuM3R1ZXoiLCJleHAiOjE3OTY5MzE5NTAsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYmFuZHNwb3J0cyIsInB0aCI6Ii9iYW5kc3BvcnRzIiwicm5kIjoiNEtJclpubzFqSHNtIn0.41e869c1040cd06496cbebdfaee04c13ee39768efc1e46a4677df24c0e1b8741&pc=eyJ0b2siOiI0ODY4ZjQ0YzQzZWIyMmI2NzExYzYyMjM2Mzk3NzQ4NWVjMTJjNDBjNjQxNzBjMTMwN2JiNDY2ZGQ0MzlkZWE3Iiwic2xnIjoiYmFuZHNwb3J0cyIsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwiZXhwIjoxNzk2OTMxOTUwfQ.ec16a81804844356397e786717050fb8342d3853c2773db206488fa6a0db1ebb&ib=OJHXUQ6gEOmeStYPB4QEreM2FwTUDg7uqZ2ASKA88wXLePksiTsFTW9hGrOMZQdVdZg8rShckqeVRxW81vbD4iNm",
+      "source_page": "https://v1.rdembed.online/bandsports"
     },
     {
       "num": 34,
-      "name": "Abrir",
+      "name": "Bis",
       "stream_type": "embed",
       "stream_id": 34,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/arte1",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 33,
+      "direct_source": "https://v1.rdembed.online/__play/bis?pt=eyJqdGkiOiI3MWdoc2toanhoMmJwaGttdWtkczQ0a28iLCJleHAiOjE3OTY5MzE5NTAsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYmlzIiwicHRoIjoiL2JpcyIsInJuZCI6IkRXc1lldlAzaHZLWSJ9.f4f9aab1e6ab7357a444b64cce3b3fe9883da623fa7fb0a3ebc222336822d1bb&pc=eyJ0b2siOiI4NzAyYWFmZTZhZTk2NjgxMTY3NmMwZDQ5ZDRhZWFlMDlmYTFhNTg5NTQ1M2FkMmZiYjBlMDI4NzcyYTI3NzIzIiwic2xnIjoiYmlzIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NTB9.970ce6a3361ddb52d998d11f5fcf8680671a18a842fe4bc5e10bc24b7b8b4444&ib=Jn8RmJlZMNCT19O4mAEaYEpa9I2QX4eTcAGG7XV2fw1HIpQIoebKAJwIwXbGwbj1fdQRNZABGzFfoVl",
+      "source_page": "https://v1.rdembed.online/bis"
     },
     {
       "num": 35,
-      "name": "Abrir",
+      "name": "Bloomberg",
       "stream_type": "embed",
       "stream_id": 35,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/assimeportugal",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 34,
+      "direct_source": "https://v1.rdembed.online/__play/bloomberg?pt=eyJqdGkiOiIxNjBqbGlsd2xrenhua2NxdnlwZzhmcmsiLCJleHAiOjE3OTY5MzE5NTAsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiYmxvb21iZXJnIiwicHRoIjoiL2Jsb29tYmVyZyIsInJuZCI6Ik4zNGNFWGFlbEZibiJ9.1bfa45e1ce5f6f3d1376a61ecef55c99a4d10670bbeff985445b6573ad1d6a7b&pc=eyJ0b2siOiIxMTYxYTYzMmNmNzc2ZDM1MjNmZDUwZGMyNjRjNmZlNzE2YjgwMjE2M2RiMWQwMGY3YzFiODJmMjNjODBhNzY0Iiwic2xnIjoiYmxvb21iZXJnIiwiZG9tIjoidjEucmRlbWJlZC5vbmxpbmUiLCJleHAiOjE3OTY5MzE5NTB9.4b6a44f742100eebb2e683a92dc2e4c7ecffa0bd860d5d5325b22cec218b64e1&ib=AquuDXbeqeya2ctQtSSn44MgT2w936NdrAcvk57GFbU0GQpHgmwhLx0Co3HD5f2LhyGfN976Z8fewRVhpkPaL",
+      "source_page": "https://v1.rdembed.online/bloomberg"
     },
     {
       "num": 36,
-      "name": "Abrir",
+      "name": "Canal 11 (PT)",
       "stream_type": "embed",
       "stream_id": 36,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/axn",
-      "source_page": "https://reidosembeds.lat/"
+      "category_id": 35,
+      "direct_source": "https://v1.rdembed.online/__play/canal11?pt=eyJqdGkiOiJ1YWV4dmVxdHRhenBhZHV4b2Y4ZGUyem8iLCJleHAiOjE3OTY5MzE5NTEsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwic2xnIjoiY2FuYWwxMSIsInB0aCI6Ii9jYW5hbDExIiwicm5kIjoiZXB6VUFyNjZ3ZGNLIn0.456bbcc37a579601f1a7f015742ca357026efffdf1599750abbb6518c3af0050&pc=eyJ0b2siOiIxNDFhMTVjMTk5ZmU0NDI1ZTQwMjdlYzA4OGEwMTZmNjQ3YmJkODIzZGFlYjE5ZGYyNmE5NjJkMmE3YWEwOWZlIiwic2xnIjoiY2FuYWwxMSIsImRvbSI6InYxLnJkZW1iZWQub25saW5lIiwiZXhwIjoxNzk2OTMxOTUxfQ.4f67c49e3a4ad84da017e5b76526f5104282b1e39fe69c0dbb6c1f50f84b0014&ib=PagU3U0Gt9gPuqdLdsQxqw5sOi0yZg1SwTxLp3L6dQqGp5xw00KAXZ5ew43PqQVLiKLPdO9gAAfpKmG",
+      "source_page": "https://v1.rdembed.online/canal11"
     },
     {
       "num": 37,
-      "name": "Abrir",
+      "name": "24 Horas",
       "stream_type": "embed",
       "stream_id": 37,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/bandba",
+      "category_id": 36,
+      "direct_source": "https://reidosembeds.lat?genre=24-horas",
       "source_page": "https://reidosembeds.lat/"
     },
     {
       "num": 38,
-      "name": "Abrir",
+      "name": "A Fazenda",
       "stream_type": "embed",
       "stream_id": 38,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/bandmg",
+      "category_id": 36,
+      "direct_source": "https://reidosembeds.lat?genre=a-fazenda",
       "source_page": "https://reidosembeds.lat/"
     },
     {
       "num": 39,
-      "name": "Abrir",
+      "name": "Adulto",
       "stream_type": "embed",
       "stream_id": 39,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/bandnews",
-      "source_page": "https://reidosembeds.lat/"
-    },
-    {
-      "num": 40,
-      "name": "Abrir",
-      "stream_type": "embed",
-      "stream_id": 40,
-      "stream_icon": "",
-      "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/bandpa",
-      "source_page": "https://reidosembeds.lat/"
-    },
-    {
-      "num": 41,
-      "name": "Abrir",
-      "stream_type": "embed",
-      "stream_id": 41,
-      "stream_icon": "",
-      "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/bandpb",
-      "source_page": "https://reidosembeds.lat/"
-    },
-    {
-      "num": 42,
-      "name": "Abrir",
-      "stream_type": "embed",
-      "stream_id": 42,
-      "stream_icon": "",
-      "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/bandpe",
-      "source_page": "https://reidosembeds.lat/"
-    },
-    {
-      "num": 43,
-      "name": "Abrir",
-      "stream_type": "embed",
-      "stream_id": 43,
-      "stream_icon": "",
-      "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/bandsp",
-      "source_page": "https://reidosembeds.lat/"
-    },
-    {
-      "num": 44,
-      "name": "Abrir",
-      "stream_type": "embed",
-      "stream_id": 44,
-      "stream_icon": "",
-      "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/bandsports",
-      "source_page": "https://reidosembeds.lat/"
-    },
-    {
-      "num": 45,
-      "name": "Abrir",
-      "stream_type": "embed",
-      "stream_id": 45,
-      "stream_icon": "",
-      "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/bis",
-      "source_page": "https://reidosembeds.lat/"
-    },
-    {
-      "num": 46,
-      "name": "Abrir",
-      "stream_type": "embed",
-      "stream_id": 46,
-      "stream_icon": "",
-      "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/bloomberg",
-      "source_page": "https://reidosembeds.lat/"
-    },
-    {
-      "num": 47,
-      "name": "Abrir",
-      "stream_type": "embed",
-      "stream_id": 47,
-      "stream_icon": "",
-      "epg_channel_id": "",
-      "category_id": 10,
-      "direct_source": "https://v1.rdembed.online/canal11",
-      "source_page": "https://reidosembeds.lat/"
-    },
-    {
-      "num": 48,
-      "name": "Adulto",
-      "stream_type": "embed",
-      "stream_id": 48,
-      "stream_icon": "",
-      "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=adulto",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 49,
+      "num": 40,
       "name": "Agenda",
       "stream_type": "embed",
-      "stream_id": 49,
+      "stream_id": 40,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat/agenda",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 50,
+      "num": 41,
       "name": "Animes",
       "stream_type": "embed",
-      "stream_id": 50,
+      "stream_id": 41,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=animes",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 51,
+      "num": 42,
       "name": "API Docs",
       "stream_type": "embed",
-      "stream_id": 51,
+      "stream_id": 42,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat/doc",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 52,
+      "num": 43,
       "name": "Canais Abertos",
       "stream_type": "embed",
-      "stream_id": 52,
+      "stream_id": 43,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=canais-abertos",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 53,
+      "num": 44,
       "name": "Desenhos",
       "stream_type": "embed",
-      "stream_id": 53,
+      "stream_id": 44,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=desenhos",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 54,
+      "num": 45,
       "name": "Documentários",
       "stream_type": "embed",
-      "stream_id": 54,
+      "stream_id": 45,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=documentarios",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 55,
+      "num": 46,
       "name": "Esportes",
       "stream_type": "embed",
-      "stream_id": 55,
+      "stream_id": 46,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=esportes",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 56,
+      "num": 47,
       "name": "Filmes",
       "stream_type": "embed",
-      "stream_id": 56,
+      "stream_id": 47,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=filmes",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 57,
+      "num": 48,
       "name": "Globo",
       "stream_type": "embed",
-      "stream_id": 57,
+      "stream_id": 48,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=globo",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 58,
+      "num": 49,
       "name": "Gospel",
       "stream_type": "embed",
-      "stream_id": 58,
+      "stream_id": 49,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=gospel",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 59,
+      "num": 50,
       "name": "Guia de TV",
       "stream_type": "embed",
-      "stream_id": 59,
+      "stream_id": 50,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat/guia",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 60,
+      "num": 51,
       "name": "Infantil",
       "stream_type": "embed",
-      "stream_id": 60,
+      "stream_id": 51,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=infantil",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 61,
+      "num": 52,
       "name": "Inglês",
       "stream_type": "embed",
-      "stream_id": 61,
+      "stream_id": 52,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=ingles",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 62,
+      "num": 53,
       "name": "Internacionais",
       "stream_type": "embed",
-      "stream_id": 62,
+      "stream_id": 53,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=internacionais",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 63,
+      "num": 54,
       "name": "MiamiTV",
       "stream_type": "embed",
-      "stream_id": 63,
+      "stream_id": 54,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=miamitv",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 64,
+      "num": 55,
       "name": "Notícias",
       "stream_type": "embed",
-      "stream_id": 64,
+      "stream_id": 55,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=noticias",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 65,
+      "num": 56,
       "name": "Realitys",
       "stream_type": "embed",
-      "stream_id": 65,
+      "stream_id": 56,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=realitys",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 66,
+      "num": 57,
       "name": "Séries",
       "stream_type": "embed",
-      "stream_id": 66,
+      "stream_id": 57,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=series",
       "source_page": "https://reidosembeds.lat/"
     },
     {
-      "num": 67,
+      "num": 58,
       "name": "Variedades",
       "stream_type": "embed",
-      "stream_id": 67,
+      "stream_id": 58,
       "stream_icon": "",
       "epg_channel_id": "",
-      "category_id": 10,
+      "category_id": 36,
       "direct_source": "https://reidosembeds.lat?genre=variedades",
       "source_page": "https://reidosembeds.lat/"
     }
