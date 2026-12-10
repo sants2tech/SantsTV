@@ -20,12 +20,12 @@ from bs4 import BeautifulSoup
 
 SOURCE_URL = os.getenv("SOURCE_URL", "https://v1.rdembed.online/")
 OUTPUT_DIR = Path(os.getenv("OUTPUT_DIR", "public/rdembed"))
-MAX_PAGES = max(1, int(os.getenv("MAX_PAGES", "160")))
+MAX_PAGES = max(1, int(os.getenv("MAX_PAGES", "450")))
 TIMEOUT = 22
 SKIP_TEXT = {
     "home", "início", "inicio", "sobre", "contato", "contact", "login",
     "entrar", "sair", "next", "previous", "anterior", "próximo", "proximo",
-    "mais", "ver mais", "menu", "página inicial", "pagina inicial"
+    "mais", "ver mais", "menu", "página inicial", "pagina inicial", "abrir", "assistir", "watch", "play"
 }
 MEDIA_EXT = (".m3u8", ".mpd", ".mp4", ".mkv", ".ts", ".webm")
 ASSET_EXT = (".jpg", ".jpeg", ".png", ".gif", ".webp", ".css", ".js", ".svg", ".ico", ".woff", ".woff2", ".pdf")
@@ -185,9 +185,13 @@ def scrape() -> tuple[list[dict], list[str], list[str]]:
                 path = urlparse(target).path.lower()
                 if any(path.endswith(ext) for ext in ASSET_EXT):
                     continue
-                if is_pagination(target, text) or any(k in (text + " " + path).lower() for k in ("canal", "categoria", "page", "pagina", "página", "tv", "ao-vivo", "ao_vivo")):
-                    if target not in queue:
-                        queue.append(target)
+                # O índice pode rotular todos os cartões apenas como "Abrir".
+                # Por isso, enfileira todas as páginas internas do host original,
+                # mas nunca os endpoints temporários de player (/__play/).
+                if path.startswith("/__play/") or path.startswith("/embed/"):
+                    continue
+                if target not in queue:
+                    queue.append(target)
             time.sleep(0.25)
         except Exception as exc:
             errors.append(f"{url}: {type(exc).__name__}: {str(exc)[:180]}")
