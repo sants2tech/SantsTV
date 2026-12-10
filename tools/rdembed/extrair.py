@@ -36,6 +36,59 @@ session = requests.Session()
 retry = Retry(total=3, connect=3, read=2, backoff_factor=2, status_forcelist=(429, 500, 502, 503, 504), allowed_methods=frozenset(["GET"]), respect_retry_after_header=True)
 session.mount("https://", HTTPAdapter(max_retries=retry))
 session.mount("http://", HTTPAdapter(max_retries=retry))
+
+MEDIA_URL_RE = re.compile(
+    r"""(?P<url>(?:https?:)?//[^\s"'<>\\]+?\.(?:m3u8|mpd|mp4|mkv|ts|webm)(?:\?[^\s"'<>\\]*)?|/(?:[^\s"'<>\\]+/)*[^\s"'<>\\]+?\.(?:m3u8|mpd|mp4|mkv|ts|webm)(?:\?[^\s"'<>\\]*)?)""",
+    re.I,
+)
+
+def public_media_candidates(soup: BeautifulSoup, base: str) -> list[str]:
+    """Localiza URLs de mídia explicitamente expostas no HTML público."""
+    values = []
+    for node in soup.find_all(True):
+        for attr in ("src", "href", "data-src", "data-url", "data-hls", "data-stream", "content"):
+            raw = node.get(attr)
+            if isinstance(raw, str) and raw.strip():
+                values.append(raw.strip())
+    for script in soup.find_all("script"):
+        values.append(script.get_text() or "")
+    found = []
+    for value in values:
+        for match in MEDIA_URL_RE.finditer(value):
+            raw = match.group("url").rstrip("),;]")
+            candidate = clean_url(urljoin(base, raw))
+            parsed = urlparse(candidate)
+            if parsed.scheme in ("http", "https") and parsed.path.lower().endswith(MEDIA_EXT):
+                if candidate not in found:
+                    found.append(candidate)
+    return found
+
+def validate_public_stream(url: str) -> tuple[bool, str]:
+    """Valida uma URL pública sem contornar autenticação, assinatura ou DRM."""
+    try:
+        response = session.get(url, headers={"Range": "bytes=0-4095"},
+                              timeout=TIMEOUT, stream=True, allow_redirects=True)
+        status = response.status_code
+        content_type = response.headers.get("content-type", "").lower()
+        chunk = next(response.iter_content(4096), b"")
+        final_url = response.url
+        response.close()
+        if status not in (200, 206):
+            return False, f"HTTP {status}"
+        path = urlparse(final_url).path.lower()
+        if path.endswith(".m3u8"):
+            ok = b"#EXTM3U" in chunk
+            return ok, "HLS validado" if ok else "resposta sem #EXTM3U"
+        if path.endswith(".mpd"):
+            ok = b"<MPD" in chunk or b":MPD" in chunk
+            return ok, "DASH validado" if ok else "resposta sem MPD"
+        if path.endswith((".mp4", ".mkv", ".ts", ".webm")):
+            ok = content_type.startswith("video/") or "octet-stream" in content_type or chunk.startswith((b"\x00\x00\x00", b"\x1aE\xdf\xa3", b"G"))
+            return ok, f"mídia validada ({content_type or 'MIME ausente'})" if ok else f"MIME incompatível: {content_type}"
+        return False, "extensão não suportada"
+    except Exception as exc:
+        return False, f"{type(exc).__name__}: {str(exc)[:140]}"
+
 session.headers.update({
     "User-Agent": "Mozilla/5.0 (compatible; SantsTVCatalogBot/1.0; +https://github.com/sants2tech/SantsTV)",
     "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.7",
@@ -159,20 +212,25 @@ def scrape() -> tuple[list[dict], list[str], list[str]]:
                     "source_page": stable_url,
                 }
 
-            # Registra apenas links diretos de mídia; links de navegação não são canais.
-            for a in soup.select("a[href]"):
-                target = clean_url(urljoin(final_url, a.get("href", "").strip()))
-                if not target.startswith(("http://", "https://")):
+            # Captura somente URLs de mídia explícitas no HTML público.
+            # Não consulta APIs privadas nem tenta obter/renovar tokens protegidos.
+            for target in public_media_candidates(soup, final_url):
+                valid, validation = validate_public_stream(target)
+                if not valid:
+                    errors.append(f"Stream não validado {target}: {validation}")
                     continue
-                if urlparse(target).path.lower().endswith(MEDIA_EXT):
-                    label = " ".join(a.get_text(" ", strip=True).split()) or Path(urlparse(target).path).name
-                    records[target] = {
-                        "name": label[:120],
-                        "category": current_category,
-                        "url": target,
-                        "type": "direct",
-                        "source_page": final_url,
-                    }
+                label = category_for(soup)
+                if not label or label == "Sem categoria":
+                    label = Path(urlparse(target).path).name
+                records[target] = {
+                    "name": label[:120],
+                    "category": current_category,
+                    "url": target,
+                    "type": "direct",
+                    "validated": True,
+                    "validation": validation,
+                    "source_page": final_url,
+                }
 
             # Segue páginas públicas internas de ambos os hosts quando há redirecionamento
             # (o índice pode estar em reidosembeds.lat e os players em v1.rdembed.online).
@@ -242,18 +300,26 @@ def write_outputs(channels: list[dict], pages: list[str], errors: list[str]) -> 
         "categories": categories,
         "channels": channels,
         "crawl": {"pages_visited": len(pages), "errors": errors},
-        "notice": "URLs de iframe são embeds, não necessariamente streams IPTV diretos."
+        "notice": "canais.m3u contém apenas streams diretos validados; páginas e iframes ficam em embeds.m3u."
     }
     (OUTPUT_DIR / "canais.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # M3U inclui os endereços públicos catalogados. Clientes IPTV podem não reproduzir iframes.
+    # Lista principal: somente streams diretos validados.
     lines = ["#EXTM3U"]
-    for index, channel in enumerate(channels, 1):
+    for index, channel in enumerate(direct, 1):
         name = channel["name"].replace('"', "'")
         group = channel["category"].replace('"', "'")
-        lines.append(f'#EXTINF:-1 tvg-id="rdembed-{index}" group-title="{group}" type="{channel["type"]}",{name}')
+        lines.append(f'#EXTINF:-1 tvg-id="rdembed-{index}" group-title="{group}",{name}')
         lines.append(channel["url"])
     (OUTPUT_DIR / "canais.m3u").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    # Páginas incorporadas ficam em playlist separada e não são streams diretos.
+    embed_lines = ["#EXTM3U"]
+    for index, channel in enumerate(embeds, 1):
+        name = channel["name"].replace('"', "'")
+        group = channel["category"].replace('"', "'")
+        embed_lines.extend([f'#EXTINF:-1 tvg-id="rdembed-embed-{index}" group-title="{group}",{name}', channel["url"]])
+    (OUTPUT_DIR / "embeds.m3u").write_text("\n".join(embed_lines) + "\n", encoding="utf-8")
 
     category_ids = {name: idx for idx, name in enumerate(categories, 1)}
     xtream_channels = []
@@ -335,9 +401,9 @@ $('search').addEventListener('input',render);$('category').addEventListener('cha
         f"- Erros de acesso: {len(errors)}",
         "",
         "## Limitações",
-        "- O extrator coleta apenas links publicamente expostos nas páginas consultadas.",
+        "- O extrator coleta URLs de mídia explicitamente expostas no HTML público e valida a resposta.",
         "- Iframes permanecem como embeds; não há extração de tokens, DRM ou fontes protegidas.",
-        "- M3U pode não reproduzir embeds em aplicativos IPTV tradicionais.",
+        "- canais.m3u contém somente streams diretos validados; embeds.m3u mantém páginas de incorporação separadas.",
         "- xtream-catalog.json é um catálogo de importação, não um servidor Xtream Codes.",
         "",
         "## Erros",
