@@ -16,6 +16,8 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse, urldefrag, parse_qs
 
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 
 SOURCE_URL = os.getenv("SOURCE_URL", "https://v1.rdembed.online/")
@@ -31,6 +33,9 @@ MEDIA_EXT = (".m3u8", ".mpd", ".mp4", ".mkv", ".ts", ".webm")
 ASSET_EXT = (".jpg", ".jpeg", ".png", ".gif", ".webp", ".css", ".js", ".svg", ".ico", ".woff", ".woff2", ".pdf")
 
 session = requests.Session()
+retry = Retry(total=3, connect=3, read=2, backoff_factor=2, status_forcelist=(429, 500, 502, 503, 504), allowed_methods=frozenset(["GET"]), respect_retry_after_header=True)
+session.mount("https://", HTTPAdapter(max_retries=retry))
+session.mount("http://", HTTPAdapter(max_retries=retry))
 session.headers.update({
     "User-Agent": "Mozilla/5.0 (compatible; SantsTVCatalogBot/1.0; +https://github.com/sants2tech/SantsTV)",
     "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.7",
@@ -197,9 +202,34 @@ def scrape() -> tuple[list[dict], list[str], list[str]]:
     result = sorted(records.values(), key=lambda x: (x["category"].casefold(), x["name"].casefold()))
     return result, sorted(visited), errors
 
+def inferred_category(name: str, fallback: str) -> str:
+    value = name.casefold()
+    rules = [
+        ("Adulto", ("adult", "playboy", "sexy", "sex", "penthouse", "venus", "miamitv")),
+        ("Esportes", ("sport", "espn", "premiere", "dazn", "ufc", "combate", "futebol", "fifa", "nba", "nfl", "canalgoat", "cazé", "caze")),
+        ("Notícias", ("news", "cnn", "bloomberg", "jovem pan", "globonews", "record news", "sbt news", "al jazeera", "euronews")),
+        ("Gospel", ("gospel", "canção nova", "cancao nova", "evangelizar", "maanaim", "novo tempo", "pai eterno", "aparecida", "rede vida")),
+        ("Infantil e desenhos", ("kids", "disney", "cartoon", "nick", "nickelodeon", "ratimbum", "chaves", "chapolin", "dragon ball", "irmao do jorel", "irmão do jorel", "toon")),
+        ("Documentários", ("discovery", "history", "animal planet", "nat geo", "national geographic", "document", "hgtv", "fishtv")),
+        ("Canais abertos", ("globo", "sbt", "record", "band", "tv brasil", "cultura", "gazeta", "rede tv")),
+        ("Filmes e séries", ("telecine", "hbo", "cinemax", "axn", "amc", "universal", "warner", "tnt", "paramount", "sony", "space", "megapix", "film", "series", "séries")),
+        ("Música e variedades", ("mtv", "music", "bis", "trace", "woohoo", "fashion", "food network", "variedades")),
+        ("Internacionais", ("(es)", "(pt)", "(en)", "argentina", "portugal", "tyc", "winsports")),
+        ("Reality e entretenimento", ("fazenda", "bbb", "reality", "masterchef", "24h")),
+    ]
+    for category, keywords in rules:
+        if any(keyword in value for keyword in keywords):
+            return category
+    if fallback and fallback.casefold() not in {name.casefold(), "rei dos embeds", "sem categoria"}:
+        return fallback
+    return "Outros"
+
+
 def write_outputs(channels: list[dict], pages: list[str], errors: list[str]) -> None:
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     now = datetime.now(timezone.utc).isoformat()
+    for channel in channels:
+        channel["category"] = inferred_category(channel["name"], channel["category"])
     categories = sorted({c["category"] for c in channels})
     direct = [c for c in channels if c["type"] == "direct"]
     embeds = [c for c in channels if c["type"] == "embed"]
