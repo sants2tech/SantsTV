@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:10:41.093444+00:00",
+  "generated_at": "2026-12-22T23:15:38.574889+00:00",
   "source": "https://v1.rdembed.online/",
   "categories": [
     {
@@ -353,25 +353,25 @@
     },
     {
       "num": 23,
-      "name": "Player do evento - Al Riyadh x Al Hilal",
+      "name": "Player do evento - Al Ittihad x Al Shabab",
       "stream_type": "embed",
       "stream_id": 23,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=bandsports",
-      "source_page": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=bandsports"
+      "direct_source": "https://reidosembeds.lat/eventos/al-ittihad-x-al-shabab?op=sportv2",
+      "source_page": "https://reidosembeds.lat/eventos/al-ittihad-x-al-shabab?op=sportv2"
     },
     {
       "num": 24,
-      "name": "Player do evento - Al Riyadh x Al Hilal",
+      "name": "Player do evento - Al Ittihad x Al Shabab",
       "stream_type": "embed",
       "stream_id": 24,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=canalgoat",
-      "source_page": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=canalgoat"
+      "direct_source": "https://reidosembeds.lat/eventos/al-ittihad-x-al-shabab?op=xsports",
+      "source_page": "https://reidosembeds.lat/eventos/al-ittihad-x-al-shabab?op=xsports"
     },
     {
       "num": 25,
@@ -381,8 +381,8 @@
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=canalgoat2",
-      "source_page": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=canalgoat2"
+      "direct_source": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=bandsports",
+      "source_page": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=bandsports"
     },
     {
       "num": 26,
@@ -392,30 +392,30 @@
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=canalgoat3",
-      "source_page": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=canalgoat3"
+      "direct_source": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=canalgoat",
+      "source_page": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=canalgoat"
     },
     {
       "num": 27,
-      "name": "Player do evento - Athletic Bilbao x Bétis",
+      "name": "Player do evento - Al Riyadh x Al Hilal",
       "stream_type": "embed",
       "stream_id": 27,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/athletic-bilbao-x-betis?op=sportynet",
-      "source_page": "https://reidosembeds.lat/eventos/athletic-bilbao-x-betis?op=sportynet"
+      "direct_source": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=canalgoat2",
+      "source_page": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=canalgoat2"
     },
     {
       "num": 28,
-      "name": "Player do evento - Athletic Bilbao x Bétis",
+      "name": "Player do evento - Al Riyadh x Al Hilal",
       "stream_type": "embed",
       "stream_id": 28,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/athletic-bilbao-x-betis?op=sportynet2",
-      "source_page": "https://reidosembeds.lat/eventos/athletic-bilbao-x-betis?op=sportynet2"
+      "direct_source": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=canalgoat3",
+      "source_page": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal?op=canalgoat3"
     },
     {
       "num": 29,
@@ -425,30 +425,30 @@
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/athletic-bilbao-x-betis?op=sportynet3",
-      "source_page": "https://reidosembeds.lat/eventos/athletic-bilbao-x-betis?op=sportynet3"
+      "direct_source": "https://reidosembeds.lat/eventos/athletic-bilbao-x-betis?op=sportynet",
+      "source_page": "https://reidosembeds.lat/eventos/athletic-bilbao-x-betis?op=sportynet"
     },
     {
       "num": 30,
-      "name": "Player do evento - Celta Vigo B x Eldense",
+      "name": "Player do evento - Athletic Bilbao x Bétis",
       "stream_type": "embed",
       "stream_id": 30,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn",
-      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn"
+      "direct_source": "https://reidosembeds.lat/eventos/athletic-bilbao-x-betis?op=sportynet2",
+      "source_page": "https://reidosembeds.lat/eventos/athletic-bilbao-x-betis?op=sportynet2"
     },
     {
       "num": 31,
-      "name": "Player do evento - Celta Vigo B x Eldense",
+      "name": "Player do evento - Athletic Bilbao x Bétis",
       "stream_type": "embed",
       "stream_id": 31,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn2",
-      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn2"
+      "direct_source": "https://reidosembeds.lat/eventos/athletic-bilbao-x-betis?op=sportynet3",
+      "source_page": "https://reidosembeds.lat/eventos/athletic-bilbao-x-betis?op=sportynet3"
     },
     {
       "num": 32,
@@ -458,8 +458,8 @@
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn3",
-      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn3"
+      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn",
+      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn"
     },
     {
       "num": 33,
@@ -469,8 +469,8 @@
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn4",
-      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn4"
+      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn2",
+      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn2"
     },
     {
       "num": 34,
@@ -480,8 +480,8 @@
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn5",
-      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn5"
+      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn3",
+      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn3"
     },
     {
       "num": 35,
@@ -491,8 +491,8 @@
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn6",
-      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn6"
+      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn4",
+      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn4"
     },
     {
       "num": 36,
@@ -502,8 +502,8 @@
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn7",
-      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn7"
+      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn5",
+      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn5"
     },
     {
       "num": 37,
@@ -513,8 +513,8 @@
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn8",
-      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn8"
+      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn6",
+      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn6"
     },
     {
       "num": 38,
@@ -524,8 +524,8 @@
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
-      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn9",
-      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn9"
+      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn7",
+      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn7"
     },
     {
       "num": 39,
@@ -535,14 +535,36 @@
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 2,
+      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn8",
+      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn8"
+    },
+    {
+      "num": 40,
+      "name": "Player do evento - Celta Vigo B x Eldense",
+      "stream_type": "embed",
+      "stream_id": 40,
+      "stream_icon": "",
+      "epg_channel_id": "",
+      "category_id": 2,
+      "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn9",
+      "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn9"
+    },
+    {
+      "num": 41,
+      "name": "Player do evento - Celta Vigo B x Eldense",
+      "stream_type": "embed",
+      "stream_id": 41,
+      "stream_icon": "",
+      "epg_channel_id": "",
+      "category_id": 2,
       "direct_source": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn10",
       "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense?op=dazn10"
     },
     {
-      "num": 40,
+      "num": 42,
       "name": "Agro Canal",
       "stream_type": "embed",
-      "stream_id": 40,
+      "stream_id": 42,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -550,10 +572,10 @@
       "source_page": "https://v1.rdembed.online/agrocanal"
     },
     {
-      "num": 41,
+      "num": 43,
       "name": "Agro Mais",
       "stream_type": "embed",
-      "stream_id": 41,
+      "stream_id": 43,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -561,10 +583,10 @@
       "source_page": "https://v1.rdembed.online/agromais"
     },
     {
-      "num": 42,
+      "num": 44,
       "name": "Player do evento - Al Ittihad x Al Shabab",
       "stream_type": "embed",
-      "stream_id": 42,
+      "stream_id": 44,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 3,
@@ -572,10 +594,10 @@
       "source_page": "https://reidosembeds.lat/eventos/al-ittihad-x-al-shabab"
     },
     {
-      "num": 43,
+      "num": 45,
       "name": "Player do evento - Al Riyadh x Al Hilal",
       "stream_type": "embed",
-      "stream_id": 43,
+      "stream_id": 45,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 4,
@@ -583,10 +605,10 @@
       "source_page": "https://reidosembeds.lat/eventos/al-riyadh-x-al-hilal"
     },
     {
-      "num": 44,
+      "num": 46,
       "name": "Amazon Sat",
       "stream_type": "embed",
-      "stream_id": 44,
+      "stream_id": 46,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -594,10 +616,10 @@
       "source_page": "https://v1.rdembed.online/amazonsat"
     },
     {
-      "num": 45,
+      "num": 47,
       "name": "amc",
       "stream_type": "embed",
-      "stream_id": 45,
+      "stream_id": 47,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -605,10 +627,10 @@
       "source_page": "https://v1.rdembed.online/amc"
     },
     {
-      "num": 46,
+      "num": 48,
       "name": "Animal Planet",
       "stream_type": "embed",
-      "stream_id": 46,
+      "stream_id": 48,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 9,
@@ -616,10 +638,10 @@
       "source_page": "https://v1.rdembed.online/animalplanet"
     },
     {
-      "num": 47,
+      "num": 49,
       "name": "AnimeTV",
       "stream_type": "embed",
-      "stream_id": 47,
+      "stream_id": 49,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -627,10 +649,10 @@
       "source_page": "https://v1.rdembed.online/animetv"
     },
     {
-      "num": 48,
+      "num": 50,
       "name": "Apple TV",
       "stream_type": "embed",
-      "stream_id": 48,
+      "stream_id": 50,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -638,10 +660,10 @@
       "source_page": "https://v1.rdembed.online/appletv"
     },
     {
-      "num": 49,
+      "num": 51,
       "name": "Apple TV 2",
       "stream_type": "embed",
-      "stream_id": 49,
+      "stream_id": 51,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -649,10 +671,10 @@
       "source_page": "https://v1.rdembed.online/appletv2"
     },
     {
-      "num": 50,
+      "num": 52,
       "name": "Apple TV 3",
       "stream_type": "embed",
-      "stream_id": 50,
+      "stream_id": 52,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -660,10 +682,10 @@
       "source_page": "https://v1.rdembed.online/appletv3"
     },
     {
-      "num": 51,
+      "num": 53,
       "name": "Apple TV 4",
       "stream_type": "embed",
-      "stream_id": 51,
+      "stream_id": 53,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -671,10 +693,10 @@
       "source_page": "https://v1.rdembed.online/appletv4"
     },
     {
-      "num": 52,
+      "num": 54,
       "name": "Apple TV 5",
       "stream_type": "embed",
-      "stream_id": 52,
+      "stream_id": 54,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -682,10 +704,10 @@
       "source_page": "https://v1.rdembed.online/appletv5"
     },
     {
-      "num": 53,
+      "num": 55,
       "name": "Apple TV 6",
       "stream_type": "embed",
-      "stream_id": 53,
+      "stream_id": 55,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -693,10 +715,10 @@
       "source_page": "https://v1.rdembed.online/appletv6"
     },
     {
-      "num": 54,
+      "num": 56,
       "name": "Argentina News (ES)",
       "stream_type": "embed",
-      "stream_id": 54,
+      "stream_id": 56,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 17,
@@ -704,10 +726,10 @@
       "source_page": "https://v1.rdembed.online/argentinanews"
     },
     {
-      "num": 55,
+      "num": 57,
       "name": "Arte1",
       "stream_type": "embed",
-      "stream_id": 55,
+      "stream_id": 57,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -715,10 +737,10 @@
       "source_page": "https://v1.rdembed.online/arte1"
     },
     {
-      "num": 56,
+      "num": 58,
       "name": "Assim é Portugal (PT)",
       "stream_type": "embed",
-      "stream_id": 56,
+      "stream_id": 58,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 15,
@@ -726,10 +748,10 @@
       "source_page": "https://v1.rdembed.online/assimeportugal"
     },
     {
-      "num": 57,
+      "num": 59,
       "name": "Player do evento - Athletic Bilbao x Bétis",
       "stream_type": "embed",
-      "stream_id": 57,
+      "stream_id": 59,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 5,
@@ -737,10 +759,10 @@
       "source_page": "https://reidosembeds.lat/eventos/athletic-bilbao-x-betis"
     },
     {
-      "num": 58,
+      "num": 60,
       "name": "AXN",
       "stream_type": "embed",
-      "stream_id": 58,
+      "stream_id": 60,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -748,10 +770,10 @@
       "source_page": "https://v1.rdembed.online/axn"
     },
     {
-      "num": 59,
+      "num": 61,
       "name": "Band BA",
       "stream_type": "embed",
-      "stream_id": 59,
+      "stream_id": 61,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -759,10 +781,10 @@
       "source_page": "https://v1.rdembed.online/bandba"
     },
     {
-      "num": 60,
+      "num": 62,
       "name": "Band MG",
       "stream_type": "embed",
-      "stream_id": 60,
+      "stream_id": 62,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -770,10 +792,10 @@
       "source_page": "https://v1.rdembed.online/bandmg"
     },
     {
-      "num": 61,
+      "num": 63,
       "name": "Band News",
       "stream_type": "embed",
-      "stream_id": 61,
+      "stream_id": 63,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 17,
@@ -781,10 +803,10 @@
       "source_page": "https://v1.rdembed.online/bandnews"
     },
     {
-      "num": 62,
+      "num": 64,
       "name": "Band PA",
       "stream_type": "embed",
-      "stream_id": 62,
+      "stream_id": 64,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -792,10 +814,10 @@
       "source_page": "https://v1.rdembed.online/bandpa"
     },
     {
-      "num": 63,
+      "num": 65,
       "name": "Band PB",
       "stream_type": "embed",
-      "stream_id": 63,
+      "stream_id": 65,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -803,10 +825,10 @@
       "source_page": "https://v1.rdembed.online/bandpb"
     },
     {
-      "num": 64,
+      "num": 66,
       "name": "Band PE",
       "stream_type": "embed",
-      "stream_id": 64,
+      "stream_id": 66,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -814,10 +836,10 @@
       "source_page": "https://v1.rdembed.online/bandpe"
     },
     {
-      "num": 65,
+      "num": 67,
       "name": "Band SP",
       "stream_type": "embed",
-      "stream_id": 65,
+      "stream_id": 67,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -825,10 +847,10 @@
       "source_page": "https://v1.rdembed.online/bandsp"
     },
     {
-      "num": 66,
+      "num": 68,
       "name": "Band Sports",
       "stream_type": "embed",
-      "stream_id": 66,
+      "stream_id": 68,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -836,10 +858,10 @@
       "source_page": "https://v1.rdembed.online/bandsports"
     },
     {
-      "num": 67,
+      "num": 69,
       "name": "Bis",
       "stream_type": "embed",
-      "stream_id": 67,
+      "stream_id": 69,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 16,
@@ -847,10 +869,10 @@
       "source_page": "https://v1.rdembed.online/bis"
     },
     {
-      "num": 68,
+      "num": 70,
       "name": "Bloomberg",
       "stream_type": "embed",
-      "stream_id": 68,
+      "stream_id": 70,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 17,
@@ -858,10 +880,10 @@
       "source_page": "https://v1.rdembed.online/bloomberg"
     },
     {
-      "num": 69,
+      "num": 71,
       "name": "Canal 11 (PT)",
       "stream_type": "embed",
-      "stream_id": 69,
+      "stream_id": 71,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 15,
@@ -869,10 +891,10 @@
       "source_page": "https://v1.rdembed.online/canal11"
     },
     {
-      "num": 70,
+      "num": 72,
       "name": "Canal Brasil",
       "stream_type": "embed",
-      "stream_id": 70,
+      "stream_id": 72,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -880,10 +902,10 @@
       "source_page": "https://v1.rdembed.online/canalbrasil"
     },
     {
-      "num": 71,
+      "num": 73,
       "name": "Canal E!",
       "stream_type": "embed",
-      "stream_id": 71,
+      "stream_id": 73,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -891,10 +913,10 @@
       "source_page": "https://v1.rdembed.online/canale"
     },
     {
-      "num": 72,
+      "num": 74,
       "name": "Canal Goat",
       "stream_type": "embed",
-      "stream_id": 72,
+      "stream_id": 74,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -902,10 +924,10 @@
       "source_page": "https://v1.rdembed.online/canalgoat"
     },
     {
-      "num": 73,
+      "num": 75,
       "name": "Canal Goat 2",
       "stream_type": "embed",
-      "stream_id": 73,
+      "stream_id": 75,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -913,10 +935,10 @@
       "source_page": "https://v1.rdembed.online/canalgoat2"
     },
     {
-      "num": 74,
+      "num": 76,
       "name": "Canal Goat 3",
       "stream_type": "embed",
-      "stream_id": 74,
+      "stream_id": 76,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -924,10 +946,10 @@
       "source_page": "https://v1.rdembed.online/canalgoat3"
     },
     {
-      "num": 75,
+      "num": 77,
       "name": "Canal Gov",
       "stream_type": "embed",
-      "stream_id": 75,
+      "stream_id": 77,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -935,10 +957,10 @@
       "source_page": "https://v1.rdembed.online/canalgov"
     },
     {
-      "num": 76,
+      "num": 78,
       "name": "Canal Off",
       "stream_type": "embed",
-      "stream_id": 76,
+      "stream_id": 78,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -946,10 +968,10 @@
       "source_page": "https://v1.rdembed.online/canaloff"
     },
     {
-      "num": 77,
+      "num": 79,
       "name": "Canal Rural",
       "stream_type": "embed",
-      "stream_id": 77,
+      "stream_id": 79,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -957,10 +979,10 @@
       "source_page": "https://v1.rdembed.online/canalrural"
     },
     {
-      "num": 78,
+      "num": 80,
       "name": "Canal UOL",
       "stream_type": "embed",
-      "stream_id": 78,
+      "stream_id": 80,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -968,10 +990,10 @@
       "source_page": "https://v1.rdembed.online/canaluol"
     },
     {
-      "num": 79,
+      "num": 81,
       "name": "Cancao Nova",
       "stream_type": "embed",
-      "stream_id": 79,
+      "stream_id": 81,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 13,
@@ -979,10 +1001,10 @@
       "source_page": "https://v1.rdembed.online/cancao-nova"
     },
     {
-      "num": 80,
+      "num": 82,
       "name": "Cartoon Network",
       "stream_type": "embed",
-      "stream_id": 80,
+      "stream_id": 82,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 14,
@@ -990,10 +1012,10 @@
       "source_page": "https://v1.rdembed.online/cartoonnetwork"
     },
     {
-      "num": 81,
+      "num": 83,
       "name": "Cartoonito",
       "stream_type": "embed",
-      "stream_id": 81,
+      "stream_id": 83,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 14,
@@ -1001,10 +1023,10 @@
       "source_page": "https://v1.rdembed.online/cartoonito"
     },
     {
-      "num": 82,
+      "num": 84,
       "name": "Cazé TV",
       "stream_type": "embed",
-      "stream_id": 82,
+      "stream_id": 84,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1012,10 +1034,10 @@
       "source_page": "https://v1.rdembed.online/cazetv"
     },
     {
-      "num": 83,
+      "num": 85,
       "name": "Cazé TV 2",
       "stream_type": "embed",
-      "stream_id": 83,
+      "stream_id": 85,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1023,10 +1045,10 @@
       "source_page": "https://v1.rdembed.online/cazetv2"
     },
     {
-      "num": 84,
+      "num": 86,
       "name": "Cazé TV 3",
       "stream_type": "embed",
-      "stream_id": 84,
+      "stream_id": 86,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1034,10 +1056,10 @@
       "source_page": "https://v1.rdembed.online/cazetv3"
     },
     {
-      "num": 85,
+      "num": 87,
       "name": "Cazé TV 4",
       "stream_type": "embed",
-      "stream_id": 85,
+      "stream_id": 87,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1045,10 +1067,10 @@
       "source_page": "https://v1.rdembed.online/cazetv4"
     },
     {
-      "num": 86,
+      "num": 88,
       "name": "Cazé TV 5",
       "stream_type": "embed",
-      "stream_id": 86,
+      "stream_id": 88,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1056,10 +1078,10 @@
       "source_page": "https://v1.rdembed.online/cazetv5"
     },
     {
-      "num": 87,
+      "num": 89,
       "name": "Player do evento - Celta Vigo B x Eldense",
       "stream_type": "embed",
-      "stream_id": 87,
+      "stream_id": 89,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 7,
@@ -1067,10 +1089,10 @@
       "source_page": "https://reidosembeds.lat/eventos/celta-vigo-b-x-eldense"
     },
     {
-      "num": 88,
+      "num": 90,
       "name": "Player do evento - Chelsea x Aston Villa",
       "stream_type": "embed",
-      "stream_id": 88,
+      "stream_id": 90,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 8,
@@ -1078,10 +1100,10 @@
       "source_page": "https://reidosembeds.lat/eventos/chelsea-x-aston-villa"
     },
     {
-      "num": 89,
+      "num": 91,
       "name": "Cinemax",
       "stream_type": "embed",
-      "stream_id": 89,
+      "stream_id": 91,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -1089,10 +1111,10 @@
       "source_page": "https://v1.rdembed.online/cinemax"
     },
     {
-      "num": 90,
+      "num": 92,
       "name": "CNN Brasil",
       "stream_type": "embed",
-      "stream_id": 90,
+      "stream_id": 92,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 17,
@@ -1100,10 +1122,10 @@
       "source_page": "https://v1.rdembed.online/cnnbrasil"
     },
     {
-      "num": 91,
+      "num": 93,
       "name": "CNN Brasil Money",
       "stream_type": "embed",
-      "stream_id": 91,
+      "stream_id": 93,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 17,
@@ -1111,10 +1133,10 @@
       "source_page": "https://v1.rdembed.online/cnnbrasilmoney"
     },
     {
-      "num": 92,
+      "num": 94,
       "name": "CNN Portugal (PT)",
       "stream_type": "embed",
-      "stream_id": 92,
+      "stream_id": 94,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 17,
@@ -1122,10 +1144,10 @@
       "source_page": "https://v1.rdembed.online/cnnportugal"
     },
     {
-      "num": 93,
+      "num": 95,
       "name": "Com Brasil TV",
       "stream_type": "embed",
-      "stream_id": 93,
+      "stream_id": 95,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -1133,10 +1155,10 @@
       "source_page": "https://v1.rdembed.online/combrasiltv"
     },
     {
-      "num": 94,
+      "num": 96,
       "name": "Combate",
       "stream_type": "embed",
-      "stream_id": 94,
+      "stream_id": 96,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1144,10 +1166,10 @@
       "source_page": "https://v1.rdembed.online/combate"
     },
     {
-      "num": 95,
+      "num": 97,
       "name": "Cuaima (ES)",
       "stream_type": "embed",
-      "stream_id": 95,
+      "stream_id": 97,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 15,
@@ -1155,10 +1177,10 @@
       "source_page": "https://v1.rdembed.online/cuaima"
     },
     {
-      "num": 96,
+      "num": 98,
       "name": "Cultura Brasil",
       "stream_type": "embed",
-      "stream_id": 96,
+      "stream_id": 98,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -1166,10 +1188,10 @@
       "source_page": "https://v1.rdembed.online/cultura-brasil"
     },
     {
-      "num": 97,
+      "num": 99,
       "name": "Cultura FM",
       "stream_type": "embed",
-      "stream_id": 97,
+      "stream_id": 99,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -1177,10 +1199,10 @@
       "source_page": "https://v1.rdembed.online/cultura-fm"
     },
     {
-      "num": 98,
+      "num": 100,
       "name": "Curta!",
       "stream_type": "embed",
-      "stream_id": 98,
+      "stream_id": 100,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -1188,10 +1210,10 @@
       "source_page": "https://v1.rdembed.online/curta"
     },
     {
-      "num": 99,
+      "num": 101,
       "name": "Dazn",
       "stream_type": "embed",
-      "stream_id": 99,
+      "stream_id": 101,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1199,10 +1221,10 @@
       "source_page": "https://v1.rdembed.online/dazn"
     },
     {
-      "num": 100,
+      "num": 102,
       "name": "Dazn 10",
       "stream_type": "embed",
-      "stream_id": 100,
+      "stream_id": 102,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1210,10 +1232,10 @@
       "source_page": "https://v1.rdembed.online/dazn10"
     },
     {
-      "num": 101,
+      "num": 103,
       "name": "Dazn 2",
       "stream_type": "embed",
-      "stream_id": 101,
+      "stream_id": 103,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1221,10 +1243,10 @@
       "source_page": "https://v1.rdembed.online/dazn2"
     },
     {
-      "num": 102,
+      "num": 104,
       "name": "Dazn 3",
       "stream_type": "embed",
-      "stream_id": 102,
+      "stream_id": 104,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1232,10 +1254,10 @@
       "source_page": "https://v1.rdembed.online/dazn3"
     },
     {
-      "num": 103,
+      "num": 105,
       "name": "Dazn 4",
       "stream_type": "embed",
-      "stream_id": 103,
+      "stream_id": 105,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1243,10 +1265,10 @@
       "source_page": "https://v1.rdembed.online/dazn4"
     },
     {
-      "num": 104,
+      "num": 106,
       "name": "Dazn 5",
       "stream_type": "embed",
-      "stream_id": 104,
+      "stream_id": 106,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1254,10 +1276,10 @@
       "source_page": "https://v1.rdembed.online/dazn5"
     },
     {
-      "num": 105,
+      "num": 107,
       "name": "Dazn 6",
       "stream_type": "embed",
-      "stream_id": 105,
+      "stream_id": 107,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1265,10 +1287,10 @@
       "source_page": "https://v1.rdembed.online/dazn6"
     },
     {
-      "num": 106,
+      "num": 108,
       "name": "Dazn 7",
       "stream_type": "embed",
-      "stream_id": 106,
+      "stream_id": 108,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1276,10 +1298,10 @@
       "source_page": "https://v1.rdembed.online/dazn7"
     },
     {
-      "num": 107,
+      "num": 109,
       "name": "Dazn 8",
       "stream_type": "embed",
-      "stream_id": 107,
+      "stream_id": 109,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1287,10 +1309,10 @@
       "source_page": "https://v1.rdembed.online/dazn8"
     },
     {
-      "num": 108,
+      "num": 110,
       "name": "Dazn 9",
       "stream_type": "embed",
-      "stream_id": 108,
+      "stream_id": 110,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1298,10 +1320,10 @@
       "source_page": "https://v1.rdembed.online/dazn9"
     },
     {
-      "num": 109,
+      "num": 111,
       "name": "Discovery Channel",
       "stream_type": "embed",
-      "stream_id": 109,
+      "stream_id": 111,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 9,
@@ -1309,10 +1331,10 @@
       "source_page": "https://v1.rdembed.online/discoverychannel"
     },
     {
-      "num": 110,
+      "num": 112,
       "name": "Discovery Home & Health",
       "stream_type": "embed",
-      "stream_id": 110,
+      "stream_id": 112,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 9,
@@ -1320,10 +1342,10 @@
       "source_page": "https://v1.rdembed.online/discoveryheh"
     },
     {
-      "num": 111,
+      "num": 113,
       "name": "Discovery ID",
       "stream_type": "embed",
-      "stream_id": 111,
+      "stream_id": 113,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 9,
@@ -1331,10 +1353,10 @@
       "source_page": "https://v1.rdembed.online/discoveryid"
     },
     {
-      "num": 112,
+      "num": 114,
       "name": "Discovery Kids",
       "stream_type": "embed",
-      "stream_id": 112,
+      "stream_id": 114,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 14,
@@ -1342,10 +1364,10 @@
       "source_page": "https://v1.rdembed.online/discoverykids"
     },
     {
-      "num": 113,
+      "num": 115,
       "name": "Discovery Science",
       "stream_type": "embed",
-      "stream_id": 113,
+      "stream_id": 115,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 9,
@@ -1353,10 +1375,10 @@
       "source_page": "https://v1.rdembed.online/discoveryscience"
     },
     {
-      "num": 114,
+      "num": 116,
       "name": "Discovery Theater",
       "stream_type": "embed",
-      "stream_id": 114,
+      "stream_id": 116,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 9,
@@ -1364,10 +1386,10 @@
       "source_page": "https://v1.rdembed.online/discoverytheater"
     },
     {
-      "num": 115,
+      "num": 117,
       "name": "Discovery Turbo",
       "stream_type": "embed",
-      "stream_id": 115,
+      "stream_id": 117,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 9,
@@ -1375,10 +1397,10 @@
       "source_page": "https://v1.rdembed.online/discoveryturbo"
     },
     {
-      "num": 116,
+      "num": 118,
       "name": "Discovery World",
       "stream_type": "embed",
-      "stream_id": 116,
+      "stream_id": 118,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 9,
@@ -1386,10 +1408,10 @@
       "source_page": "https://v1.rdembed.online/discoveryworld"
     },
     {
-      "num": 117,
+      "num": 119,
       "name": "Disney +",
       "stream_type": "embed",
-      "stream_id": 117,
+      "stream_id": 119,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 14,
@@ -1397,10 +1419,10 @@
       "source_page": "https://v1.rdembed.online/disneyplus1"
     },
     {
-      "num": 118,
+      "num": 120,
       "name": "Disney+ 2",
       "stream_type": "embed",
-      "stream_id": 118,
+      "stream_id": 120,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 14,
@@ -1408,10 +1430,10 @@
       "source_page": "https://v1.rdembed.online/disneyplus2"
     },
     {
-      "num": 119,
+      "num": 121,
       "name": "Disney+ 3",
       "stream_type": "embed",
-      "stream_id": 119,
+      "stream_id": 121,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 14,
@@ -1419,10 +1441,10 @@
       "source_page": "https://v1.rdembed.online/disneyplus3"
     },
     {
-      "num": 120,
+      "num": 122,
       "name": "Disney+ 4",
       "stream_type": "embed",
-      "stream_id": 120,
+      "stream_id": 122,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 14,
@@ -1430,10 +1452,10 @@
       "source_page": "https://v1.rdembed.online/disneyplus4"
     },
     {
-      "num": 121,
+      "num": 123,
       "name": "Disney+ 5",
       "stream_type": "embed",
-      "stream_id": 121,
+      "stream_id": 123,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 14,
@@ -1441,10 +1463,10 @@
       "source_page": "https://v1.rdembed.online/disneyplus5"
     },
     {
-      "num": 122,
+      "num": 124,
       "name": "Disney+ 6",
       "stream_type": "embed",
-      "stream_id": 122,
+      "stream_id": 124,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 14,
@@ -1452,10 +1474,10 @@
       "source_page": "https://v1.rdembed.online/disneyplus6"
     },
     {
-      "num": 123,
+      "num": 125,
       "name": "Disney+ 7",
       "stream_type": "embed",
-      "stream_id": 123,
+      "stream_id": 125,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 14,
@@ -1463,10 +1485,10 @@
       "source_page": "https://v1.rdembed.online/disneyplus7"
     },
     {
-      "num": 124,
+      "num": 126,
       "name": "Disney+ 8",
       "stream_type": "embed",
-      "stream_id": 124,
+      "stream_id": 126,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 14,
@@ -1474,10 +1496,10 @@
       "source_page": "https://v1.rdembed.online/disneyplus8"
     },
     {
-      "num": 125,
+      "num": 127,
       "name": "Dream Sex (XXX)",
       "stream_type": "embed",
-      "stream_id": 125,
+      "stream_id": 127,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -1485,10 +1507,10 @@
       "source_page": "https://v1.rdembed.online/dreamsex"
     },
     {
-      "num": 126,
+      "num": 128,
       "name": "DreamWorks",
       "stream_type": "embed",
-      "stream_id": 126,
+      "stream_id": 128,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -1496,10 +1518,10 @@
       "source_page": "https://v1.rdembed.online/dreamworks"
     },
     {
-      "num": 127,
+      "num": 129,
       "name": "DSports (ES)",
       "stream_type": "embed",
-      "stream_id": 127,
+      "stream_id": 129,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1507,10 +1529,10 @@
       "source_page": "https://v1.rdembed.online/dsports"
     },
     {
-      "num": 128,
+      "num": 130,
       "name": "DSports 2 (ES)",
       "stream_type": "embed",
-      "stream_id": 128,
+      "stream_id": 130,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1518,10 +1540,10 @@
       "source_page": "https://v1.rdembed.online/dsports2"
     },
     {
-      "num": 129,
+      "num": 131,
       "name": "DumDum",
       "stream_type": "embed",
-      "stream_id": 129,
+      "stream_id": 131,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -1529,10 +1551,10 @@
       "source_page": "https://v1.rdembed.online/dumdum"
     },
     {
-      "num": 130,
+      "num": 132,
       "name": "ESPN",
       "stream_type": "embed",
-      "stream_id": 130,
+      "stream_id": 132,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1540,10 +1562,10 @@
       "source_page": "https://v1.rdembed.online/espn"
     },
     {
-      "num": 131,
+      "num": 133,
       "name": "ESPN 2",
       "stream_type": "embed",
-      "stream_id": 131,
+      "stream_id": 133,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1551,10 +1573,10 @@
       "source_page": "https://v1.rdembed.online/espn2"
     },
     {
-      "num": 132,
+      "num": 134,
       "name": "ESPN 3",
       "stream_type": "embed",
-      "stream_id": 132,
+      "stream_id": 134,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1562,10 +1584,10 @@
       "source_page": "https://v1.rdembed.online/espn3"
     },
     {
-      "num": 133,
+      "num": 135,
       "name": "ESPN 4",
       "stream_type": "embed",
-      "stream_id": 133,
+      "stream_id": 135,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1573,10 +1595,10 @@
       "source_page": "https://v1.rdembed.online/espn4"
     },
     {
-      "num": 134,
+      "num": 136,
       "name": "ESPN 5",
       "stream_type": "embed",
-      "stream_id": 134,
+      "stream_id": 136,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1584,10 +1606,10 @@
       "source_page": "https://v1.rdembed.online/espn5"
     },
     {
-      "num": 135,
+      "num": 137,
       "name": "ESPN 6",
       "stream_type": "embed",
-      "stream_id": 135,
+      "stream_id": 137,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1595,10 +1617,10 @@
       "source_page": "https://v1.rdembed.online/espn6"
     },
     {
-      "num": 136,
+      "num": 138,
       "name": "Eurosport",
       "stream_type": "embed",
-      "stream_id": 136,
+      "stream_id": 138,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1606,10 +1628,10 @@
       "source_page": "https://v1.rdembed.online/eurosport"
     },
     {
-      "num": 137,
+      "num": 139,
       "name": "Eurosport 2",
       "stream_type": "embed",
-      "stream_id": 137,
+      "stream_id": 139,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1617,10 +1639,10 @@
       "source_page": "https://v1.rdembed.online/eurosport2"
     },
     {
-      "num": 138,
+      "num": 140,
       "name": "Eventos",
       "stream_type": "embed",
-      "stream_id": 138,
+      "stream_id": 140,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -1628,10 +1650,10 @@
       "source_page": "https://v1.rdembed.online/eventos1"
     },
     {
-      "num": 139,
+      "num": 141,
       "name": "Eventos 2",
       "stream_type": "embed",
-      "stream_id": 139,
+      "stream_id": 141,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -1639,10 +1661,10 @@
       "source_page": "https://v1.rdembed.online/eventos2"
     },
     {
-      "num": 140,
+      "num": 142,
       "name": "Eventos 3",
       "stream_type": "embed",
-      "stream_id": 140,
+      "stream_id": 142,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -1650,10 +1672,10 @@
       "source_page": "https://v1.rdembed.online/eventos3"
     },
     {
-      "num": 141,
+      "num": 143,
       "name": "Eventos 4",
       "stream_type": "embed",
-      "stream_id": 141,
+      "stream_id": 143,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -1661,10 +1683,10 @@
       "source_page": "https://v1.rdembed.online/eventos4"
     },
     {
-      "num": 142,
+      "num": 144,
       "name": "Player do evento - Famalicão x Porto",
       "stream_type": "embed",
-      "stream_id": 142,
+      "stream_id": 144,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 11,
@@ -1672,10 +1694,10 @@
       "source_page": "https://reidosembeds.lat/eventos/famalicao-x-porto"
     },
     {
-      "num": 143,
+      "num": 145,
       "name": "FashionTV",
       "stream_type": "embed",
-      "stream_id": 143,
+      "stream_id": 145,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 16,
@@ -1683,10 +1705,10 @@
       "source_page": "https://v1.rdembed.online/fashiontv"
     },
     {
-      "num": 144,
+      "num": 146,
       "name": "FIFA+",
       "stream_type": "embed",
-      "stream_id": 144,
+      "stream_id": 146,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1694,10 +1716,10 @@
       "source_page": "https://v1.rdembed.online/fifa"
     },
     {
-      "num": 145,
+      "num": 147,
       "name": "FIFA+ 2",
       "stream_type": "embed",
-      "stream_id": 145,
+      "stream_id": 147,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1705,10 +1727,10 @@
       "source_page": "https://v1.rdembed.online/fifa2"
     },
     {
-      "num": 146,
+      "num": 148,
       "name": "FIFA+ 3",
       "stream_type": "embed",
-      "stream_id": 146,
+      "stream_id": 148,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1716,10 +1738,10 @@
       "source_page": "https://v1.rdembed.online/fifa3"
     },
     {
-      "num": 147,
+      "num": 149,
       "name": "FIFA+ 4",
       "stream_type": "embed",
-      "stream_id": 147,
+      "stream_id": 149,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1727,10 +1749,10 @@
       "source_page": "https://v1.rdembed.online/fifa4"
     },
     {
-      "num": 148,
+      "num": 150,
       "name": "Film&Arts",
       "stream_type": "embed",
-      "stream_id": 148,
+      "stream_id": 150,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -1738,10 +1760,10 @@
       "source_page": "https://v1.rdembed.online/filmarts"
     },
     {
-      "num": 149,
+      "num": 151,
       "name": "Fish TV",
       "stream_type": "embed",
-      "stream_id": 149,
+      "stream_id": 151,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -1749,10 +1771,10 @@
       "source_page": "https://v1.rdembed.online/fishtv"
     },
     {
-      "num": 150,
+      "num": 152,
       "name": "FloHockey",
       "stream_type": "embed",
-      "stream_id": 150,
+      "stream_id": 152,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -1760,10 +1782,10 @@
       "source_page": "https://v1.rdembed.online/flohockey"
     },
     {
-      "num": 151,
+      "num": 153,
       "name": "Food Network",
       "stream_type": "embed",
-      "stream_id": 151,
+      "stream_id": 153,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 16,
@@ -1771,10 +1793,10 @@
       "source_page": "https://v1.rdembed.online/foodnetwork"
     },
     {
-      "num": 152,
+      "num": 154,
       "name": "Fox Sports 1",
       "stream_type": "embed",
-      "stream_id": 152,
+      "stream_id": 154,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1782,10 +1804,10 @@
       "source_page": "https://v1.rdembed.online/foxsports1"
     },
     {
-      "num": 153,
+      "num": 155,
       "name": "Fox Sports 2",
       "stream_type": "embed",
-      "stream_id": 153,
+      "stream_id": 155,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1793,10 +1815,10 @@
       "source_page": "https://v1.rdembed.online/foxsports2"
     },
     {
-      "num": 154,
+      "num": 156,
       "name": "FTF Sports (EN)",
       "stream_type": "embed",
-      "stream_id": 154,
+      "stream_id": 156,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -1804,10 +1826,10 @@
       "source_page": "https://v1.rdembed.online/ftfsports"
     },
     {
-      "num": 155,
+      "num": 157,
       "name": "Fuel TV",
       "stream_type": "embed",
-      "stream_id": 155,
+      "stream_id": 157,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -1815,10 +1837,10 @@
       "source_page": "https://v1.rdembed.online/fueltv"
     },
     {
-      "num": 156,
+      "num": 158,
       "name": "Futura",
       "stream_type": "embed",
-      "stream_id": 156,
+      "stream_id": 158,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -1826,10 +1848,10 @@
       "source_page": "https://v1.rdembed.online/futura"
     },
     {
-      "num": 157,
+      "num": 159,
       "name": "Gazeta",
       "stream_type": "embed",
-      "stream_id": 157,
+      "stream_id": 159,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -1837,10 +1859,10 @@
       "source_page": "https://v1.rdembed.online/gazeta"
     },
     {
-      "num": 158,
+      "num": 160,
       "name": "Geekdot",
       "stream_type": "embed",
-      "stream_id": 158,
+      "stream_id": 160,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -1848,10 +1870,10 @@
       "source_page": "https://v1.rdembed.online/geekdot"
     },
     {
-      "num": 159,
+      "num": 161,
       "name": "GeTV",
       "stream_type": "embed",
-      "stream_id": 159,
+      "stream_id": 161,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -1859,10 +1881,10 @@
       "source_page": "https://v1.rdembed.online/getv"
     },
     {
-      "num": 160,
+      "num": 162,
       "name": "Globo AL",
       "stream_type": "embed",
-      "stream_id": 160,
+      "stream_id": 162,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -1870,10 +1892,10 @@
       "source_page": "https://v1.rdembed.online/globoal"
     },
     {
-      "num": 161,
+      "num": 163,
       "name": "Globo AM",
       "stream_type": "embed",
-      "stream_id": 161,
+      "stream_id": 163,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -1881,10 +1903,10 @@
       "source_page": "https://v1.rdembed.online/globoam"
     },
     {
-      "num": 162,
+      "num": 164,
       "name": "Globo BA",
       "stream_type": "embed",
-      "stream_id": 162,
+      "stream_id": 164,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -1892,10 +1914,10 @@
       "source_page": "https://v1.rdembed.online/globoba"
     },
     {
-      "num": 163,
+      "num": 165,
       "name": "Globo DF",
       "stream_type": "embed",
-      "stream_id": 163,
+      "stream_id": 165,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -1903,10 +1925,10 @@
       "source_page": "https://v1.rdembed.online/globodf"
     },
     {
-      "num": 164,
+      "num": 166,
       "name": "Globo GO",
       "stream_type": "embed",
-      "stream_id": 164,
+      "stream_id": 166,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -1914,10 +1936,10 @@
       "source_page": "https://v1.rdembed.online/globogo"
     },
     {
-      "num": 165,
+      "num": 167,
       "name": "Globo MG",
       "stream_type": "embed",
-      "stream_id": 165,
+      "stream_id": 167,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -1925,10 +1947,10 @@
       "source_page": "https://v1.rdembed.online/globomg"
     },
     {
-      "num": 166,
+      "num": 168,
       "name": "Globo MS",
       "stream_type": "embed",
-      "stream_id": 166,
+      "stream_id": 168,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -1936,10 +1958,10 @@
       "source_page": "https://v1.rdembed.online/globoms"
     },
     {
-      "num": 167,
+      "num": 169,
       "name": "Globo News",
       "stream_type": "embed",
-      "stream_id": 167,
+      "stream_id": 169,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 17,
@@ -1947,10 +1969,10 @@
       "source_page": "https://v1.rdembed.online/globonews"
     },
     {
-      "num": 168,
+      "num": 170,
       "name": "Globo RJ",
       "stream_type": "embed",
-      "stream_id": 168,
+      "stream_id": 170,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -1958,10 +1980,10 @@
       "source_page": "https://v1.rdembed.online/globorj"
     },
     {
-      "num": 169,
+      "num": 171,
       "name": "Globo RS",
       "stream_type": "embed",
-      "stream_id": 169,
+      "stream_id": 171,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -1969,10 +1991,10 @@
       "source_page": "https://v1.rdembed.online/globors"
     },
     {
-      "num": 170,
+      "num": 172,
       "name": "Globo SP",
       "stream_type": "embed",
-      "stream_id": 170,
+      "stream_id": 172,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -1980,10 +2002,10 @@
       "source_page": "https://v1.rdembed.online/globosp"
     },
     {
-      "num": 171,
+      "num": 173,
       "name": "Globoplay Novelas",
       "stream_type": "embed",
-      "stream_id": 171,
+      "stream_id": 173,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -1991,10 +2013,10 @@
       "source_page": "https://v1.rdembed.online/globoplaynovelas"
     },
     {
-      "num": 172,
+      "num": 174,
       "name": "Gloob",
       "stream_type": "embed",
-      "stream_id": 172,
+      "stream_id": 174,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2002,10 +2024,10 @@
       "source_page": "https://v1.rdembed.online/gloob"
     },
     {
-      "num": 173,
+      "num": 175,
       "name": "Gloobinho",
       "stream_type": "embed",
-      "stream_id": 173,
+      "stream_id": 175,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2013,10 +2035,10 @@
       "source_page": "https://v1.rdembed.online/gloobinho"
     },
     {
-      "num": 174,
+      "num": 176,
       "name": "GNT",
       "stream_type": "embed",
-      "stream_id": 174,
+      "stream_id": 176,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2024,10 +2046,10 @@
       "source_page": "https://v1.rdembed.online/gnt"
     },
     {
-      "num": 175,
+      "num": 177,
       "name": "Gospel Cartoon",
       "stream_type": "embed",
-      "stream_id": 175,
+      "stream_id": 177,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 13,
@@ -2035,10 +2057,10 @@
       "source_page": "https://v1.rdembed.online/gospelcartoon"
     },
     {
-      "num": 176,
+      "num": 178,
       "name": "HBO",
       "stream_type": "embed",
-      "stream_id": 176,
+      "stream_id": 178,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -2046,10 +2068,10 @@
       "source_page": "https://v1.rdembed.online/hbo"
     },
     {
-      "num": 177,
+      "num": 179,
       "name": "HBO 2",
       "stream_type": "embed",
-      "stream_id": 177,
+      "stream_id": 179,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -2057,10 +2079,10 @@
       "source_page": "https://v1.rdembed.online/hbo2"
     },
     {
-      "num": 178,
+      "num": 180,
       "name": "HBO Family",
       "stream_type": "embed",
-      "stream_id": 178,
+      "stream_id": 180,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -2068,10 +2090,10 @@
       "source_page": "https://v1.rdembed.online/hbofamily"
     },
     {
-      "num": 179,
+      "num": 181,
       "name": "HBO Mundi",
       "stream_type": "embed",
-      "stream_id": 179,
+      "stream_id": 181,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -2079,10 +2101,10 @@
       "source_page": "https://v1.rdembed.online/hbomundi"
     },
     {
-      "num": 180,
+      "num": 182,
       "name": "HBO Plus",
       "stream_type": "embed",
-      "stream_id": 180,
+      "stream_id": 182,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -2090,10 +2112,10 @@
       "source_page": "https://v1.rdembed.online/hboplus"
     },
     {
-      "num": 181,
+      "num": 183,
       "name": "HBO Pop",
       "stream_type": "embed",
-      "stream_id": 181,
+      "stream_id": 183,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -2101,10 +2123,10 @@
       "source_page": "https://v1.rdembed.online/hbopop"
     },
     {
-      "num": 182,
+      "num": 184,
       "name": "HBO Signature",
       "stream_type": "embed",
-      "stream_id": 182,
+      "stream_id": 184,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -2112,10 +2134,10 @@
       "source_page": "https://v1.rdembed.online/hbosignature"
     },
     {
-      "num": 183,
+      "num": 185,
       "name": "HBO Xtreme",
       "stream_type": "embed",
-      "stream_id": 183,
+      "stream_id": 185,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -2123,10 +2145,10 @@
       "source_page": "https://v1.rdembed.online/hboxtreme"
     },
     {
-      "num": 184,
+      "num": 186,
       "name": "HGTV",
       "stream_type": "embed",
-      "stream_id": 184,
+      "stream_id": 186,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 9,
@@ -2134,10 +2156,10 @@
       "source_page": "https://v1.rdembed.online/hgtv"
     },
     {
-      "num": 185,
+      "num": 187,
       "name": "Hilton Channel",
       "stream_type": "embed",
-      "stream_id": 185,
+      "stream_id": 187,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2145,10 +2167,10 @@
       "source_page": "https://v1.rdembed.online/hiltonchannel"
     },
     {
-      "num": 186,
+      "num": 188,
       "name": "History",
       "stream_type": "embed",
-      "stream_id": 186,
+      "stream_id": 188,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 9,
@@ -2156,10 +2178,10 @@
       "source_page": "https://v1.rdembed.online/history"
     },
     {
-      "num": 187,
+      "num": 189,
       "name": "History 2",
       "stream_type": "embed",
-      "stream_id": 187,
+      "stream_id": 189,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 9,
@@ -2167,10 +2189,10 @@
       "source_page": "https://v1.rdembed.online/history2"
     },
     {
-      "num": 188,
+      "num": 190,
       "name": "Jenny Live (XXX)",
       "stream_type": "embed",
-      "stream_id": 188,
+      "stream_id": 190,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2178,10 +2200,10 @@
       "source_page": "https://v1.rdembed.online/jennylive"
     },
     {
-      "num": 189,
+      "num": 191,
       "name": "Jovem Pan News",
       "stream_type": "embed",
-      "stream_id": 189,
+      "stream_id": 191,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 17,
@@ -2189,10 +2211,10 @@
       "source_page": "https://v1.rdembed.online/jovempannews"
     },
     {
-      "num": 190,
+      "num": 192,
       "name": "Lacrosse TV",
       "stream_type": "embed",
-      "stream_id": 190,
+      "stream_id": 192,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2200,10 +2222,10 @@
       "source_page": "https://v1.rdembed.online/lacrossetv"
     },
     {
-      "num": 191,
+      "num": 193,
       "name": "Lifetime",
       "stream_type": "embed",
-      "stream_id": 191,
+      "stream_id": 193,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2211,10 +2233,10 @@
       "source_page": "https://v1.rdembed.online/lifetime"
     },
     {
-      "num": 192,
+      "num": 194,
       "name": "Loading",
       "stream_type": "embed",
-      "stream_id": 192,
+      "stream_id": 194,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2222,10 +2244,10 @@
       "source_page": "https://v1.rdembed.online/loading"
     },
     {
-      "num": 193,
+      "num": 195,
       "name": "Max",
       "stream_type": "embed",
-      "stream_id": 193,
+      "stream_id": 195,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2233,10 +2255,10 @@
       "source_page": "https://v1.rdembed.online/max1"
     },
     {
-      "num": 194,
+      "num": 196,
       "name": "Max 2",
       "stream_type": "embed",
-      "stream_id": 194,
+      "stream_id": 196,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2244,10 +2266,10 @@
       "source_page": "https://v1.rdembed.online/max2"
     },
     {
-      "num": 195,
+      "num": 197,
       "name": "Max 3",
       "stream_type": "embed",
-      "stream_id": 195,
+      "stream_id": 197,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2255,10 +2277,10 @@
       "source_page": "https://v1.rdembed.online/max3"
     },
     {
-      "num": 196,
+      "num": 198,
       "name": "Max 4",
       "stream_type": "embed",
-      "stream_id": 196,
+      "stream_id": 198,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2266,10 +2288,10 @@
       "source_page": "https://v1.rdembed.online/max4"
     },
     {
-      "num": 197,
+      "num": 199,
       "name": "Max 5",
       "stream_type": "embed",
-      "stream_id": 197,
+      "stream_id": 199,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2277,10 +2299,10 @@
       "source_page": "https://v1.rdembed.online/max5"
     },
     {
-      "num": 198,
+      "num": 200,
       "name": "Max 6",
       "stream_type": "embed",
-      "stream_id": 198,
+      "stream_id": 200,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2288,10 +2310,10 @@
       "source_page": "https://v1.rdembed.online/max6"
     },
     {
-      "num": 199,
+      "num": 201,
       "name": "Max 7",
       "stream_type": "embed",
-      "stream_id": 199,
+      "stream_id": 201,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2299,10 +2321,10 @@
       "source_page": "https://v1.rdembed.online/max7"
     },
     {
-      "num": 200,
+      "num": 202,
       "name": "Max Anime (ES)",
       "stream_type": "embed",
-      "stream_id": 200,
+      "stream_id": 202,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 15,
@@ -2310,10 +2332,10 @@
       "source_page": "https://v1.rdembed.online/maxanime"
     },
     {
-      "num": 201,
+      "num": 203,
       "name": "Megapix",
       "stream_type": "embed",
-      "stream_id": 201,
+      "stream_id": 203,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -2321,10 +2343,10 @@
       "source_page": "https://v1.rdembed.online/megapix"
     },
     {
-      "num": 202,
+      "num": 204,
       "name": "Miami TV",
       "stream_type": "embed",
-      "stream_id": 202,
+      "stream_id": 204,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2332,10 +2354,10 @@
       "source_page": "https://v1.rdembed.online/miamitv"
     },
     {
-      "num": 203,
+      "num": 205,
       "name": "MiamiTV DJ (ES)",
       "stream_type": "embed",
-      "stream_id": 203,
+      "stream_id": 205,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -2343,10 +2365,10 @@
       "source_page": "https://v1.rdembed.online/miamitvdj"
     },
     {
-      "num": 204,
+      "num": 206,
       "name": "MiamiTV Events (ES)",
       "stream_type": "embed",
-      "stream_id": 204,
+      "stream_id": 206,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -2354,10 +2376,10 @@
       "source_page": "https://v1.rdembed.online/miamitvevents"
     },
     {
-      "num": 205,
+      "num": 207,
       "name": "MiamiTV Fashion (ES)",
       "stream_type": "embed",
-      "stream_id": 205,
+      "stream_id": 207,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -2365,10 +2387,10 @@
       "source_page": "https://v1.rdembed.online/miamitvfashion"
     },
     {
-      "num": 206,
+      "num": 208,
       "name": "MiamiTV Food (ES)",
       "stream_type": "embed",
-      "stream_id": 206,
+      "stream_id": 208,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -2376,10 +2398,10 @@
       "source_page": "https://v1.rdembed.online/miamitvfood"
     },
     {
-      "num": 207,
+      "num": 209,
       "name": "MiamiTV Gold (ES)",
       "stream_type": "embed",
-      "stream_id": 207,
+      "stream_id": 209,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -2387,10 +2409,10 @@
       "source_page": "https://v1.rdembed.online/miamitvgold"
     },
     {
-      "num": 208,
+      "num": 210,
       "name": "MiamiTV Health (ES)",
       "stream_type": "embed",
-      "stream_id": 208,
+      "stream_id": 210,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -2398,10 +2420,10 @@
       "source_page": "https://v1.rdembed.online/miamitvhealth"
     },
     {
-      "num": 209,
+      "num": 211,
       "name": "MiamiTV Kids (ES)",
       "stream_type": "embed",
-      "stream_id": 209,
+      "stream_id": 211,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -2409,10 +2431,10 @@
       "source_page": "https://v1.rdembed.online/miamitvkids"
     },
     {
-      "num": 210,
+      "num": 212,
       "name": "MiamiTV Latino (ES)",
       "stream_type": "embed",
-      "stream_id": 210,
+      "stream_id": 212,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -2420,10 +2442,10 @@
       "source_page": "https://v1.rdembed.online/miamitvlatino"
     },
     {
-      "num": 211,
+      "num": 213,
       "name": "MiamiTV Life (ES)",
       "stream_type": "embed",
-      "stream_id": 211,
+      "stream_id": 213,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -2431,10 +2453,10 @@
       "source_page": "https://v1.rdembed.online/miamitvlife"
     },
     {
-      "num": 212,
+      "num": 214,
       "name": "MiamiTV Mistery (ES)",
       "stream_type": "embed",
-      "stream_id": 212,
+      "stream_id": 214,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -2442,10 +2464,10 @@
       "source_page": "https://v1.rdembed.online/miamitvmistery"
     },
     {
-      "num": 213,
+      "num": 215,
       "name": "MiamiTV Models (ES)",
       "stream_type": "embed",
-      "stream_id": 213,
+      "stream_id": 215,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -2453,10 +2475,10 @@
       "source_page": "https://v1.rdembed.online/miamitvmodels"
     },
     {
-      "num": 214,
+      "num": 216,
       "name": "MiamiTV Music (ES)",
       "stream_type": "embed",
-      "stream_id": 214,
+      "stream_id": 216,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -2464,10 +2486,10 @@
       "source_page": "https://v1.rdembed.online/miamitvmusic"
     },
     {
-      "num": 215,
+      "num": 217,
       "name": "MLB",
       "stream_type": "embed",
-      "stream_id": 215,
+      "stream_id": 217,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2475,10 +2497,10 @@
       "source_page": "https://v1.rdembed.online/mlb"
     },
     {
-      "num": 216,
+      "num": 218,
       "name": "Modo Viagem",
       "stream_type": "embed",
-      "stream_id": 216,
+      "stream_id": 218,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2486,10 +2508,10 @@
       "source_page": "https://v1.rdembed.online/modoviagem"
     },
     {
-      "num": 217,
+      "num": 219,
       "name": "Motorvision",
       "stream_type": "embed",
-      "stream_id": 217,
+      "stream_id": 219,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2497,10 +2519,10 @@
       "source_page": "https://v1.rdembed.online/motorvision"
     },
     {
-      "num": 218,
+      "num": 220,
       "name": "MovieSphere",
       "stream_type": "embed",
-      "stream_id": 218,
+      "stream_id": 220,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2508,10 +2530,10 @@
       "source_page": "https://v1.rdembed.online/moviesphere"
     },
     {
-      "num": 219,
+      "num": 221,
       "name": "MTV",
       "stream_type": "embed",
-      "stream_id": 219,
+      "stream_id": 221,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 16,
@@ -2519,10 +2541,10 @@
       "source_page": "https://v1.rdembed.online/mtv"
     },
     {
-      "num": 220,
+      "num": 222,
       "name": "Multishow",
       "stream_type": "embed",
-      "stream_id": 220,
+      "stream_id": 222,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2530,10 +2552,10 @@
       "source_page": "https://v1.rdembed.online/multishow"
     },
     {
-      "num": 221,
+      "num": 223,
       "name": "Music Box",
       "stream_type": "embed",
-      "stream_id": 221,
+      "stream_id": 223,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 16,
@@ -2541,10 +2563,10 @@
       "source_page": "https://v1.rdembed.online/musicbox"
     },
     {
-      "num": 222,
+      "num": 224,
       "name": "MyTime Movie Network",
       "stream_type": "embed",
-      "stream_id": 222,
+      "stream_id": 224,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2552,10 +2574,10 @@
       "source_page": "https://v1.rdembed.online/mytimemovienetwork"
     },
     {
-      "num": 223,
+      "num": 225,
       "name": "N Sports",
       "stream_type": "embed",
-      "stream_id": 223,
+      "stream_id": 225,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2563,10 +2585,10 @@
       "source_page": "https://v1.rdembed.online/nsports"
     },
     {
-      "num": 224,
+      "num": 226,
       "name": "N Sports 2",
       "stream_type": "embed",
-      "stream_id": 224,
+      "stream_id": 226,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2574,10 +2596,10 @@
       "source_page": "https://v1.rdembed.online/nsports2"
     },
     {
-      "num": 225,
+      "num": 227,
       "name": "N Sports 3",
       "stream_type": "embed",
-      "stream_id": 225,
+      "stream_id": 227,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2585,10 +2607,10 @@
       "source_page": "https://v1.rdembed.online/nsports3"
     },
     {
-      "num": 226,
+      "num": 228,
       "name": "NBA League Pass 1",
       "stream_type": "embed",
-      "stream_id": 226,
+      "stream_id": 228,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2596,10 +2618,10 @@
       "source_page": "https://v1.rdembed.online/nbaleaguepass"
     },
     {
-      "num": 227,
+      "num": 229,
       "name": "NBA League Pass 2",
       "stream_type": "embed",
-      "stream_id": 227,
+      "stream_id": 229,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2607,10 +2629,10 @@
       "source_page": "https://v1.rdembed.online/nbaleaguepass2"
     },
     {
-      "num": 228,
+      "num": 230,
       "name": "NBA League Pass 3",
       "stream_type": "embed",
-      "stream_id": 228,
+      "stream_id": 230,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2618,10 +2640,10 @@
       "source_page": "https://v1.rdembed.online/nbaleaguepass3"
     },
     {
-      "num": 229,
+      "num": 231,
       "name": "NBA League Pass 4",
       "stream_type": "embed",
-      "stream_id": 229,
+      "stream_id": 231,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2629,10 +2651,10 @@
       "source_page": "https://v1.rdembed.online/nbaleaguepass4"
     },
     {
-      "num": 230,
+      "num": 232,
       "name": "NBA League Pass 5",
       "stream_type": "embed",
-      "stream_id": 230,
+      "stream_id": 232,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2640,10 +2662,10 @@
       "source_page": "https://v1.rdembed.online/nbaleaguepass5"
     },
     {
-      "num": 231,
+      "num": 233,
       "name": "NBA League Pass 6",
       "stream_type": "embed",
-      "stream_id": 231,
+      "stream_id": 233,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2651,10 +2673,10 @@
       "source_page": "https://v1.rdembed.online/nbaleaguepass6"
     },
     {
-      "num": 232,
+      "num": 234,
       "name": "NBA TV",
       "stream_type": "embed",
-      "stream_id": 232,
+      "stream_id": 234,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2662,10 +2684,10 @@
       "source_page": "https://v1.rdembed.online/nbatv"
     },
     {
-      "num": 233,
+      "num": 235,
       "name": "NHL Network",
       "stream_type": "embed",
-      "stream_id": 233,
+      "stream_id": 235,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2673,10 +2695,10 @@
       "source_page": "https://v1.rdembed.online/nhlnetwork"
     },
     {
-      "num": 234,
+      "num": 236,
       "name": "Nickonline",
       "stream_type": "embed",
-      "stream_id": 234,
+      "stream_id": 236,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 14,
@@ -2684,10 +2706,10 @@
       "source_page": "https://v1.rdembed.online/nickonline"
     },
     {
-      "num": 235,
+      "num": 237,
       "name": "Paramount+",
       "stream_type": "embed",
-      "stream_id": 235,
+      "stream_id": 237,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -2695,10 +2717,10 @@
       "source_page": "https://v1.rdembed.online/paramount"
     },
     {
-      "num": 236,
+      "num": 238,
       "name": "Paramount+ 2",
       "stream_type": "embed",
-      "stream_id": 236,
+      "stream_id": 238,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -2706,10 +2728,10 @@
       "source_page": "https://v1.rdembed.online/paramount2"
     },
     {
-      "num": 237,
+      "num": 239,
       "name": "Paramount+ 3",
       "stream_type": "embed",
-      "stream_id": 237,
+      "stream_id": 239,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -2717,10 +2739,10 @@
       "source_page": "https://v1.rdembed.online/paramount3"
     },
     {
-      "num": 238,
+      "num": 240,
       "name": "Paramount+ 4",
       "stream_type": "embed",
-      "stream_id": 238,
+      "stream_id": 240,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 12,
@@ -2728,10 +2750,10 @@
       "source_page": "https://v1.rdembed.online/paramount4"
     },
     {
-      "num": 239,
+      "num": 241,
       "name": "PENTHOUSE (XXX)",
       "stream_type": "embed",
-      "stream_id": 239,
+      "stream_id": 241,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -2739,10 +2761,10 @@
       "source_page": "https://v1.rdembed.online/penthouse"
     },
     {
-      "num": 240,
+      "num": 242,
       "name": "Play TV",
       "stream_type": "embed",
-      "stream_id": 240,
+      "stream_id": 242,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2750,10 +2772,10 @@
       "source_page": "https://v1.rdembed.online/playtv"
     },
     {
-      "num": 241,
+      "num": 243,
       "name": "PlayBoy TV (XXX)",
       "stream_type": "embed",
-      "stream_id": 241,
+      "stream_id": 243,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 1,
@@ -2761,10 +2783,10 @@
       "source_page": "https://v1.rdembed.online/playboytv"
     },
     {
-      "num": 242,
+      "num": 244,
       "name": "Porto Canal (PT)",
       "stream_type": "embed",
-      "stream_id": 242,
+      "stream_id": 244,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 15,
@@ -2772,10 +2794,10 @@
       "source_page": "https://v1.rdembed.online/portocanal"
     },
     {
-      "num": 243,
+      "num": 245,
       "name": "Premiere 1",
       "stream_type": "embed",
-      "stream_id": 243,
+      "stream_id": 245,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2783,10 +2805,10 @@
       "source_page": "https://v1.rdembed.online/premiere"
     },
     {
-      "num": 244,
+      "num": 246,
       "name": "Premiere 2",
       "stream_type": "embed",
-      "stream_id": 244,
+      "stream_id": 246,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2794,10 +2816,10 @@
       "source_page": "https://v1.rdembed.online/premiere-2"
     },
     {
-      "num": 245,
+      "num": 247,
       "name": "Premiere 3",
       "stream_type": "embed",
-      "stream_id": 245,
+      "stream_id": 247,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2805,10 +2827,10 @@
       "source_page": "https://v1.rdembed.online/premiere-3"
     },
     {
-      "num": 246,
+      "num": 248,
       "name": "Premiere 4",
       "stream_type": "embed",
-      "stream_id": 246,
+      "stream_id": 248,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2816,10 +2838,10 @@
       "source_page": "https://v1.rdembed.online/premiere-4"
     },
     {
-      "num": 247,
+      "num": 249,
       "name": "Premiere 5",
       "stream_type": "embed",
-      "stream_id": 247,
+      "stream_id": 249,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2827,10 +2849,10 @@
       "source_page": "https://v1.rdembed.online/premiere-5"
     },
     {
-      "num": 248,
+      "num": 250,
       "name": "Premiere 6",
       "stream_type": "embed",
-      "stream_id": 248,
+      "stream_id": 250,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2838,10 +2860,10 @@
       "source_page": "https://v1.rdembed.online/premiere-6"
     },
     {
-      "num": 249,
+      "num": 251,
       "name": "Premiere 7",
       "stream_type": "embed",
-      "stream_id": 249,
+      "stream_id": 251,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2849,10 +2871,10 @@
       "source_page": "https://v1.rdembed.online/premiere-7"
     },
     {
-      "num": 250,
+      "num": 252,
       "name": "Premiere 8",
       "stream_type": "embed",
-      "stream_id": 250,
+      "stream_id": 252,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 10,
@@ -2860,10 +2882,10 @@
       "source_page": "https://v1.rdembed.online/premiere-8"
     },
     {
-      "num": 251,
+      "num": 253,
       "name": "Prime Box",
       "stream_type": "embed",
-      "stream_id": 251,
+      "stream_id": 253,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2871,10 +2893,10 @@
       "source_page": "https://v1.rdembed.online/primebox"
     },
     {
-      "num": 252,
+      "num": 254,
       "name": "Prime Video",
       "stream_type": "embed",
-      "stream_id": 252,
+      "stream_id": 254,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2882,10 +2904,10 @@
       "source_page": "https://v1.rdembed.online/primevideo"
     },
     {
-      "num": 253,
+      "num": 255,
       "name": "Prime Video 2",
       "stream_type": "embed",
-      "stream_id": 253,
+      "stream_id": 255,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2893,10 +2915,10 @@
       "source_page": "https://v1.rdembed.online/primevideo2"
     },
     {
-      "num": 254,
+      "num": 256,
       "name": "Prime Video 3",
       "stream_type": "embed",
-      "stream_id": 254,
+      "stream_id": 256,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2904,10 +2926,10 @@
       "source_page": "https://v1.rdembed.online/primevideo3"
     },
     {
-      "num": 255,
+      "num": 257,
       "name": "Prime Video 4",
       "stream_type": "embed",
-      "stream_id": 255,
+      "stream_id": 257,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2915,10 +2937,10 @@
       "source_page": "https://v1.rdembed.online/primevideo4"
     },
     {
-      "num": 256,
+      "num": 258,
       "name": "Racer (EN)",
       "stream_type": "embed",
-      "stream_id": 256,
+      "stream_id": 258,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 15,
@@ -2926,10 +2948,10 @@
       "source_page": "https://v1.rdembed.online/racer"
     },
     {
-      "num": 257,
+      "num": 259,
       "name": "Racer Select (EN)",
       "stream_type": "embed",
-      "stream_id": 257,
+      "stream_id": 259,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 15,
@@ -2937,10 +2959,10 @@
       "source_page": "https://v1.rdembed.online/racerselect"
     },
     {
-      "num": 258,
+      "num": 260,
       "name": "Real Madrid TV",
       "stream_type": "embed",
-      "stream_id": 258,
+      "stream_id": 260,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -2948,10 +2970,10 @@
       "source_page": "https://v1.rdembed.online/realmadridtv"
     },
     {
-      "num": 259,
+      "num": 261,
       "name": "Record MT",
       "stream_type": "embed",
-      "stream_id": 259,
+      "stream_id": 261,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -2959,10 +2981,10 @@
       "source_page": "https://v1.rdembed.online/recordmt"
     },
     {
-      "num": 260,
+      "num": 262,
       "name": "Record News",
       "stream_type": "embed",
-      "stream_id": 260,
+      "stream_id": 262,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 17,
@@ -2970,10 +2992,10 @@
       "source_page": "https://v1.rdembed.online/recordnews"
     },
     {
-      "num": 261,
+      "num": 263,
       "name": "Record PB",
       "stream_type": "embed",
-      "stream_id": 261,
+      "stream_id": 263,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -2981,10 +3003,10 @@
       "source_page": "https://v1.rdembed.online/recordpb"
     },
     {
-      "num": 262,
+      "num": 264,
       "name": "Record RN",
       "stream_type": "embed",
-      "stream_id": 262,
+      "stream_id": 264,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -2992,10 +3014,10 @@
       "source_page": "https://v1.rdembed.online/recordrn"
     },
     {
-      "num": 263,
+      "num": 265,
       "name": "Record RO",
       "stream_type": "embed",
-      "stream_id": 263,
+      "stream_id": 265,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -3003,10 +3025,10 @@
       "source_page": "https://v1.rdembed.online/recordro"
     },
     {
-      "num": 264,
+      "num": 266,
       "name": "Record SP",
       "stream_type": "embed",
-      "stream_id": 264,
+      "stream_id": 266,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 6,
@@ -3014,10 +3036,10 @@
       "source_page": "https://v1.rdembed.online/recordsp"
     },
     {
-      "num": 265,
+      "num": 267,
       "name": "Red Bull TV",
       "stream_type": "embed",
-      "stream_id": 265,
+      "stream_id": 267,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -3025,10 +3047,10 @@
       "source_page": "https://v1.rdembed.online/redbulltv"
     },
     {
-      "num": 266,
+      "num": 268,
       "name": "Rede Brasil",
       "stream_type": "embed",
-      "stream_id": 266,
+      "stream_id": 268,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -3036,10 +3058,10 @@
       "source_page": "https://v1.rdembed.online/redebrasil"
     },
     {
-      "num": 267,
+      "num": 269,
       "name": "Rede Gospel",
       "stream_type": "embed",
-      "stream_id": 267,
+      "stream_id": 269,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 13,
@@ -3047,10 +3069,10 @@
       "source_page": "https://v1.rdembed.online/redegospel"
     },
     {
-      "num": 268,
+      "num": 270,
       "name": "Rede Minas",
       "stream_type": "embed",
-      "stream_id": 268,
+      "stream_id": 270,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -3058,10 +3080,10 @@
       "source_page": "https://v1.rdembed.online/redeminas"
     },
     {
-      "num": 269,
+      "num": 271,
       "name": "Rede Super",
       "stream_type": "embed",
-      "stream_id": 269,
+      "stream_id": 271,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -3069,10 +3091,10 @@
       "source_page": "https://v1.rdembed.online/redesuper"
     },
     {
-      "num": 270,
+      "num": 272,
       "name": "Rede Século 21",
       "stream_type": "embed",
-      "stream_id": 270,
+      "stream_id": 272,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
@@ -3080,10 +3102,10 @@
       "source_page": "https://v1.rdembed.online/redeseculo21"
     },
     {
-      "num": 271,
+      "num": 273,
       "name": "Rede Vida",
       "stream_type": "embed",
-      "stream_id": 271,
+      "stream_id": 273,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 13,
@@ -3091,37 +3113,15 @@
       "source_page": "https://v1.rdembed.online/redevida"
     },
     {
-      "num": 272,
-      "name": "RedeTV",
-      "stream_type": "embed",
-      "stream_id": 272,
-      "stream_icon": "",
-      "epg_channel_id": "",
-      "category_id": 18,
-      "direct_source": "https://v1.rdembed.online/redetv",
-      "source_page": "https://v1.rdembed.online/redetv"
-    },
-    {
-      "num": 273,
-      "name": "Player do evento - Al Ittihad x Al Shabab",
-      "stream_type": "embed",
-      "stream_id": 273,
-      "stream_icon": "",
-      "epg_channel_id": "",
-      "category_id": 18,
-      "direct_source": "https://reidosembeds.lat/eventos/al-ittihad-x-al-shabab?op=sportv2",
-      "source_page": "https://reidosembeds.lat/eventos/al-ittihad-x-al-shabab?op=sportv2"
-    },
-    {
       "num": 274,
-      "name": "Player do evento - Al Ittihad x Al Shabab",
+      "name": "RedeTV",
       "stream_type": "embed",
       "stream_id": 274,
       "stream_icon": "",
       "epg_channel_id": "",
       "category_id": 18,
-      "direct_source": "https://reidosembeds.lat/eventos/al-ittihad-x-al-shabab?op=xsports",
-      "source_page": "https://reidosembeds.lat/eventos/al-ittihad-x-al-shabab?op=xsports"
+      "direct_source": "https://v1.rdembed.online/redetv",
+      "source_page": "https://v1.rdembed.online/redetv"
     },
     {
       "num": 275,
