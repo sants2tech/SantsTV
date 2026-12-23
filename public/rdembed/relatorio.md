@@ -1,11 +1,11 @@
 # Relatório de extração — Rei dos Embeds
 
-- Gerado em: 2026-12-23T13:57:12.493341+00:00
-- Páginas visitadas: 398
-- Registros catalogados: 354
+- Gerado em: 2026-12-23T23:04:19.238022+00:00
+- Páginas visitadas: 371
+- Registros catalogados: 327
 - Links diretos identificados: 0
-- Links de incorporação (embed): 354
-- Categorias: 21
+- Links de incorporação (embed): 327
+- Categorias: 12
 - Erros de acesso: 0
 
 ## Limitações
