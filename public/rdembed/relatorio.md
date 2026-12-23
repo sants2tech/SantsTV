@@ -1,6 +1,6 @@
 # Relatório de extração — Rei dos Embeds
 
-- Gerado em: 2026-12-23T06:09:30.181624+00:00
+- Gerado em: 2026-12-23T13:57:12.493341+00:00
 - Páginas visitadas: 398
 - Registros catalogados: 354
 - Links diretos identificados: 0
